@@ -1,0 +1,8 @@
+refs/
+.env
+__pycache__/
+*.bak
+*-backups/
+_autosave-*
+*.lck
+fp-info-cache
