@@ -1,0 +1,72 @@
+ERC report (2026-12-23T20:45:17, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(25.40 mm, 96.52 mm): Label 'FLASH_SCK'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(25.40 mm, 99.06 mm): Label 'FLASH_MISO'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(25.40 mm, 101.60 mm): Label 'FLASH_MOSI'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 48.26 mm): Label 'VBAT_ADC'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 50.80 mm): Label 'LORA_RXEN'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 53.34 mm): Label 'LORA_NRST'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 55.88 mm): Label 'LORA_DIO1'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 60.96 mm): Label 'LORA_SCK'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 63.50 mm): Label 'LORA_MISO'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 66.04 mm): Label 'LORA_MOSI'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 91.44 mm): Label 'LORA_BUSY'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 93.98 mm): Label 'SD_DETECT'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 99.06 mm): Label 'IMU_INT'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 106.68 mm): Label 'I2C1_SCL'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 109.22 mm): Label 'I2C1_SDA'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 111.76 mm): Label '5V_EN'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 124.46 mm): Label 'SD_SCK'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 127.00 mm): Label 'SD_MISO'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(60.96 mm, 129.54 mm): Label 'SD_MOSI'
+[lib_symbol_mismatch]: Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT'
+    ; warning
+    @(144.78 mm, 99.06 mm): Symbol Q4 [MMBT3904]
+
+ ** ERC messages: 20  Errors 0  Warnings 20
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
