@@ -11484,4 +11484,7 @@
 (no_connect (at 60.96 114.30) (uuid "0bb675f9-4022-40a1-8dba-d12037445124"))
 (no_connect (at 60.96 78.74) (uuid "39bbb084-abca-43db-8688-9c7da9811c2f"))
 (no_connect (at 60.96 96.52) (uuid "cb8beda6-ece1-4281-97b9-e6d8cb7c1521"))
+(global_label "CS_LORA" (shape passive) (at 60.96 58.42 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5f15f7f4-bb41-4c66-8343-efa1d3d27227"))
+(global_label "CS_SD" (shape passive) (at 60.96 121.92 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ab548b33-4f34-47f5-9103-e46d17977c89"))
+(global_label "CS_FLASH" (shape passive) (at 25.40 93.98 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e1c72c1b-3e17-4b0e-9c54-813bf7ff9b32"))
 )
