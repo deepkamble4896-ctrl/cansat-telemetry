@@ -25,197 +25,217 @@
       },
       "metrics": {
         "clearance_violations": 0,
-        "estimated_wire_length": 5796.28,
-        "item_count": 35,
+        "estimated_wire_length": 7208.52,
+        "item_count": 40,
         "legal": true,
         "overflow_count": 0,
         "overlap_area": 0.0,
         "overlap_count": 0,
-        "score": 97.42,
-        "utilization": 0.3103
+        "score": 97.36,
+        "utilization": 0.337
       },
       "positions": {
         "#FLG20_U1": {
-          "x": 121.92,
-          "y": 91.44
+          "x": 254.0,
+          "y": 109.22
         },
         "#FLG21_U1": {
-          "x": 314.96,
-          "y": 96.52
+          "x": 269.24,
+          "y": 114.3
         },
         "#FLG22_U1": {
           "x": 86.36,
           "y": 33.02
         },
         "#FLG23_U1": {
-          "x": 393.7,
-          "y": 111.76
+          "x": 381.0,
+          "y": 121.92
         },
         "BZ1_U1": {
-          "x": 266.7,
+          "x": 350.52,
           "y": 121.92
         },
         "C20_U1": {
-          "x": 297.18,
-          "y": 132.08
+          "x": 147.32,
+          "y": 137.16
         },
         "C21_U1": {
-          "x": 167.64000000000001,
+          "x": 162.56,
           "y": 137.16
         },
         "C22_U1": {
-          "x": 185.42000000000002,
+          "x": 223.52,
           "y": 137.16
         },
         "C23_U1": {
-          "x": 203.2,
+          "x": 284.48,
           "y": 137.16
         },
         "C24_U1": {
-          "x": 220.98,
+          "x": 299.72,
           "y": 137.16
         },
         "C25_U1": {
-          "x": 86.36,
-          "y": 142.24
+          "x": 314.96,
+          "y": 137.16
         },
         "C26_U1": {
-          "x": 104.14,
+          "x": 101.6,
           "y": 40.64
         },
         "C27_U1": {
-          "x": 121.92,
+          "x": 116.84,
           "y": 40.64
         },
         "C28_U1": {
-          "x": 213.36,
+          "x": 302.26,
           "y": 40.64
         },
         "C29_U1": {
-          "x": 231.14000000000001,
+          "x": 317.5,
           "y": 40.64
         },
         "C30_U1": {
-          "x": 248.92000000000002,
+          "x": 332.74,
           "y": 40.64
         },
         "FB1_U1": {
-          "x": 139.7,
+          "x": 132.08,
           "y": 38.1
         },
         "J4_U1": {
-          "x": 281.94,
+          "x": 365.76,
           "y": 33.02
         },
         "J5_U1": {
-          "x": 383.54,
-          "y": 71.12
+          "x": 165.1,
+          "y": 30.48
         },
         "J7_U1": {
-          "x": 281.94,
+          "x": 365.76,
           "y": 78.74
         },
+        "J8_U1": {
+          "x": 213.36,
+          "y": 30.48
+        },
         "LED3_U1": {
-          "x": 223.52,
+          "x": 307.34000000000003,
           "y": 88.9
         },
         "LED4_U1": {
-          "x": 363.22,
+          "x": 193.04,
           "y": 109.22
         },
         "Q4_U1": {
-          "x": 144.78,
-          "y": 99.06
+          "x": 109.22,
+          "y": 101.6
         },
         "R20_U1": {
-          "x": 314.96,
+          "x": 398.78000000000003,
           "y": 40.64
         },
         "R21_U1": {
-          "x": 175.26,
+          "x": 223.52,
           "y": 78.74
         },
         "R22_U1": {
-          "x": 193.04,
-          "y": 78.74
-        },
-        "R23_U1": {
           "x": 86.36,
           "y": 83.82000000000001
         },
+        "R23_U1": {
+          "x": 132.08,
+          "y": 93.98
+        },
         "R24_U1": {
-          "x": 332.74,
-          "y": 38.1
+          "x": 147.32,
+          "y": 78.74
         },
         "R25_U1": {
-          "x": 350.52,
-          "y": 38.1
+          "x": 162.56,
+          "y": 78.74
         },
         "R26_U1": {
-          "x": 157.48,
+          "x": 246.38,
           "y": 38.1
         },
         "R27_U1": {
-          "x": 332.74,
+          "x": 238.76,
           "y": 96.52
         },
         "R28_U1": {
-          "x": 104.14,
+          "x": 398.78000000000003,
           "y": 99.06
         },
+        "TP10_U1": {
+          "x": 261.62,
+          "y": 68.58
+        },
         "TP1_U1": {
-          "x": 368.3,
-          "y": 30.48
+          "x": 276.86,
+          "y": 68.58
+        },
+        "TP7_U1": {
+          "x": 177.8,
+          "y": 71.12
+        },
+        "TP8_U1": {
+          "x": 193.04,
+          "y": 71.12
+        },
+        "TP9_U1": {
+          "x": 208.28,
+          "y": 71.12
         },
         "U1_U1": {
           "x": 43.18,
           "y": 88.9
         },
         "Y1_U1": {
-          "x": 185.42000000000002,
+          "x": 274.32,
           "y": 30.48
         }
       },
       "rendered_validation": {
         "clearance_pairs": [],
         "clearance_violation_count": 0,
-        "final_power_text_count": 50,
+        "final_power_text_count": 52,
         "final_power_text_envelope_failures": [],
         "final_power_text_valid": true,
-        "item_count": 85,
+        "item_count": 92,
         "legal": true,
         "overflow_count": 0,
         "overflow_items": [],
         "overlap_count": 0,
         "overlap_pairs": [],
-        "score": 97.42,
+        "score": 97.36,
         "threshold_met": true
       },
       "routing": {
-        "bend_count": 72,
-        "bends_per_wire": 0.522,
-        "candidate_net_count": 21,
-        "crossing_count": 48,
-        "crossings_per_wire": 0.348,
+        "bend_count": 94,
+        "bends_per_wire": 0.57,
+        "candidate_net_count": 23,
+        "crossing_count": 87,
+        "crossings_per_wire": 0.527,
         "enabled": true,
-        "junction_count": 6,
+        "junction_count": 7,
         "legal": true,
         "obstacle_violation_count": 0,
-        "path_count": 66,
-        "routed_net_count": 21,
-        "score": 90.43,
+        "path_count": 71,
+        "routed_net_count": 23,
+        "score": 86.61,
         "threshold_met": true,
         "unrouted_net_count": 0,
         "unrouted_nets": [],
-        "wire_count": 138,
-        "wire_length": 5344.16
+        "wire_count": 165,
+        "wire_length": 6196.33
       },
       "sheet": "A3",
       "sheet_dimensions": [
         420.0,
         297.0
       ],
-      "spacing": 5.319020748032479,
+      "spacing": 5.185471858989787,
       "threshold_met": true
     }
   }

@@ -1,7 +1,7 @@
 {
   "name": "power",
   "description": "",
-  "tstamps": "/power-2244898858448/",
+  "tstamps": "/power-1941243331648/",
   "source_file": "power.kicad_sch",
   "components": {
     "J1": {
@@ -1010,6 +1010,88 @@
         }
       ]
     },
+    "Q7": {
+      "symbol": "Transistor_FET:AO3401A",
+      "ref": "Q7",
+      "value": "AO3401A",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "datasheet": "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf",
+      "description": "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23",
+      "properties": {
+        "ki_fp_filters": "SOT?23*"
+      },
+      "_extra_fields": {
+        "ki_fp_filters": "SOT?23*"
+      },
+      "pins": [
+        {
+          "pin_id": "1",
+          "name": "G",
+          "func": "input",
+          "unit": 1,
+          "x": -5.08,
+          "y": 0.0,
+          "length": 2.54,
+          "orientation": 0.0
+        },
+        {
+          "pin_id": "2",
+          "name": "S",
+          "func": "passive",
+          "unit": 1,
+          "x": 2.54,
+          "y": -5.08,
+          "length": 2.54,
+          "orientation": 90.0
+        },
+        {
+          "pin_id": "3",
+          "name": "D",
+          "func": "passive",
+          "unit": 1,
+          "x": 2.54,
+          "y": 5.08,
+          "length": 2.54,
+          "orientation": 270.0
+        }
+      ]
+    },
+    "R18": {
+      "symbol": "Device:R",
+      "ref": "R18",
+      "value": "100k",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "datasheet": "",
+      "description": "Resistor",
+      "properties": {
+        "ki_fp_filters": "R_*"
+      },
+      "_extra_fields": {
+        "ki_fp_filters": "R_*"
+      },
+      "pins": [
+        {
+          "pin_id": "1",
+          "name": "",
+          "func": "passive",
+          "unit": 1,
+          "x": 0.0,
+          "y": 3.81,
+          "length": 1.27,
+          "orientation": 270.0
+        },
+        {
+          "pin_id": "2",
+          "name": "",
+          "func": "passive",
+          "unit": 1,
+          "x": 0.0,
+          "y": -3.81,
+          "length": 1.27,
+          "orientation": 90.0
+        }
+      ]
+    },
     "U6": {
       "symbol": "Regulator_Linear:AP2112K-3.3",
       "ref": "U6",
@@ -2000,6 +2082,172 @@
         }
       ]
     },
+    "D2": {
+      "symbol": "Diode:SMAJ5.0A",
+      "ref": "D2",
+      "value": "SMAJ5.0A",
+      "footprint": "Diode_SMD:D_SMA",
+      "datasheet": "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet",
+      "description": "400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)",
+      "properties": {
+        "ki_fp_filters": "D*SMA*"
+      },
+      "_extra_fields": {
+        "ki_fp_filters": "D*SMA*"
+      },
+      "pins": [
+        {
+          "pin_id": "1",
+          "name": "A1",
+          "func": "passive",
+          "unit": 1,
+          "x": -3.81,
+          "y": 0.0,
+          "length": 2.54,
+          "orientation": 0.0
+        },
+        {
+          "pin_id": "2",
+          "name": "A2",
+          "func": "passive",
+          "unit": 1,
+          "x": 3.81,
+          "y": 0.0,
+          "length": 2.54,
+          "orientation": 180.0
+        }
+      ]
+    },
+    "TP2": {
+      "symbol": "Connector:TestPoint",
+      "ref": "TP2",
+      "value": "BATT_P",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "datasheet": "",
+      "description": "test point",
+      "properties": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "_extra_fields": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "pins": [
+        {
+          "pin_id": "1",
+          "name": "1",
+          "func": "passive",
+          "unit": 1,
+          "x": 0.0,
+          "y": 0.0,
+          "length": 2.54,
+          "orientation": 90.0
+        }
+      ]
+    },
+    "TP3": {
+      "symbol": "Connector:TestPoint",
+      "ref": "TP3",
+      "value": "VBAT_SYS",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "datasheet": "",
+      "description": "test point",
+      "properties": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "_extra_fields": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "pins": [
+        {
+          "pin_id": "1",
+          "name": "1",
+          "func": "passive",
+          "unit": 1,
+          "x": 0.0,
+          "y": 0.0,
+          "length": 2.54,
+          "orientation": 90.0
+        }
+      ]
+    },
+    "TP4": {
+      "symbol": "Connector:TestPoint",
+      "ref": "TP4",
+      "value": "+3V3",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "datasheet": "",
+      "description": "test point",
+      "properties": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "_extra_fields": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "pins": [
+        {
+          "pin_id": "1",
+          "name": "1",
+          "func": "passive",
+          "unit": 1,
+          "x": 0.0,
+          "y": 0.0,
+          "length": 2.54,
+          "orientation": 90.0
+        }
+      ]
+    },
+    "TP5": {
+      "symbol": "Connector:TestPoint",
+      "ref": "TP5",
+      "value": "+5V",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "datasheet": "",
+      "description": "test point",
+      "properties": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "_extra_fields": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "pins": [
+        {
+          "pin_id": "1",
+          "name": "1",
+          "func": "passive",
+          "unit": 1,
+          "x": 0.0,
+          "y": 0.0,
+          "length": 2.54,
+          "orientation": 90.0
+        }
+      ]
+    },
+    "TP6": {
+      "symbol": "Connector:TestPoint",
+      "ref": "TP6",
+      "value": "GND",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "datasheet": "",
+      "description": "test point",
+      "properties": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "_extra_fields": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "pins": [
+        {
+          "pin_id": "1",
+          "name": "1",
+          "func": "passive",
+          "unit": 1,
+          "x": 0.0,
+          "y": 0.0,
+          "length": 2.54,
+          "orientation": 90.0
+        }
+      ]
+    },
     "#FLG01": {
       "symbol": "power:PWR_FLAG",
       "ref": "#FLG01",
@@ -2272,6 +2520,15 @@
           }
         },
         {
+          "component": "SW1",
+          "pin": {
+            "number": "1",
+            "name": "A",
+            "type": "passive",
+            "unit": 1
+          }
+        },
+        {
           "component": "U6",
           "pin": {
             "number": "2",
@@ -2425,6 +2682,24 @@
           }
         },
         {
+          "component": "D2",
+          "pin": {
+            "number": "2",
+            "name": "A2",
+            "type": "passive",
+            "unit": 1
+          }
+        },
+        {
+          "component": "TP6",
+          "pin": {
+            "number": "1",
+            "name": "1",
+            "type": "passive",
+            "unit": 1
+          }
+        },
+        {
           "component": "#FLG01",
           "pin": {
             "number": "1",
@@ -2510,6 +2785,15 @@
           "pin": {
             "number": "1",
             "name": "",
+            "type": "passive",
+            "unit": 1
+          }
+        },
+        {
+          "component": "D2",
+          "pin": {
+            "number": "1",
+            "name": "A1",
             "type": "passive",
             "unit": 1
           }
@@ -2650,19 +2934,28 @@
           }
         },
         {
-          "component": "SW1",
+          "component": "Q7",
           "pin": {
             "number": "2",
-            "name": "B",
+            "name": "S",
             "type": "passive",
             "unit": 1
           }
         },
         {
-          "component": "SW1",
+          "component": "R18",
           "pin": {
-            "number": "5",
-            "name": "B",
+            "number": "2",
+            "name": "",
+            "type": "passive",
+            "unit": 1
+          }
+        },
+        {
+          "component": "TP2",
+          "pin": {
+            "number": "1",
+            "name": "1",
             "type": "passive",
             "unit": 1
           }
@@ -3007,22 +3300,49 @@
       "impedance": null,
       "properties": {}
     },
-    "VBAT_SYS": {
+    "Q7_G": {
       "nodes": [
         {
           "component": "SW1",
           "pin": {
-            "number": "1",
-            "name": "A",
+            "number": "2",
+            "name": "B",
             "type": "passive",
             "unit": 1
           }
         },
         {
-          "component": "SW1",
+          "component": "Q7",
           "pin": {
-            "number": "4",
-            "name": "A",
+            "number": "1",
+            "name": "G",
+            "type": "input",
+            "unit": 1
+          }
+        },
+        {
+          "component": "R18",
+          "pin": {
+            "number": "1",
+            "name": "",
+            "type": "passive",
+            "unit": 1
+          }
+        }
+      ],
+      "is_power": false,
+      "power_symbol": null,
+      "trace_current": null,
+      "impedance": null,
+      "properties": {}
+    },
+    "VBAT_SYS": {
+      "nodes": [
+        {
+          "component": "Q7",
+          "pin": {
+            "number": "3",
+            "name": "D",
             "type": "passive",
             "unit": 1
           }
@@ -3118,6 +3438,15 @@
           }
         },
         {
+          "component": "TP3",
+          "pin": {
+            "number": "1",
+            "name": "1",
+            "type": "passive",
+            "unit": 1
+          }
+        },
+        {
           "component": "#FLG05",
           "pin": {
             "number": "1",
@@ -3158,6 +3487,15 @@
           "pin": {
             "number": "1",
             "name": "",
+            "type": "passive",
+            "unit": 1
+          }
+        },
+        {
+          "component": "TP4",
+          "pin": {
+            "number": "1",
+            "name": "1",
             "type": "passive",
             "unit": 1
           }
@@ -3419,6 +3757,15 @@
           "pin": {
             "number": "1",
             "name": "",
+            "type": "passive",
+            "unit": 1
+          }
+        },
+        {
+          "component": "TP5",
+          "pin": {
+            "number": "1",
+            "name": "1",
             "type": "passive",
             "unit": 1
           }

@@ -1,9 +1,11 @@
 """CanSat MCU sheet - circuit_synth. Run with the kicad_schematic_generate python."""
 
+import json
 import os
 import re
 import shutil
 import subprocess
+import sys
 import uuid
 from pathlib import Path
 
@@ -94,6 +96,16 @@ def build():
     part("Connector_Generic:Conn_01x05", "J7", "EXPANSION",
          "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",
          {1: "+5V", 2: "+3V3", 3: "EXP_TX", 4: "EXP_RX", 5: "GND"})
+    # I2C expansion header (shared I2C1 bus)
+    part("Connector_Generic:Conn_01x04", "J8", "I2C",
+         "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+         {1: "+3V3", 2: "GND", 3: "I2C1_SCL", 4: "I2C1_SDA"})
+
+    # Test points on the MCU-side buses
+    for ref, name in (("TP7", "I2C1_SCL"), ("TP8", "I2C1_SDA"),
+                      ("TP9", "DBG_TX"), ("TP10", "DBG_RX")):
+        part("Connector:TestPoint", ref, name,
+             "TestPoint:TestPoint_Pad_D1.5mm", {1: name})
 
     # Status LEDs (pin 1 = K, pin 2 = A)
     for led, r, signal, mid in (("LED3", "R24", "LED_ACT", "LED3_A"),
@@ -141,19 +153,48 @@ def main():
     design = build()
     json_path = out / "mcu.json"
     design.generate_json_netlist(str(json_path))
-    result = SchematicGenerator(str(out.parent), out.name).generate_project(
-        json_file=str(json_path),
-        force_regenerate=True,
-        generate_pcb=False,
-        placement_algorithm="hierarchical",
-        schematic_placement_config={"route_wires": True},
-    )
-    if not result.get("success", True):
-        raise RuntimeError(result.get("error", "KiCad generation failed"))
+
+    # Connectivity comes from mcu.json (unchanged parts/values/pins). The drawing is
+    # emitted with short pin stubs + global net labels instead of long wires, and the
+    # no-connect markers are written from the netlist instead of hand-editing the sheet.
+    sys.path.insert(0, str(out.parents[2] / "tools"))
+    from label_emitter import emit, parse, dump, kids
+
+    symbols_ref = out / "lib_symbols.sexp"   # pristine lib_symbols source
+    if not symbols_ref.exists():
+        result = SchematicGenerator(str(out.parent), out.name).generate_project(
+            json_file=str(json_path),
+            force_regenerate=True,
+            generate_pcb=False,
+            placement_algorithm="hierarchical",
+            schematic_placement_config={"route_wires": True},
+        )
+        if not result.get("success", True):
+            raise RuntimeError(result.get("error", "KiCad generation failed"))
+        sch = out / f"{out.name}.kicad_sch"
+        rpt = out.parents[2] / "erc_mcu.rpt"
+        mark_unused(sch, erc(sch, rpt))       # first pass only: park the NC markers
+        node = parse(sch.read_text(encoding="utf-8"))
+        symbols_ref.write_text(dump(kids(node, "lib_symbols")[0]), encoding="utf-8")
+
     sch = out / f"{out.name}.kicad_sch"
-    rpt = out.parents[2] / "erc_mcu.rpt"
-    mark_unused(sch, erc(sch, rpt))
-    print(erc(sch, rpt))
+    info = emit(str(json_path), str(symbols_ref), str(sch), "CanSat - MCU")
+
+    # The emitter no-connects every unconnected pin; confirm that set is exactly UNUSED.
+    data = json.loads(json_path.read_text(encoding="utf-8"))
+    connected = set()
+    for net in data["nets"].values():
+        for node in net["nodes"]:
+            connected.add((node["component"], str(node["pin"]["number"])))
+    all_pins = set()
+    for ref, comp in data["components"].items():
+        for pin in comp.get("pins", []):
+            all_pins.add((ref, str(pin["pin_id"])))
+    expected = {(ref, str(n)) for ref, nums in UNUSED.items() for n in nums}
+    nc_expected = {(r, p) for r, p in all_pins - connected}
+    if nc_expected != expected:
+        print("WARNING: no-connect set differs from UNUSED:", sorted(nc_expected ^ expected))
+    print("GENERATED OK:", json_path, info, "no-connects:", len(nc_expected))
 
 
 if __name__ == "__main__":

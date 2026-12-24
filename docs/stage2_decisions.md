@@ -17,3 +17,13 @@ STATUS NOTE (library + schematic state)
 - FS8205A footprint: Package_SO:TSSOP-8_4.4x3mm_P0.65mm.
 - E22 pad size 1.0 x 1.8 mm is an ASSUMPTION - not yet confirmed against the module mechanical drawing.
 - generated/power/schematic currently reports 9 ERC errors (content not yet reviewed/triaged).
+
+STATUS NOTE (label-style power + MCU sheets, full project rebuilt)
+- Power and MCU sheets are now drawn as short pin stubs (2.54 mm) ending in global net labels instead of long wires; parts, values, footprints and pin-to-net assignments are unchanged from the circuit JSON (generated/power/schematic/power.json, generated/mcu/schematic/mcu.json).
+- Emitter: tools/label_emitter.py; each sheet generate.py builds the JSON as before, then emits the label-style schematic. Full project assembled by tools/join_sheets.py.
+- VBAT_ADC and 5V_EN are global labels on both power and mcu sheets, so they now join across the two sheets (previously local labels on MCU only: ERC isolated_pin_label).
+- PWR_FLAG kept on VDDA (#FLG22, MCU sheet, fed through FB1). The redundant MCU flags on +3V3/GND/+5V are dropped in the joined project because the power sheet supplies those rails.
+- Removed the unconnected +3V3/GND labels that had been left on the lora, storage and sensors sheets (they were the stubs of dropped temporary PWR_FLAGs).
+- Full-project ERC: 0 errors, 3 warnings (lib_symbol_mismatch MMBT3904 vs stock lib; 2x pin_to_pin Bidirectional/Power output on GND caused by the PWR_FLAG on GND).
+- Standalone ERC: power 0 violations; mcu 0 errors, 20 warnings (19 isolated_pin_label for signals that connect on other sheets + MMBT3904 mismatch).
+- Netlist review with every net and its connected pins: docs/netlist_review.md. Geometry audit (tools/geom_audit.py): no overlaps, no pin collisions.

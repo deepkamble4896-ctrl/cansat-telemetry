@@ -1,7 +1,7 @@
 {
   "name": "mcu",
   "description": "",
-  "tstamps": "/mcu-2569481519520/",
+  "tstamps": "/mcu-1800305831056/",
   "source_file": "mcu.kicad_sch",
   "components": {
     "U1": {
@@ -1536,6 +1536,166 @@
         }
       ]
     },
+    "J8": {
+      "symbol": "Connector_Generic:Conn_01x04",
+      "ref": "J8",
+      "value": "I2C",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "datasheet": "",
+      "description": "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)",
+      "properties": {
+        "ki_fp_filters": "Connector*:*_1x??_*"
+      },
+      "_extra_fields": {
+        "ki_fp_filters": "Connector*:*_1x??_*"
+      },
+      "pins": [
+        {
+          "pin_id": "1",
+          "name": "Pin_1",
+          "func": "passive",
+          "unit": 1,
+          "x": -5.08,
+          "y": 2.54,
+          "length": 3.81,
+          "orientation": 0.0
+        },
+        {
+          "pin_id": "2",
+          "name": "Pin_2",
+          "func": "passive",
+          "unit": 1,
+          "x": -5.08,
+          "y": 0.0,
+          "length": 3.81,
+          "orientation": 0.0
+        },
+        {
+          "pin_id": "3",
+          "name": "Pin_3",
+          "func": "passive",
+          "unit": 1,
+          "x": -5.08,
+          "y": -2.54,
+          "length": 3.81,
+          "orientation": 0.0
+        },
+        {
+          "pin_id": "4",
+          "name": "Pin_4",
+          "func": "passive",
+          "unit": 1,
+          "x": -5.08,
+          "y": -5.08,
+          "length": 3.81,
+          "orientation": 0.0
+        }
+      ]
+    },
+    "TP7": {
+      "symbol": "Connector:TestPoint",
+      "ref": "TP7",
+      "value": "I2C1_SCL",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "datasheet": "",
+      "description": "test point",
+      "properties": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "_extra_fields": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "pins": [
+        {
+          "pin_id": "1",
+          "name": "1",
+          "func": "passive",
+          "unit": 1,
+          "x": 0.0,
+          "y": 0.0,
+          "length": 2.54,
+          "orientation": 90.0
+        }
+      ]
+    },
+    "TP8": {
+      "symbol": "Connector:TestPoint",
+      "ref": "TP8",
+      "value": "I2C1_SDA",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "datasheet": "",
+      "description": "test point",
+      "properties": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "_extra_fields": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "pins": [
+        {
+          "pin_id": "1",
+          "name": "1",
+          "func": "passive",
+          "unit": 1,
+          "x": 0.0,
+          "y": 0.0,
+          "length": 2.54,
+          "orientation": 90.0
+        }
+      ]
+    },
+    "TP9": {
+      "symbol": "Connector:TestPoint",
+      "ref": "TP9",
+      "value": "DBG_TX",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "datasheet": "",
+      "description": "test point",
+      "properties": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "_extra_fields": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "pins": [
+        {
+          "pin_id": "1",
+          "name": "1",
+          "func": "passive",
+          "unit": 1,
+          "x": 0.0,
+          "y": 0.0,
+          "length": 2.54,
+          "orientation": 90.0
+        }
+      ]
+    },
+    "TP10": {
+      "symbol": "Connector:TestPoint",
+      "ref": "TP10",
+      "value": "DBG_RX",
+      "footprint": "TestPoint:TestPoint_Pad_D1.5mm",
+      "datasheet": "",
+      "description": "test point",
+      "properties": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "_extra_fields": {
+        "ki_fp_filters": "Pin* Test*"
+      },
+      "pins": [
+        {
+          "pin_id": "1",
+          "name": "1",
+          "func": "passive",
+          "unit": 1,
+          "x": 0.0,
+          "y": 0.0,
+          "length": 2.54,
+          "orientation": 90.0
+        }
+      ]
+    },
     "R24": {
       "symbol": "Device:R",
       "ref": "R24",
@@ -2125,6 +2285,15 @@
           }
         },
         {
+          "component": "J8",
+          "pin": {
+            "number": "1",
+            "name": "Pin_1",
+            "type": "passive",
+            "unit": 1
+          }
+        },
+        {
           "component": "BZ1",
           "pin": {
             "number": "1",
@@ -2462,6 +2631,15 @@
           "pin": {
             "number": "5",
             "name": "Pin_5",
+            "type": "passive",
+            "unit": 1
+          }
+        },
+        {
+          "component": "J8",
+          "pin": {
+            "number": "2",
+            "name": "Pin_2",
             "type": "passive",
             "unit": 1
           }
@@ -2969,6 +3147,15 @@
             "type": "passive",
             "unit": 1
           }
+        },
+        {
+          "component": "TP9",
+          "pin": {
+            "number": "1",
+            "name": "1",
+            "type": "passive",
+            "unit": 1
+          }
         }
       ],
       "is_power": false,
@@ -2993,6 +3180,15 @@
           "pin": {
             "number": "3",
             "name": "Pin_3",
+            "type": "passive",
+            "unit": 1
+          }
+        },
+        {
+          "component": "TP10",
+          "pin": {
+            "number": "1",
+            "name": "1",
             "type": "passive",
             "unit": 1
           }
@@ -3194,6 +3390,24 @@
             "type": "bidirectional",
             "unit": 1
           }
+        },
+        {
+          "component": "J8",
+          "pin": {
+            "number": "3",
+            "name": "Pin_3",
+            "type": "passive",
+            "unit": 1
+          }
+        },
+        {
+          "component": "TP7",
+          "pin": {
+            "number": "1",
+            "name": "1",
+            "type": "passive",
+            "unit": 1
+          }
         }
       ],
       "is_power": false,
@@ -3210,6 +3424,24 @@
             "number": "59",
             "name": "PB7",
             "type": "bidirectional",
+            "unit": 1
+          }
+        },
+        {
+          "component": "J8",
+          "pin": {
+            "number": "4",
+            "name": "Pin_4",
+            "type": "passive",
+            "unit": 1
+          }
+        },
+        {
+          "component": "TP8",
+          "pin": {
+            "number": "1",
+            "name": "1",
+            "type": "passive",
             "unit": 1
           }
         }

@@ -17,6 +17,7 @@ Power chain (docs/stage1_plan.md + docs/stage2_decisions.md):
 """
 
 import os
+import sys
 from pathlib import Path
 
 # Library paths BEFORE importing circuit_synth (stock symbols + project custom lib)
@@ -58,6 +59,7 @@ def build():
     ls_gate = Net("LS_GATE")        # load-switch P-FET gate node
     vbat_adc = Net("VBAT_ADC")      # battery sense node to MCU ADC
     en5 = Net("5V_EN")              # boost enable from MCU
+    q7_g = Net("Q7_G")              # high-side switch Q7 gate (SW1.2)
 
     # ---- USB-C input ------------------------------------------------------
     j1 = Component(
@@ -180,14 +182,26 @@ def build():
     r10["2"] += batt_n     # gate to system ground (P-) -> FET on
 
     # ---- main switch SW1 (DPDT slide, JS202011CQN) ------------------------
+    # SW1 now only switches the gate of the high-side P-FET Q7; it carries no
+    # battery current. Pole 1 is used (2 = gate, 1 = GND); pins 3-6 are unconnected.
     sw1 = Component(symbol="Switch:SW_Slide_DPDT", ref="SW1",
                     value="JS202011CQN",
                     footprint="Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight")
-    sw1["2"] += batt_p    # pole1 common B (cell +)
-    sw1["1"] += vbat_sys   # pole1 throw A -> Q3 drain
-    sw1["5"] += batt_p    # pole2 common B (protected negative, pre-switch)
-    sw1["4"] += vbat_sys       # pole2 throw A -> system ground
-    # sw1["3"], sw1["6"] unused throws left floating
+    sw1["2"] += q7_g      # pole1 common B -> Q7 gate
+    sw1["1"] += gnd       # pole1 throw A -> GND (gate low = Q7 on)
+    # sw1["3"], sw1["4"], sw1["5"], sw1["6"] left unconnected (no-connect)
+
+    # ---- high-side battery switch Q7 (AO3401A P-channel) ------------------
+    # S = BATT_P, D = VBAT_SYS, 100k gate-to-source keeps Q7 off with SW1 open
+    q7 = Component(symbol="Transistor_FET:AO3401A", ref="Q7", value="AO3401A",
+                   footprint="Package_TO_SOT_SMD:SOT-23")
+    q7["1"] += q7_g       # G
+    q7["2"] += batt_p     # S
+    q7["3"] += vbat_sys   # D
+    r18 = Component(symbol="Device:R", ref="R18", value="100k",
+                    footprint="Resistor_SMD:R_0603_1608Metric")
+    r18["1"] += q7_g
+    r18["2"] += batt_p    # gate pull-up to source
 
     # ---- 3.3 V rail: U6 AP2112K-3.3 ---------------------------------------
     u6 = Component(symbol="Regulator_Linear:AP2112K-3.3", ref="U6",
@@ -323,6 +337,20 @@ def build():
     c13["1"] += vbat_adc
     c13["2"] += gnd
 
+    # ---- VBUS TVS: SMAJ5.0A unidirectional, 5 V standoff -------------------
+    d2 = Component(symbol="Diode:SMAJ5.0A", ref="D2", value="SMAJ5.0A",
+                   footprint="Diode_SMD:D_SMA")
+    d2["1"] += vbus      # K (cathode) to VBUS
+    d2["2"] += gnd       # A to GND
+
+    # ---- test points on the power rails ------------------------------------
+    for ref, netname, net in (("TP2", "BATT_P", batt_p), ("TP3", "VBAT_SYS", vbat_sys),
+                              ("TP4", "+3V3", v3v3), ("TP5", "+5V", v5),
+                              ("TP6", "GND", gnd)):
+        tp = Component(symbol="Connector:TestPoint", ref=ref, value=netname,
+                       footprint="TestPoint:TestPoint_Pad_D1.5mm")
+        tp["1"] += net
+
     # ---- PWR_FLAGs: externally supplied / passive-driven rails ------------
     for ref, net in (("#FLG01", gnd), ("#FLG02", vbus), ("#FLG03", vcc_dw),
                      ("#FLG04", batt_n), ("#FLG05", vbat_sys), ("#FLG06", v5)):
@@ -335,16 +363,31 @@ def main():
     design = build()
     json_path = out / "power.json"
     design.generate_json_netlist(str(json_path))
-    result = SchematicGenerator(str(out.parent), out.name).generate_project(
-        json_file=str(json_path),
-        force_regenerate=True,
-        generate_pcb=False,
-        placement_algorithm="hierarchical",
-        schematic_placement_config={"route_wires": True},
-    )
-    if not result.get("success", True):
-        raise RuntimeError(result.get("error", "KiCad generation failed"))
-    print("GENERATED OK:", json_path)
+
+    # Connectivity comes from power.json (unchanged parts/values/pins). The drawing
+    # is emitted with short pin stubs + global net labels instead of long wires.
+    sys.path.insert(0, str(out.parents[2] / "tools"))
+    from label_emitter import emit, parse, dump, kids
+
+    symbols_ref = out / "lib_symbols.sexp"   # pristine lib_symbols source
+    if not symbols_ref.exists():
+        # first run after a fresh checkout: run the plugin generator once to obtain
+        # the flattened lib_symbols block, then keep it as the symbol reference
+        result = SchematicGenerator(str(out.parent), out.name).generate_project(
+            json_file=str(json_path),
+            force_regenerate=True,
+            generate_pcb=False,
+            placement_algorithm="hierarchical",
+            schematic_placement_config={"route_wires": True},
+        )
+        if not result.get("success", True):
+            raise RuntimeError(result.get("error", "KiCad generation failed"))
+        node = parse((out / f"{out.name}.kicad_sch").read_text(encoding="utf-8"))
+        symbols_ref.write_text(dump(kids(node, "lib_symbols")[0]), encoding="utf-8")
+
+    sch = out / f"{out.name}.kicad_sch"
+    info = emit(str(json_path), str(symbols_ref), str(sch), "CanSat - Power")
+    print("GENERATED OK:", json_path, info)
 
 
 if __name__ == "__main__":
