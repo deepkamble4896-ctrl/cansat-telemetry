@@ -4,6 +4,8 @@ sim2_ap2112_vin_sweep
 Vsrc in 0 0
 I150 n150 0 150m
 B150 n150 0 V={MIN(3.3, V(in) - 150m*416.667m)}
+I313 n313 0 313m
+B313 n313 0 V={MIN(3.3, V(in) - 313m*416.667m)}
 I5 n5 0 5m
 B5 n5 0 V={MIN(3.3, V(in) - 5m*416.667m)}
 .options TEMP=27

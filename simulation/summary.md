@@ -10,22 +10,22 @@ Scripts in `simulation/` were written with Agent-EDA and run with Python 3.15 an
 | Battery | ADC voltage | Source |
 |---|---|---|
 | 4.2 V | 1.700 V | simulated |
-| 3.0 V | 1.214 V | calculated |
+| 3.0 V | 1.214 V | simulated |
 
-Divider drain at 4.2 V: 2.5 uA (calculated). See `results/sim1_measurements.csv`.
+Divider drain at 4.2 V: 2.5 uA (simulated). See `results/sim1_measurements.csv`.
 
-### Sim 2: 3.3 V rail load step, 5 mA to 150 mA (C = 150.11 uF)
-| Quantity | Value |
-|---|---|
-| Before step | 3.2979 V |
-| Minimum | 3.2375 V |
-| Droop | 60.4 mV |
-| Time constant | 67.6 us (analytic 62.5 us) |
-| Model dropout knee at 150 mA | 3.36 V battery-side input |
+### Sim 2: 3.3 V rail load steps, 5 mA to 150 mA and 5 mA to 313 mA peak (C = 150.11 uF)
+| Quantity | 150 mA step | 313 mA step |
+|---|---|---|
+| Before step | 3.2979 V | 3.2979 V |
+| Minimum | 3.2375 V | 3.1696 V |
+| Droop | 60.4 mV | 128.3 mV |
+| Time constant | 67.6 us (analytic 62.5 us) | 67.6 us (analytic 62.5 us) |
+| Recovery to 10 mV / 1 % band after step-down | 127.6 / 52.9 us | 174.7 / 100.0 us |
+| Model dropout knee | 3.36 V | 3.43 V battery-side input |
 
-The design's peak budget is 313 mA, higher than the simulated step. Calculated with the same model
-(not simulated): droop about 128 mV, minimum about 3.17 V, dropout knee about 3.43 V.
-The Stage 1 plan gives about 3.55 V as the input needed at peak.
+The 313 mA step is the design peak budget from the Stage 1 plan, which gives about 3.55 V as the
+input needed at peak. In this model the 313 mA knee is 3.43 V, so about 120 mV of margin.
 No droop or recovery limit is documented, so there is no pass/fail result.
 
 ### Sim 3: 5 V boost feedback divider (R16 = 73.2k, R17 = 10k)
@@ -54,7 +54,7 @@ Recommendation: use 1 % resistors. Output tolerance requirement is not documente
   and a cable on J8 would add to it.
 
 ## 3. Open items
-- Simulate or bench-test the 313 mA peak.
+- Bench-test the 313 mA peak (simulated in Sim 2; regulator loop response and capacitor ESR not modelled).
 - Stop SD logging at low battery (about 3.0 V).
 - Confirm the I2C speed used by firmware and measure rise time on hardware.
 - Check the I2C limits against UM10204.

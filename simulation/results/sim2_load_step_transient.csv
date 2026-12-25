@@ -1,6 +1,6 @@
 # Sim2 AP2112 load step transient -- generic first-order model
 # netlist: simulation/netlists/sim2_ap2112_load_step.cir
-# generated: 2026-12-25T11:52:41.969714
+# generated: 2026-12-25T16:57:17.984131
 # Rpass=0.416667 ohm, C_rail=150.11 uF, step 5mA->150mA @1ms, back @3ms
 time_s,vout_V,iload_A
 0,3.29791667,0.005

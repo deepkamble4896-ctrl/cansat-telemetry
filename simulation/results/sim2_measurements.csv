@@ -10,3 +10,13 @@ stepdown_recovery_10mV,0.000127565548,s,after 3 ms step-down
 stepdown_recovery_1pct,5.28936217e-05,s,after 3 ms step-down
 stepdown_overshoot,1.73550063e-12,V,none expected in first-order model
 vin_knee_150mA_model,3.3625,V,linear extrapolation of 250mV@600mA
+v_pre_step_313ma,3.29791667,V,mean 0.3-0.9 ms
+v_min_stepup_313ma,3.16958323,V,first reached within 1 mV at t=1.309 ms
+droop_pre_to_min_313ma,0.128333436,V,308 mA * Rpass analytic 128.3 mV
+v_post_plateau_313ma,3.16958323,V,mean 2.4-2.9 ms
+v_final_5mA_313ma,3.29791666,V,mean 4.4-4.9 ms
+tau_eff_313ma,6.75921063e-05,s,63.2% droop point; Rpass*C analytic 62.5 us
+stepdown_recovery_10mV_313ma,0.000174685204,s,after 3 ms step-down
+stepdown_recovery_1pct_313ma,0.000100012654,s,after 3 ms step-down
+stepdown_overshoot_313ma,3.79651866e-12,V,none expected in first-order model
+vin_knee_313mA_model,3.43041667,V,linear extrapolation of 250mV@600mA

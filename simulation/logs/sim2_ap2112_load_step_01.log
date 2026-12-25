@@ -1,4 +1,4 @@
-== 2026-12-25T11:52:41.958368 ==
+== 2026-12-25T16:57:17.954109 ==
 sim2_ap2112_load_step
 * Generic first-order AP2112 model (no vendor model; see summary.md sec.4)
 * Vset 3.3 V behind Rpass = 250mV/600mA = 0.4167 ohm (stage1_plan.md:67)
