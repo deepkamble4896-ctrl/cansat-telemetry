@@ -1,4 +1,4 @@
-== 2026-12-25T11:15:51.604391 ==
+== 2026-12-25T11:52:41.964781 ==
 sim2_ap2112_vin_sweep
 * First-order dropout-aware model: Vout = MIN(3.3, Vin - Iload*Rpass)
 * Fixed-load approximation; knee is linear extrapolation of 250mV@600mA spec

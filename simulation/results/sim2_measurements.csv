@@ -1,0 +1,12 @@
+# Sim2 measurements -- generic first-order model; criterion UNKNOWN
+# metric,value,unit,note
+v_pre_step,3.29791667,V,mean 0.3-0.9 ms
+v_min_stepup,3.23749995,V,first reached within 1 mV at t=1.262 ms
+droop_pre_to_min,0.060416715,V,145 mA * Rpass analytic 60.4 mV
+v_post_plateau,3.23749995,V,mean 2.4-2.9 ms
+v_final_5mA,3.29791666,V,mean 4.4-4.9 ms
+tau_eff,6.75921063e-05,s,63.2% droop point; Rpass*C analytic 62.5 us
+stepdown_recovery_10mV,0.000127565548,s,after 3 ms step-down
+stepdown_recovery_1pct,5.28936217e-05,s,after 3 ms step-down
+stepdown_overshoot,1.73550063e-12,V,none expected in first-order model
+vin_knee_150mA_model,3.3625,V,linear extrapolation of 250mV@600mA

@@ -1,0 +1,12 @@
+# Sim4 I2C rise-time summary -- generic RC model, Cbus swept
+# Rpu=4700 ohm (R501=R502=4.7k), VDD=3.3 V, tr limit 300 ns (UM10204 FM)
+# cbus_pF,tr_sim_ns,tr_analytic_ns,tau_ns,meets_300ns
+25.0,99.56,99.56,117.50,yes
+50.0,199.11,199.12,235.00,yes
+75.0,298.67,298.67,352.50,yes
+100.0,398.23,398.23,470.00,no
+150.0,597.34,597.35,705.00,no
+200.0,796.46,796.46,940.00,no
+300.0,1194.69,1194.69,1410.00,no
+400.0,1592.92,1592.92,1880.00,no
+# cmax_for_300ns_pF,75.33,,,

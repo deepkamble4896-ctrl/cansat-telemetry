@@ -1,0 +1,7 @@
+# Sim3 measurements -- passive divider model
+# metric,value,unit,note
+setpoint_simulated,4.992000,V,first crossing of V(fb)=0.6 V
+setpoint_ideal,4.992000,V,0.6*(1+R16/R17)
+deviation_vs_5V,-0.008000,V,%: -0.16%
+divider_current,6e-05,A,= V(fb)/R17 at setpoint
+fb_slope_dVfb_dVout,0.120192308,,R17/(R16+R17)
