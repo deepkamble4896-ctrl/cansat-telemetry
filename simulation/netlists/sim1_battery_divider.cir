@@ -1,0 +1,11 @@
+sim1_battery_divider
+* Battery voltage monitor: VBAT_SYS -- R14 -- VBAT_ADC -- R15 -- GND, C13 on node
+* Values from simulation/inputs/cansat_kicad.net (kicad-cli export).
+* Generic model: ideal ADC input on VBAT_ADC (no leakage modeled).
+Vbat vbat_sys 0 DC 0
+R14 vbat_sys vbat_adc 1Meg
+R15 vbat_adc 0 680k
+C13 vbat_adc 0 100n
+.options TEMP=27
+.dc Vbat 2.5 4.5 0.005
+.end

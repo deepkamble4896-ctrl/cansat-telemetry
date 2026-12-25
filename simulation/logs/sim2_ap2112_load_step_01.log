@@ -1,0 +1,45 @@
+== 2026-12-25T11:15:51.600663 ==
+sim2_ap2112_load_step
+* Generic first-order AP2112 model (no vendor model; see summary.md sec.4)
+* Vset 3.3 V behind Rpass = 250mV/600mA = 0.4167 ohm (stage1_plan.md:67)
+* Rail caps enumerated from netlist export; ESR/loop dynamics NOT modeled
+Vset set 0 DC 3.3
+Rpass set vout 416.667m
+CC8 vout 0 10u
+CC9 vout 0 100n
+CC20 vout 0 100n
+CC21 vout 0 100n
+CC22 vout 0 100n
+CC23 vout 0 100n
+CC24 vout 0 100n
+CC25 vout 0 4.7u
+CC301 vout 0 100n
+CC302 vout 0 10u
+CC303 vout 0 100u
+CC401 vout 0 100n
+CC402 vout 0 100n
+CC403 vout 0 22u
+CC501 vout 0 100n
+CC502 vout 0 100n
+CC503 vout 0 100n
+CC504 vout 0 2.2u
+CC505 vout 0 10n
+Iload vout ls_mid DC 5m PULSE(5m 150m 1m 10u 10u 2m 4m)
+Vls ls_mid 0 DC 0
+.options TEMP=27
+.tran 1u 5m
+.end
+
+== ngspice stdout ==
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Using SPARSE 1.3 as Direct Linear Solver
+Initial Transient Solution
+--------------------------
+Node                                   Voltage
+----                                   -------
+set                                        3.3
+vout                                   3.29792
+ls_mid                                       0
+vls#branch                               0.005
+vset#branch                             -0.005
+No. of Data Rows : 5020
