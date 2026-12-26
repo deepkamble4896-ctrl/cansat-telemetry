@@ -26190,7 +26190,7 @@
 	(segment
 		(start 98.5 65.27)
 		(end 100.2 65.27)
-		(width 0.9)
+		(width 0.37)
 		(locked yes)
 		(layer "F.Cu")
 		(net "LORA_ANT_MOD")
@@ -26199,7 +26199,7 @@
 	(segment
 		(start 100.2 65.27)
 		(end 101.7 65.27)
-		(width 1.7)
+		(width 0.37)
 		(locked yes)
 		(layer "F.Cu")
 		(net "LORA_ANT_MOD")
@@ -26208,7 +26208,7 @@
 	(segment
 		(start 101.7 65.27)
 		(end 102.275 65.27)
-		(width 0.9)
+		(width 0.37)
 		(locked yes)
 		(layer "F.Cu")
 		(net "LORA_ANT_MOD")
@@ -28505,7 +28505,7 @@
 	(segment
 		(start 103.925 65.27)
 		(end 104.5 65.27)
-		(width 0.9)
+		(width 0.37)
 		(locked yes)
 		(layer "F.Cu")
 		(net "LORA_ANT")
@@ -28514,7 +28514,7 @@
 	(segment
 		(start 104.5 65.27)
 		(end 106.6 65.27)
-		(width 1.7)
+		(width 0.37)
 		(locked yes)
 		(layer "F.Cu")
 		(net "LORA_ANT")
@@ -28523,7 +28523,7 @@
 	(segment
 		(start 106.6 65.27)
 		(end 107.565 65.27)
-		(width 0.9)
+		(width 0.37)
 		(locked yes)
 		(layer "F.Cu")
 		(net "LORA_ANT")
