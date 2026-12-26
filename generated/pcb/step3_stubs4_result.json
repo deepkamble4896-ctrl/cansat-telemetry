@@ -1,0 +1,214 @@
+{
+ "in": "generated/pcb/step3_stubs3.kicad_pcb",
+ "out": "generated/pcb/step3_stubs4.kicad_pcb",
+ "route_max": 4.5,
+ "connected": 2,
+ "fail": 21,
+ "skip": 2,
+ "results": [
+  {
+   "ref": "LED1",
+   "pin": "1",
+   "net": "GND",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 1
+  },
+  {
+   "ref": "R17",
+   "pin": "2",
+   "net": "GND",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 4
+  },
+  {
+   "ref": "U502",
+   "pin": "1",
+   "net": "GND",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 6
+  },
+  {
+   "ref": "U502",
+   "pin": "5",
+   "net": "+3V3",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 1
+  },
+  {
+   "ref": "U502",
+   "pin": "6",
+   "net": "GND",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 5
+  },
+  {
+   "ref": "U502",
+   "pin": "7",
+   "net": "GND",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 5
+  },
+  {
+   "ref": "U502",
+   "pin": "8",
+   "net": "+3V3",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 3
+  },
+  {
+   "ref": "U502",
+   "pin": "12",
+   "net": "+3V3",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 3
+  },
+  {
+   "ref": "U1",
+   "pin": "12",
+   "net": "GND",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 7
+  },
+  {
+   "ref": "U1",
+   "pin": "18",
+   "net": "GND",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 5
+  },
+  {
+   "ref": "U1",
+   "pin": "19",
+   "net": "+3V3",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 1
+  },
+  {
+   "ref": "U1",
+   "pin": "31",
+   "net": "GND",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 4
+  },
+  {
+   "ref": "U1",
+   "pin": "48",
+   "net": "+3V3",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 2
+  },
+  {
+   "ref": "U1",
+   "pin": "63",
+   "net": "GND",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 4
+  },
+  {
+   "ref": "C10",
+   "pin": "2",
+   "net": "GND",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 3
+  },
+  {
+   "ref": "U6",
+   "pin": "2",
+   "net": "GND",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 6
+  },
+  {
+   "ref": "U301",
+   "pin": "10",
+   "net": "GND",
+   "status": "ok",
+   "via": [
+    30.251,
+    38.649
+   ],
+   "len_mm": 2.282
+  },
+  {
+   "ref": "U7",
+   "pin": "2",
+   "net": "GND",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 1
+  },
+  {
+   "ref": "C303",
+   "pin": "2",
+   "net": "GND",
+   "status": "ok",
+   "via": [
+    31.1,
+    28.08
+   ],
+   "len_mm": 1.032
+  },
+  {
+   "ref": "C23",
+   "pin": "1",
+   "net": "+3V3",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 2
+  },
+  {
+   "ref": "C505",
+   "pin": "2",
+   "net": "GND",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 5
+  },
+  {
+   "ref": "C403",
+   "pin": "1",
+   "net": "+3V3",
+   "status": "skip",
+   "reason": "inside keep-out"
+  },
+  {
+   "ref": "C403",
+   "pin": "2",
+   "net": "GND",
+   "status": "skip",
+   "reason": "inside keep-out"
+  },
+  {
+   "ref": "R501",
+   "pin": "1",
+   "net": "+3V3",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 3
+  },
+  {
+   "ref": "C302",
+   "pin": "2",
+   "net": "GND",
+   "status": "FAIL",
+   "reason": "path blocked (clearance/keepout)",
+   "n_cand": 4
+  }
+ ]
+}

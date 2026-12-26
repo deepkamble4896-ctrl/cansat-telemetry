@@ -114,7 +114,7 @@ class Grid:
 
 
 def main():
-    global VIA_R, VIA_W, DRILL
+    global VIA_R, VIA_W, DRILL, IN
     import sys as _sys
     _args = _sys.argv[1:]
     _dry = False
@@ -125,6 +125,8 @@ def main():
         if _args[_i] == '--via' and _i + 2 < len(_args):
             VIA_W = float(_args[_i + 1]); DRILL = float(_args[_i + 2]); VIA_R = VIA_W / 2
             _i += 3
+        elif _args[_i] == '--in' and _i + 1 < len(_args):
+            IN = _args[_i + 1]; _i += 2
         elif _args[_i] == '--dry':
             _dry = True; _i += 1
         elif _args[_i] == '--out' and _i + 1 < len(_args):
@@ -185,9 +187,10 @@ def main():
             sx, sy, ex, ey, tnet, tlayer, w, _ = t
             if tnet != net or tlayer != layer:
                 continue
-            L = math.hypot(ex - sx, ey - sy)
-            if L > 1.5:
-                continue
+            # No length bound: a same-net track running from the pad center to a
+            # via means this pad is ALREADY tied to a plane via. Stage-3 stubs
+            # reach up to ~3.4 mm (DISTS max); bounding at 1.5 mm re-targeted
+            # those connected pads and added redundant vias.
             # one end at pad center?
             if math.hypot(sx - px, sy - py) < 0.05:
                 ox, oy = ex, ey

@@ -1,0 +1,43 @@
+via 0.4/0.2 dry=False
+loaded generated/pcb/step3_stubs2.kicad_pcb
+tracks 551 vias 166 pads 409
+target pads (SMD GND/+3V3 without stub-to-via): 36
+  FAIL LED1.1 [GND] L0 pad=(39.112,18.250) reason=track-clr
+  FAIL R17.2 [GND] L0 pad=(27.865,35.100) reason=pad-bbox
+  OK Q1.7 [GND] L0 via=(41.881,47.425) stub=2.10mm
+  FAIL U502.1 [GND] L0 pad=(28.800,26.637) reason=track-clr
+  FAIL U502.5 [+3V3] L0 pad=(27.137,27.300) reason=pad-bbox
+  FAIL U502.6 [GND] L0 pad=(27.137,27.800) reason=pad-bbox
+  FAIL U502.7 [GND] L0 pad=(27.137,28.300) reason=pad-bbox
+  FAIL U502.8 [+3V3] L0 pad=(27.300,28.962) reason=pad-bbox
+  FAIL U502.12 [+3V3] L0 pad=(28.962,28.300) reason=pad-bbox
+  FAIL U1.12 [GND] L0 pad=(13.575,28.250) reason=pad-bbox
+  FAIL U1.18 [GND] L0 pad=(16.000,32.175) reason=pad-bbox
+  FAIL U1.19 [+3V3] L0 pad=(16.500,32.175) reason=pad-bbox
+  FAIL U1.31 [GND] L0 pad=(22.500,32.175) reason=pad-bbox
+  OK U1.32 [+3V3] L0 via=(23.000,30.975) stub=1.20mm
+  FAIL U1.48 [+3V3] L0 pad=(24.925,22.750) reason=pad-bbox
+  FAIL U1.63 [GND] L0 pad=(16.000,20.825) reason=pad-bbox
+  FAIL C10.2 [GND] L0 pad=(18.170,34.870) reason=pad-bbox
+  FAIL U6.2 [GND] L0 pad=(28.000,30.823) reason=pad-bbox
+  OK U6.5 [+3V3] L0 via=(29.650,33.097) stub=0.70mm
+  OK U301.5 [GND] L0 via=(31.100,28.080) stub=2.10mm
+  FAIL U301.10 [GND] L0 pad=(31.100,36.530) reason=pad-bbox
+  FAIL U7.2 [GND] L0 pad=(25.163,38.100) reason=pad-bbox
+  FAIL C303.2 [GND] L2 pad=(30.275,28.700) reason=pad-bbox
+  OK C5.2 [GND] L2 via=(26.406,29.276) stub=0.70mm
+  OK R502.1 [+3V3] L2 via=(25.825,21.600) stub=0.70mm
+  FAIL C23.1 [+3V3] L2 pad=(25.075,23.400) reason=pad-bbox
+  OK C503.2 [GND] L2 via=(29.701,25.619) stub=0.70mm
+  OK C4.2 [GND] L2 via=(26.899,29.751) stub=1.20mm
+  OK C505.1 [+3V3] L2 via=(26.599,26.181) stub=0.70mm
+  FAIL C505.2 [GND] L2 pad=(25.725,26.000) reason=pad-bbox
+  OK C8.1 [+3V3] L2 via=(28.989,32.200) stub=1.20mm
+  FAIL C403.1 [+3V3] L2 pad=(26.450,47.000) reason=keepout
+  FAIL C403.2 [GND] L2 pad=(24.550,47.000) reason=keepout
+  FAIL R501.1 [+3V3] L2 pad=(21.925,21.600) reason=pad-bbox
+  OK C9.1 [+3V3] L2 via=(27.775,34.100) stub=0.70mm
+  FAIL C302.2 [GND] L2 pad=(29.950,31.800) reason=pad-bbox
+placed 11, failed 25
+saved generated/pcb/step3_stubs3.kicad_pcb True 945712
+results -> generated/pcb/step3_stubs3_result.json
