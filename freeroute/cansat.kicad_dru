@@ -1,9 +1,0 @@
-(version 1)
-(rule "U502 own-pad clearance 0.15mm"
-    (condition "A.memberOfFootprint('U502') && B.memberOfFootprint('U502')")
-    (constraint clearance (min 0.15mm))
-)
-(rule "J1 internal hole clearance 0.19mm"
-    (condition "A.memberOfFootprint('J1') && B.memberOfFootprint('J1')")
-    (constraint hole_clearance (min 0.19mm))
-)
