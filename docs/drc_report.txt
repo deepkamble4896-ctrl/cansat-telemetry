@@ -1,0 +1,1650 @@
+** Drc report for cansat.kicad_pcb **
+** Created on 2026-12-25T21:56:23 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 175 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(58.0000 mm, 17.0000 mm): Segment on Edge.Cuts
+    @(47.5000 mm, 6.8500 mm): Reference field of H4
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(41.0000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(33.5000 mm, -0.1150 mm): Reference field of J8
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(41.0000 mm, 58.0000 mm): Segment on Edge.Cuts
+    @(44.8300 mm, 52.6000 mm): Reference field of R10
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(17.0000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(10.5000 mm, 6.8500 mm): Reference field of H3
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(41.0000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(38.0000 mm, -0.1150 mm): Reference field of J5
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(30.2500 mm, 27.8000 mm): Reference field of U502
+    @(29.4100 mm, 26.1900 mm): Polygon of U502 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(26.3000 mm, 35.7000 mm): Reference field of U7
+    @(26.8027 mm, 35.6225 mm): Segment of R17 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(25.0000 mm, 39.5941 mm): Reference field of J401
+    @(27.2100 mm, 39.6600 mm): Segment of U7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(9.1750 mm, 34.0000 mm): Reference field of J1
+    @(8.9000 mm, 33.5875 mm): Segment of D2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(9.1750 mm, 34.0000 mm): Reference field of J1
+    @(8.9000 mm, 33.5875 mm): Segment of D2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(9.1750 mm, 34.0000 mm): Reference field of J1
+    @(10.1600 mm, 33.6700 mm): Reference field of C7
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(8.9000 mm, 33.5875 mm): Segment of D2 on F.Silkscreen
+    @(10.1600 mm, 33.6700 mm): Reference field of C7
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(9.6250 mm, 23.7750 mm): Segment of Y1 on F.Silkscreen
+    @(10.5000 mm, 23.6700 mm): Reference field of C29
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(10.6000 mm, 19.1700 mm): Reference field of FB1
+    @(13.7600 mm, 19.2600 mm): Segment of U401 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(10.4372 mm, 21.1100 mm): Segment of FB1 on F.Silkscreen
+    @(10.3000 mm, 20.9000 mm): Reference field of Y1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(6.3950 mm, 22.2500 mm): Reference field of SW1
+    @(6.6900 mm, 22.8594 mm): Segment of C30 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(39.5100 mm, 48.3100 mm): Segment of Q1 on F.Silkscreen
+    @(37.0000 mm, 48.1500 mm): Reference field of J6
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(53.5800 mm, 22.8450 mm): Reference field of C305
+    @(54.3300 mm, 21.3100 mm): Segment of J301 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(49.8000 mm, 16.8200 mm): Reference field of LED4
+    @(49.5627 mm, 17.0225 mm): Segment of R25 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(49.8000 mm, 16.8200 mm): Reference field of LED4
+    @(46.5000 mm, 16.8200 mm): Reference field of LED3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(48.7000 mm, 24.7020 mm): Reference field of TP8
+    @(48.6800 mm, 22.8450 mm): Reference field of C304
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(51.5000 mm, 26.3500 mm): Circle of TP5 on F.Silkscreen
+    @(51.8000 mm, 27.6020 mm): Reference field of TP7
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(50.3000 mm, 30.1000 mm): Reference field of Q6
+    @(51.8000 mm, 29.2500 mm): Circle of TP7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(48.8000 mm, 27.5700 mm): Reference field of R21
+    @(48.7000 mm, 26.3500 mm): Circle of TP8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(49.5400 mm, 38.1600 mm): Segment of Q5 on F.Silkscreen
+    @(50.3000 mm, 37.8700 mm): Reference field of C12
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(51.0600 mm, 38.1600 mm): Segment of Q5 on F.Silkscreen
+    @(50.3000 mm, 37.8700 mm): Reference field of C12
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(50.3000 mm, 37.8700 mm): Reference field of C12
+    @(48.8300 mm, 38.0000 mm): Reference field of R11
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(51.0600 mm, 37.1600 mm): Segment of Q5 on F.Silkscreen
+    @(50.3000 mm, 37.8700 mm): Reference field of C12
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(47.9100 mm, 44.2600 mm): Segment of U8 on F.Silkscreen
+    @(47.5000 mm, 43.8500 mm): Reference field of H2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(47.9100 mm, 44.2100 mm): Segment of U8 on F.Silkscreen
+    @(47.5000 mm, 43.8500 mm): Reference field of H2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(38.1000 mm, 41.3000 mm): Reference field of U301
+    @(39.6000 mm, 40.6000 mm): Reference field of Q3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(38.1000 mm, 41.3000 mm): Reference field of U301
+    @(38.8400 mm, 41.4900 mm): Segment of Q3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(38.1000 mm, 41.3000 mm): Reference field of U301
+    @(38.8400 mm, 41.4400 mm): Segment of Q3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(49.7000 mm, 20.6400 mm): Reference field of R302
+    @(48.6800 mm, 22.8450 mm): Reference field of C304
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(50.3000 mm, 34.2000 mm): Reference field of Q5
+    @(51.0600 mm, 33.0600 mm): Segment of Q6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(50.3000 mm, 34.2000 mm): Reference field of Q5
+    @(49.5400 mm, 34.0600 mm): Segment of Q6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(50.3000 mm, 34.2000 mm): Reference field of Q5
+    @(51.0600 mm, 34.0600 mm): Segment of Q6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(49.0000 mm, 32.1200 mm): Polygon of Q6 on F.Silkscreen
+    @(48.8300 mm, 31.5000 mm): Reference field of R13
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(42.8775 mm, 52.3627 mm): Segment of R10 on F.Silkscreen
+    @(43.0300 mm, 53.6000 mm): Reference field of R6
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(43.0300 mm, 50.2500 mm): Reference field of R7
+    @(42.8775 mm, 49.1627 mm): Segment of R18 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(46.5000 mm, 15.0700 mm): Reference field of R24
+    @(45.1000 mm, 14.1500 mm): Circle of TP10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(46.5000 mm, 16.8200 mm): Reference field of LED3
+    @(46.2627 mm, 17.0225 mm): Segment of R24 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(46.5000 mm, 16.8200 mm): Reference field of LED3
+    @(43.2000 mm, 16.8200 mm): Reference field of LED2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(30.4600 mm, 5.9500 mm): Segment of J4 on F.Silkscreen
+    @(22.5000 mm, 5.7000 mm): Reference field of BZ1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(39.9000 mm, 15.0700 mm): Reference field of R5
+    @(39.5000 mm, 14.1500 mm): Circle of TP6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(33.9000 mm, 14.1500 mm): Circle of TP3 on F.Silkscreen
+    @(33.1000 mm, 14.8000 mm): Reference field of Q4
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(39.9000 mm, 16.8200 mm): Reference field of LED1
+    @(39.6627 mm, 17.0225 mm): Segment of R5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(42.3000 mm, 12.5020 mm): Reference field of TP9
+    @(45.1000 mm, 12.5020 mm): Reference field of TP10
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(43.2000 mm, 15.0700 mm): Reference field of R4
+    @(42.3000 mm, 14.1500 mm): Circle of TP9 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(39.9000 mm, 16.8200 mm): Reference field of LED1
+    @(43.2000 mm, 16.8200 mm): Reference field of LED2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(42.9627 mm, 17.0225 mm): Segment of R4 on F.Silkscreen
+    @(43.2000 mm, 16.8200 mm): Reference field of LED2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.0000 mm, 16.8200 mm): Reference field of R26
+    @(30.7000 mm, 15.7375 mm): Pad 3 [BUZ_C] of Q4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.2500 mm, 27.8000 mm): Reference field of U502
+    @(31.1000 mm, 28.9100 mm): Pad 4 [GND] of U301 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.4000 mm, 31.9600 mm): Reference field of U6
+    @(31.1000 mm, 31.4500 mm): Pad 6 [LORA_RXEN] of U301 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.0400 mm, 33.6700 mm): Reference field of R17
+    @(27.0500 mm, 33.0975 mm): Pad 4 [<no net>] of U6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.4000 mm, 31.9600 mm): Reference field of U6
+    @(31.1000 mm, 32.7200 mm): Pad 7 [LORA_TXEN] of U301 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(26.3000 mm, 35.7000 mm): Reference field of U7
+    @(26.2150 mm, 35.1000 mm): Pad 1 [FB_NODE] of R17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(25.0000 mm, 39.5941 mm): Reference field of J401
+    @(25.1625 mm, 39.0500 mm): Pad 3 [FB_NODE] of U7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(20.4725 mm, 35.5500 mm): Reference field of D1
+    @(19.8650 mm, 35.1000 mm): Pad 1 [B5_OUT] of C11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(20.4725 mm, 35.5500 mm): Reference field of D1
+    @(21.4150 mm, 35.1000 mm): Pad 2 [GND] of C11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(8.0500 mm, 30.0775 mm): Reference field of D2
+    @(7.3550 mm, 30.8000 mm): Pad A1 [GND] of J1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(8.0500 mm, 30.0775 mm): Reference field of D2
+    @(7.3550 mm, 30.8000 mm): Pad B12 [GND] of J1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(8.0500 mm, 30.0775 mm): Reference field of D2
+    @(6.7800 mm, 29.6800 mm): PTH pad SH [GND] of J1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(12.7000 mm, 35.4700 mm): Reference field of L1
+    @(12.6300 mm, 34.8700 mm): Pad 1 [VBAT_SYS] of C6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(17.2200 mm, 33.1900 mm): Reference field of C10
+    @(16.0000 mm, 32.1750 mm): Pad 18 [GND] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(17.2200 mm, 33.1900 mm): Reference field of C10
+    @(16.5000 mm, 32.1750 mm): Pad 19 [+3V3] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(17.2200 mm, 33.1900 mm): Reference field of C10
+    @(17.0000 mm, 32.1750 mm): Pad 20 [CS_LORA] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(17.2200 mm, 33.1900 mm): Reference field of C10
+    @(18.0000 mm, 32.1750 mm): Pad 22 [LORA_MISO] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(17.2200 mm, 33.1900 mm): Reference field of C10
+    @(18.5000 mm, 32.1750 mm): Pad 23 [LORA_MOSI] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.1600 mm, 33.6700 mm): Reference field of C7
+    @(10.5500 mm, 32.0775 mm): Pad 1 [VBUS] of D2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(8.6300 mm, 23.0000 mm): Reference field of C30
+    @(9.0500 mm, 22.9000 mm): Pad 2 [OSC32_OUT] of Y1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.5000 mm, 23.6700 mm): Reference field of C29
+    @(9.0500 mm, 22.9000 mm): Pad 2 [OSC32_OUT] of Y1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.5000 mm, 23.6700 mm): Reference field of C29
+    @(11.5500 mm, 22.9000 mm): Pad 1 [OSC32_IN] of Y1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.3000 mm, 20.9000 mm): Reference field of Y1
+    @(9.8125 mm, 20.6000 mm): Pad 1 [+3V3] of FB1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(6.3950 mm, 22.2500 mm): Reference field of SW1
+    @(7.2000 mm, 23.7750 mm): Pad 2 [GND] of C30 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(6.3950 mm, 22.2500 mm): Reference field of SW1
+    @(7.2000 mm, 22.2250 mm): Pad 1 [OSC32_OUT] of C30 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(37.2000 mm, 44.2500 mm): Reference field of Q1
+    @(36.4375 mm, 43.9500 mm): Pad 4 [<no net>] of U9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(49.8000 mm, 16.8200 mm): Reference field of LED4
+    @(50.6250 mm, 16.5000 mm): Pad 2 [LED4_A] of R25 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(49.8000 mm, 16.8200 mm): Reference field of LED4
+    @(48.9750 mm, 16.5000 mm): Pad 1 [LED_FLT] of R25 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(53.5800 mm, 22.8450 mm): Reference field of C305
+    @(54.1650 mm, 22.0700 mm): Pad 1 [LORA_ANT] of J301 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.8000 mm, 27.6020 mm): Reference field of TP7
+    @(51.5000 mm, 26.3500 mm): Pad 1 [+5V] of TP5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(48.8000 mm, 27.5700 mm): Reference field of R21
+    @(48.7000 mm, 26.3500 mm): Pad 1 [I2C1_SDA] of TP8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(51.7500 mm, 40.1000 mm): Reference field of Q7
+    @(51.2500 mm, 39.5500 mm): Pad 2 [GND] of C12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(50.3000 mm, 37.8700 mm): Reference field of C12
+    @(49.3625 mm, 37.5500 mm): Pad 2 [B5_OUT] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(48.8300 mm, 38.0000 mm): Reference field of R11
+    @(49.3625 mm, 37.5500 mm): Pad 2 [B5_OUT] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(48.8300 mm, 38.0000 mm): Reference field of R11
+    @(49.3500 mm, 39.5500 mm): Pad 1 [+5V] of C12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(47.5000 mm, 43.8500 mm): Reference field of H2
+    @(48.1375 mm, 43.6500 mm): Pad 4 [VBUS] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.1000 mm, 41.3000 mm): Reference field of U301
+    @(38.6625 mm, 42.0500 mm): Pad 1 [Q3_G] of Q3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(38.1000 mm, 41.3000 mm): Reference field of U301
+    @(36.4375 mm, 42.0500 mm): Pad 6 [BATT_N] of U9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(48.6800 mm, 22.8450 mm): Reference field of C304
+    @(48.8750 mm, 22.0700 mm): Pad 1 [LORA_ANT_MOD] of R302 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(50.3000 mm, 34.2000 mm): Reference field of Q5
+    @(49.3625 mm, 33.4500 mm): Pad 2 [GND] of Q6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(48.8300 mm, 31.5000 mm): Reference field of R13
+    @(49.3625 mm, 31.5500 mm): Pad 1 [LS_G] of Q6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(48.8300 mm, 34.7000 mm): Reference field of R12
+    @(49.3625 mm, 33.4500 mm): Pad 2 [GND] of Q6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(48.8300 mm, 34.7000 mm): Reference field of R12
+    @(49.3625 mm, 35.6500 mm): Pad 1 [LS_GATE] of Q5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(43.0300 mm, 50.2500 mm): Reference field of R7
+    @(43.4000 mm, 50.2250 mm): Pad 2 [BATT_P] of R18 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(43.0300 mm, 53.6000 mm): Reference field of R6
+    @(43.4000 mm, 53.4250 mm): Pad 2 [BATT_N] of R10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(46.5000 mm, 15.0700 mm): Reference field of R24
+    @(45.1000 mm, 14.1500 mm): Pad 1 [DBG_RX] of TP10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(46.5000 mm, 16.8200 mm): Reference field of LED3
+    @(47.3250 mm, 16.5000 mm): Pad 2 [LED3_A] of R24 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(46.5000 mm, 16.8200 mm): Reference field of LED3
+    @(45.6750 mm, 16.5000 mm): Pad 1 [LED_ACT] of R24 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(43.2000 mm, 16.8200 mm): Reference field of LED2
+    @(44.0250 mm, 16.5000 mm): Pad 2 [CHG_LED_A] of R4 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(22.5000 mm, 5.7000 mm): Reference field of BZ1
+    @(21.4600 mm, 4.5700 mm): PTH pad 8 [<no net>] of J4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(22.5000 mm, 5.7000 mm): Reference field of BZ1
+    @(24.0000 mm, 4.5700 mm): PTH pad 6 [<no net>] of J4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(39.9000 mm, 16.8200 mm): Reference field of LED1
+    @(39.0750 mm, 16.5000 mm): Pad 1 [VBAT_SYS] of R5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(39.9000 mm, 15.0700 mm): Reference field of R5
+    @(39.5000 mm, 14.1500 mm): Pad 1 [GND] of TP6 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(33.1000 mm, 14.8000 mm): Reference field of Q4
+    @(33.9000 mm, 14.1500 mm): Pad 1 [VBAT_SYS] of TP3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(39.9000 mm, 16.8200 mm): Reference field of LED1
+    @(40.7250 mm, 16.5000 mm): Pad 2 [PWR_LED_A] of R5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(43.2000 mm, 15.0700 mm): Reference field of R4
+    @(42.3000 mm, 14.1500 mm): Pad 1 [DBG_TX] of TP9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(43.2000 mm, 16.8200 mm): Reference field of LED2
+    @(42.3750 mm, 16.5000 mm): Pad 1 [VBUS] of R4 on F.Cu
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(15.1373 mm, 32.0225 mm): Segment of R15 on B.Silkscreen
+    @(14.9000 mm, 31.7700 mm): Reference field of R14
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(15.0406 mm, 30.3100 mm): Segment of C27 on B.Silkscreen
+    @(14.9000 mm, 30.0700 mm): Reference field of R15
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(15.0406 mm, 28.6100 mm): Segment of C26 on B.Silkscreen
+    @(14.9000 mm, 28.3700 mm): Reference field of C27
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(31.7500 mm, 26.4000 mm): Reference field of C303
+    @(29.9406 mm, 26.3100 mm): Segment of C503 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(27.2613 mm, 31.3350 mm): Segment of C4 on B.Silkscreen
+    @(27.0000 mm, 31.1200 mm): Reference field of C8
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(30.9000 mm, 30.1200 mm): Reference field of C302
+    @(32.4613 mm, 30.0600 mm): Segment of C303 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(31.1613 mm, 32.5350 mm): Segment of C302 on B.Silkscreen
+    @(30.7000 mm, 32.5700 mm): Reference field of C301
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(27.1406 mm, 29.1100 mm): Segment of C5 on B.Silkscreen
+    @(27.0000 mm, 28.9200 mm): Reference field of C4
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(26.6406 mm, 26.5100 mm): Segment of C505 on B.Silkscreen
+    @(27.0000 mm, 27.1700 mm): Reference field of C5
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(29.8000 mm, 24.3700 mm): Reference field of C503
+    @(26.5000 mm, 24.5700 mm): Reference field of C505
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(27.2000 mm, 43.4700 mm): Reference field of C402
+    @(24.0000 mm, 43.4700 mm): Reference field of C401
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(24.1406 mm, 45.4100 mm): Segment of C401 on B.Silkscreen
+    @(25.5000 mm, 45.3200 mm): Reference field of C403
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(27.3406 mm, 45.4100 mm): Segment of C402 on B.Silkscreen
+    @(25.5000 mm, 45.3200 mm): Reference field of C403
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(27.2000 mm, 43.4700 mm): Reference field of C402
+    @(26.6373 mm, 43.6225 mm): Segment of R22 on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(24.3000 mm, 20.1700 mm): Reference field of R502
+    @(21.1000 mm, 20.1700 mm): Reference field of R501
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(24.5373 mm, 22.1225 mm): Segment of R502 on B.Silkscreen
+    @(24.3000 mm, 21.9700 mm): Reference field of C23
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(23.4373 mm, 43.6225 mm): Segment of R405 on B.Silkscreen
+    @(24.0000 mm, 43.4700 mm): Reference field of C401
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(23.2000 mm, 41.6700 mm): Reference field of R405
+    @(20.0000 mm, 41.6700 mm): Reference field of R403
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(10.7373 mm, 16.5225 mm): Segment of R402 on B.Silkscreen
+    @(10.5000 mm, 16.5700 mm): Reference field of R401
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(10.7373 mm, 14.8225 mm): Segment of R23 on B.Silkscreen
+    @(10.5000 mm, 14.5700 mm): Reference field of R402
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(18.0406 mm, 22.1100 mm): Segment of C24 on B.Silkscreen
+    @(17.9000 mm, 21.9700 mm): Reference field of R20
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(6.0373 mm, 33.2225 mm): Segment of R1 on B.Silkscreen
+    @(5.8000 mm, 33.2700 mm): Reference field of R2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(15.1406 mm, 9.6100 mm): Segment of C501 on B.Silkscreen
+    @(15.0000 mm, 9.4700 mm): Reference field of C502
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(15.1406 mm, 11.4100 mm): Segment of C502 on B.Silkscreen
+    @(15.0000 mm, 11.2700 mm): Reference field of C504
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(18.1373 mm, 23.9225 mm): Segment of R20 on B.Silkscreen
+    @(18.2000 mm, 23.9700 mm): Reference field of C25
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(14.9000 mm, 31.7700 mm): Reference field of R14
+    @(15.7250 mm, 31.5000 mm): Pad 1 [VBAT_ADC] of R15 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(14.9000 mm, 31.7700 mm): Reference field of R14
+    @(14.0750 mm, 31.5000 mm): Pad 2 [GND] of R15 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(14.9000 mm, 30.0700 mm): Reference field of R15
+    @(15.6750 mm, 29.8000 mm): Pad 1 [VDDA] of C27 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(14.9000 mm, 30.0700 mm): Reference field of R15
+    @(14.1250 mm, 29.8000 mm): Pad 2 [GND] of C27 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(14.9000 mm, 28.3700 mm): Reference field of C27
+    @(15.6750 mm, 28.1000 mm): Pad 1 [VDDA] of C26 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(14.9000 mm, 28.3700 mm): Reference field of C27
+    @(14.1250 mm, 28.1000 mm): Pad 2 [GND] of C26 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(31.7500 mm, 26.4000 mm): Reference field of C303
+    @(30.5750 mm, 25.8000 mm): Pad 1 [+3V3] of C503 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.0000 mm, 28.9200 mm): Reference field of C4
+    @(26.2250 mm, 28.6000 mm): Pad 2 [GND] of C5 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.0000 mm, 31.1200 mm): Reference field of C8
+    @(26.0500 mm, 30.6000 mm): Pad 2 [GND] of C4 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.7000 mm, 32.5700 mm): Reference field of C301
+    @(29.9500 mm, 31.8000 mm): Pad 2 [GND] of C302 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.0000 mm, 31.1200 mm): Reference field of C8
+    @(27.9500 mm, 30.6000 mm): Pad 1 [VBAT_SYS] of C4 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.0000 mm, 33.3700 mm): Reference field of C9
+    @(27.9500 mm, 32.8000 mm): Pad 1 [+3V3] of C8 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.0000 mm, 33.3700 mm): Reference field of C9
+    @(26.0500 mm, 32.8000 mm): Pad 2 [GND] of C8 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.9000 mm, 30.1200 mm): Reference field of C302
+    @(33.2250 mm, 28.7000 mm): Pad 1 [+3V3] of C303 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.0000 mm, 28.9200 mm): Reference field of C4
+    @(27.7750 mm, 28.6000 mm): Pad 1 [VBAT_SYS] of C5 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.9000 mm, 30.1200 mm): Reference field of C302
+    @(30.2750 mm, 28.7000 mm): Pad 2 [GND] of C303 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(24.0000 mm, 43.4700 mm): Reference field of C401
+    @(25.5750 mm, 43.1000 mm): Pad 2 [CS_SD] of R22 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.2000 mm, 43.4700 mm): Reference field of C402
+    @(25.5750 mm, 43.1000 mm): Pad 2 [CS_SD] of R22 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(24.0000 mm, 43.4700 mm): Reference field of C401
+    @(24.0250 mm, 43.1000 mm): Pad 1 [+3V3] of R405 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(25.5000 mm, 45.3200 mm): Reference field of C403
+    @(24.7750 mm, 44.9000 mm): Pad 1 [+3V3] of C401 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.2000 mm, 43.4700 mm): Reference field of C402
+    @(28.7750 mm, 43.1000 mm): Pad 2 [SD_DAT2] of R404 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(25.5000 mm, 45.3200 mm): Reference field of C403
+    @(26.4250 mm, 44.9000 mm): Pad 2 [GND] of C402 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(27.2000 mm, 43.4700 mm): Reference field of C402
+    @(27.2250 mm, 43.1000 mm): Pad 1 [+3V3] of R22 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(24.3000 mm, 21.9700 mm): Reference field of C23
+    @(25.1250 mm, 21.6000 mm): Pad 1 [+3V3] of R502 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(24.3000 mm, 21.9700 mm): Reference field of C23
+    @(23.4750 mm, 21.6000 mm): Pad 2 [I2C1_SDA] of R502 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(24.0000 mm, 43.4700 mm): Reference field of C401
+    @(22.3750 mm, 43.1000 mm): Pad 2 [SD_MISO] of R405 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(30.7000 mm, 32.5700 mm): Reference field of C301
+    @(31.8500 mm, 31.8000 mm): Pad 1 [+3V3] of C302 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.5000 mm, 16.5700 mm): Reference field of R401
+    @(11.3250 mm, 16.0000 mm): Pad 1 [+3V3] of R402 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.5000 mm, 16.5700 mm): Reference field of R401
+    @(9.6750 mm, 16.0000 mm): Pad 2 [FLASH_HOLD] of R402 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.5000 mm, 14.5700 mm): Reference field of R402
+    @(11.3250 mm, 14.3000 mm): Pad 1 [+3V3] of R23 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.5000 mm, 14.5700 mm): Reference field of R402
+    @(9.6750 mm, 14.3000 mm): Pad 2 [CS_FLASH] of R23 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(18.2000 mm, 23.9700 mm): Reference field of C25
+    @(18.7250 mm, 23.4000 mm): Pad 1 [BOOT0] of R20 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(17.9000 mm, 21.9700 mm): Reference field of R20
+    @(18.6750 mm, 21.6000 mm): Pad 1 [+3V3] of C24 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(17.9000 mm, 21.9700 mm): Reference field of R20
+    @(17.1250 mm, 21.6000 mm): Pad 2 [GND] of C24 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5.8000 mm, 31.2700 mm): Reference field of R1
+    @(6.2800 mm, 31.1100 mm): NPTH pad of J1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5.8000 mm, 33.2700 mm): Reference field of R2
+    @(6.6250 mm, 32.7000 mm): Pad 1 [CC1_RD] of R1 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(5.8000 mm, 33.2700 mm): Reference field of R2
+    @(4.9750 mm, 32.7000 mm): Pad 2 [GND] of R1 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(15.0000 mm, 9.4700 mm): Reference field of C502
+    @(15.7750 mm, 9.1000 mm): Pad 1 [+3V3] of C501 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(15.0000 mm, 9.4700 mm): Reference field of C502
+    @(14.2250 mm, 9.1000 mm): Pad 2 [GND] of C501 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(15.0000 mm, 11.2700 mm): Reference field of C504
+    @(14.2250 mm, 10.9000 mm): Pad 2 [GND] of C502 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(15.0000 mm, 11.2700 mm): Reference field of C504
+    @(15.7750 mm, 10.9000 mm): Pad 1 [+3V3] of C502 on B.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(18.2000 mm, 23.9700 mm): Reference field of C25
+    @(17.0750 mm, 23.4000 mm): Pad 2 [GND] of R20 on B.Cu
+
+** Found 95 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(0.0000 mm, 17.0000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+    @(0.0000 mm, 17.0000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(0.0000 mm, 17.0000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+    @(0.0000 mm, 17.0000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(0.0000 mm, 17.0000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+    @(0.0000 mm, 17.0000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(0.0000 mm, 17.0000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+    @(0.0000 mm, 17.0000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(0.0000 mm, 17.0000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+    @(0.0000 mm, 17.0000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(0.0000 mm, 17.0000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+    @(0.0000 mm, 17.0000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(3.0750 mm, 35.7000 mm): Pad 1 [VBUS] of C2 on B.Cu
+    @(7.3550 mm, 36.4000 mm): Pad B4 [VBUS] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(3.2500 mm, 32.7000 mm): Pad 1 [VBUS] of C1 on B.Cu
+    @(3.0750 mm, 35.7000 mm): Pad 1 [VBUS] of C2 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(7.3550 mm, 31.6000 mm): Track [VBUS] on F.Cu, length 1.3450 mm
+    @(3.2500 mm, 32.7000 mm): Pad 1 [VBUS] of C1 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.3750 mm, 16.5000 mm): Pad 1 [VBUS] of R4 on F.Cu
+    @(10.5500 mm, 32.0775 mm): Pad 1 [VBUS] of D2 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(48.1375 mm, 43.6500 mm): Pad 4 [VBUS] of U8 on F.Cu
+    @(42.3750 mm, 16.5000 mm): Pad 1 [VBUS] of R4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(20.5000 mm, 20.8250 mm): Pad 54 [LED_FLT] of U1 on F.Cu
+    @(48.9750 mm, 16.5000 mm): Pad 1 [LED_FLT] of R25 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(38.0000 mm, 7.3450 mm): PTH pad 3 [DBG_RX] of J5
+    @(24.9250 mm, 25.2500 mm): Pad 43 [DBG_RX] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(45.1000 mm, 14.1500 mm): Pad 1 [DBG_RX] of TP10 on F.Cu
+    @(38.0000 mm, 7.3450 mm): PTH pad 3 [DBG_RX] of J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(9.8125 mm, 20.6000 mm): Pad 1 [+3V3] of FB1 on F.Cu
+    @(11.3250 mm, 18.0000 mm): Pad 1 [+3V3] of R401 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(9.8125 mm, 20.6000 mm): Pad 1 [+3V3] of FB1 on F.Cu
+    @(13.5750 mm, 22.7500 mm): Pad 1 [+3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(11.3250 mm, 14.3000 mm): Pad 1 [+3V3] of R23 on B.Cu
+    @(11.3250 mm, 16.0000 mm): Pad 1 [+3V3] of R402 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(11.3250 mm, 18.0000 mm): Pad 1 [+3V3] of R401 on B.Cu
+    @(11.3250 mm, 16.0000 mm): Pad 1 [+3V3] of R402 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.2600 mm, 6.4400 mm): Pad 2 [+3V3] of U501 on F.Cu
+    @(14.9100 mm, 8.4900 mm): Pad 6 [+3V3] of U501 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.5875 mm, 14.5950 mm): Pad 8 [+3V3] of U401 on F.Cu
+    @(11.3250 mm, 14.3000 mm): Pad 1 [+3V3] of R23 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.9100 mm, 8.4900 mm): Pad 6 [+3V3] of U501 on F.Cu
+    @(13.6100 mm, 8.4900 mm): Pad 8 [+3V3] of U501 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.4750 mm, 21.6000 mm): Pad 1 [+3V3] of C20 on B.Cu
+    @(15.5000 mm, 20.8250 mm): Pad 64 [+3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.4750 mm, 21.6000 mm): Pad 1 [+3V3] of C20 on B.Cu
+    @(13.5750 mm, 22.7500 mm): Pad 1 [+3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.7750 mm, 9.1000 mm): Pad 1 [+3V3] of C501 on B.Cu
+    @(14.9100 mm, 8.4900 mm): Pad 6 [+3V3] of U501 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.7750 mm, 10.9000 mm): Pad 1 [+3V3] of C502 on B.Cu
+    @(15.7750 mm, 9.1000 mm): Pad 1 [+3V3] of C501 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.7750 mm, 12.7000 mm): Pad 1 [+3V3] of C504 on B.Cu
+    @(15.7750 mm, 10.9000 mm): Pad 1 [+3V3] of C502 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.7750 mm, 12.7000 mm): Pad 1 [+3V3] of C504 on B.Cu
+    @(14.5875 mm, 14.5950 mm): Pad 8 [+3V3] of U401 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.7750 mm, 12.7000 mm): Pad 1 [+3V3] of C504 on B.Cu
+    @(18.7000 mm, 12.9000 mm): PTH pad 1 [+3V3] of BZ1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(18.6750 mm, 21.6000 mm): Pad 1 [+3V3] of C24 on B.Cu
+    @(15.4750 mm, 21.6000 mm): Pad 1 [+3V3] of C20 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(18.6750 mm, 21.6000 mm): Pad 1 [+3V3] of C24 on B.Cu
+    @(21.9250 mm, 21.6000 mm): Pad 1 [+3V3] of R501 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(18.6750 mm, 21.6000 mm): Pad 1 [+3V3] of C24 on B.Cu
+    @(18.9750 mm, 25.4000 mm): Pad 1 [+3V3] of C25 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(18.9750 mm, 32.4000 mm): Pad 1 [+3V3] of C21 on B.Cu
+    @(16.5000 mm, 32.1750 mm): Pad 19 [+3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(23.0000 mm, 32.1750 mm): Pad 32 [+3V3] of U1 on F.Cu
+    @(18.9750 mm, 32.4000 mm): Pad 1 [+3V3] of C21 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(23.9750 mm, 32.4000 mm): Pad 1 [+3V3] of C22 on B.Cu
+    @(23.0000 mm, 32.1750 mm): Pad 32 [+3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.0250 mm, 43.1000 mm): Pad 1 [+3V3] of R405 on B.Cu
+    @(24.5500 mm, 41.3941 mm): Pad 4 [+3V3] of J401 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.0250 mm, 43.1000 mm): Pad 1 [+3V3] of R405 on B.Cu
+    @(24.7750 mm, 44.9000 mm): Pad 1 [+3V3] of C401 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.0250 mm, 43.1000 mm): Pad 1 [+3V3] of R405 on B.Cu
+    @(20.8250 mm, 43.1000 mm): Pad 1 [+3V3] of R403 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.5500 mm, 41.3941 mm): Pad 4 [+3V3] of J401 on F.Cu
+    @(27.7750 mm, 34.8000 mm): Pad 1 [+3V3] of C9 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.9250 mm, 22.7500 mm): Pad 48 [+3V3] of U1 on F.Cu
+    @(25.0750 mm, 23.4000 mm): Pad 1 [+3V3] of C23 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(25.0750 mm, 23.4000 mm): Pad 1 [+3V3] of C23 on B.Cu
+    @(27.2750 mm, 26.0000 mm): Pad 1 [+3V3] of C505 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(25.1250 mm, 21.6000 mm): Pad 1 [+3V3] of R502 on B.Cu
+    @(24.9250 mm, 22.7500 mm): Pad 48 [+3V3] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(25.1250 mm, 21.6000 mm): Pad 1 [+3V3] of R502 on B.Cu
+    @(21.9250 mm, 21.6000 mm): Pad 1 [+3V3] of R501 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(26.4500 mm, 47.0000 mm): Pad 1 [+3V3] of C403 on B.Cu
+    @(27.9750 mm, 44.9000 mm): Pad 1 [+3V3] of C402 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(26.4500 mm, 47.0000 mm): Pad 1 [+3V3] of C403 on B.Cu
+    @(24.7750 mm, 44.9000 mm): Pad 1 [+3V3] of C401 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(26.4500 mm, 47.0000 mm): Pad 1 [+3V3] of C403 on B.Cu
+    @(19.4250 mm, 51.9000 mm): Pad 1 [+3V3] of R406 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.1375 mm, 27.3000 mm): Pad 5 [+3V3] of U502 on F.Cu
+    @(27.3000 mm, 28.9625 mm): Pad 8 [+3V3] of U502 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.2750 mm, 26.0000 mm): Pad 1 [+3V3] of C505 on B.Cu
+    @(27.1375 mm, 27.3000 mm): Pad 5 [+3V3] of U502 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.3000 mm, 28.9625 mm): Pad 8 [+3V3] of U502 on F.Cu
+    @(28.9625 mm, 28.3000 mm): Pad 12 [+3V3] of U502 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.7750 mm, 34.8000 mm): Pad 1 [+3V3] of C9 on B.Cu
+    @(27.9500 mm, 32.8000 mm): Pad 1 [+3V3] of C8 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.9500 mm, 32.8000 mm): Pad 1 [+3V3] of C8 on B.Cu
+    @(28.9500 mm, 33.0975 mm): Pad 5 [+3V3] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.9500 mm, 32.8000 mm): Pad 1 [+3V3] of C8 on B.Cu
+    @(23.9750 mm, 32.4000 mm): Pad 1 [+3V3] of C22 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.9750 mm, 44.9000 mm): Pad 1 [+3V3] of C402 on B.Cu
+    @(27.2250 mm, 43.1000 mm): Pad 1 [+3V3] of R22 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.9750 mm, 44.9000 mm): Pad 1 [+3V3] of C402 on B.Cu
+    @(30.4250 mm, 43.1000 mm): Pad 1 [+3V3] of R404 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(28.9500 mm, 33.0975 mm): Pad 5 [+3V3] of U6 on F.Cu
+    @(31.4750 mm, 34.0000 mm): Pad 1 [+3V3] of C301 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(28.9625 mm, 28.3000 mm): Pad 12 [+3V3] of U502 on F.Cu
+    @(32.4800 mm, 24.3200 mm): Track [+3V3] on F.Cu, length 2.4123 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(31.4750 mm, 34.0000 mm): Pad 1 [+3V3] of C301 on B.Cu
+    @(31.1000 mm, 35.2600 mm): Pad 9 [+3V3] of U301 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(31.8500 mm, 31.8000 mm): Pad 1 [+3V3] of C302 on B.Cu
+    @(31.4750 mm, 34.0000 mm): Pad 1 [+3V3] of C301 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.2250 mm, 28.7000 mm): Pad 1 [+3V3] of C303 on B.Cu
+    @(31.8500 mm, 31.8000 mm): Pad 1 [+3V3] of C302 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.2250 mm, 28.7000 mm): Pad 1 [+3V3] of C303 on B.Cu
+    @(30.5750 mm, 25.8000 mm): Track [+3V3] on F.Cu, length 0.8500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(21.5000 mm, 32.1750 mm): Pad 29 [EXP_TX] of U1 on F.Cu
+    @(55.7350 mm, 34.0000 mm): PTH pad 3 [EXP_TX] of J7
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(22.0000 mm, 32.1750 mm): Pad 30 [EXP_RX] of U1 on F.Cu
+    @(55.7350 mm, 31.4600 mm): PTH pad 4 [EXP_RX] of J7
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.9250 mm, 23.7500 mm): Pad 46 [SWDIO] of U1 on F.Cu
+    @(29.0800 mm, 4.5700 mm): PTH pad 2 [SWDIO] of J4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(13.5750 mm, 25.7500 mm): Pad 7 [NRST] of U1 on F.Cu
+    @(15.6750 mm, 25.4000 mm): Pad 1 [NRST] of C28 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.6750 mm, 25.4000 mm): Pad 1 [NRST] of C28 on B.Cu
+    @(18.9200 mm, 4.5700 mm): PTH pad 10 [NRST] of J4
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(15.5600 mm, 6.4400 mm): Pad 4 [I2C1_SCL] of U501 on F.Cu
+    @(18.5000 mm, 20.8250 mm): Pad 58 [I2C1_SCL] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(18.5000 mm, 20.8250 mm): Pad 58 [I2C1_SCL] of U1 on F.Cu
+    @(20.2750 mm, 21.6000 mm): Pad 2 [I2C1_SCL] of R501 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(28.9625 mm, 27.8000 mm): Pad 13 [I2C1_SCL] of U502 on F.Cu
+    @(20.2750 mm, 21.6000 mm): Pad 2 [I2C1_SCL] of R501 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(28.9625 mm, 27.8000 mm): Pad 13 [I2C1_SCL] of U502 on F.Cu
+    @(51.8000 mm, 29.2500 mm): Pad 1 [I2C1_SCL] of TP7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.5000 mm, 7.3450 mm): PTH pad 3 [I2C1_SCL] of J8
+    @(15.5600 mm, 6.4400 mm): Pad 4 [I2C1_SCL] of U501 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.9250 mm, 29.2500 mm): Pad 35 [SD_MISO] of U1 on F.Cu
+    @(21.2500 mm, 41.3940 mm): Track [SD_MISO] on F.Cu, length 1.1645 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(20.0000 mm, 20.8250 mm): Pad 55 [IMU_INT] of U1 on F.Cu
+    @(27.3000 mm, 26.6375 mm): Pad 4 [IMU_INT] of U502 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(14.9100 mm, 6.4400 mm): Pad 3 [I2C1_SDA] of U501 on F.Cu
+    @(18.0000 mm, 20.8250 mm): Pad 59 [I2C1_SDA] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(23.4750 mm, 21.6000 mm): Pad 2 [I2C1_SDA] of R502 on B.Cu
+    @(18.0000 mm, 20.8250 mm): Pad 59 [I2C1_SDA] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(23.4750 mm, 21.6000 mm): Pad 2 [I2C1_SDA] of R502 on B.Cu
+    @(28.9625 mm, 27.3000 mm): Pad 14 [I2C1_SDA] of U502 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(28.9625 mm, 27.3000 mm): Pad 14 [I2C1_SDA] of U502 on F.Cu
+    @(48.7000 mm, 26.3500 mm): Pad 1 [I2C1_SDA] of TP8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(33.5000 mm, 9.8850 mm): PTH pad 4 [I2C1_SDA] of J8
+    @(23.4750 mm, 21.6000 mm): Pad 2 [I2C1_SDA] of R502 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.0500 mm, 30.8225 mm): Pad 3 [VBAT_SYS] of U6 on F.Cu
+    @(27.7750 mm, 28.6000 mm): Track [VBAT_SYS] on B.Cu, length 2.0076 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(45.1000 mm, 28.9100 mm): Pad 19 [CS_LORA] of U301 on F.Cu
+    @(17.0000 mm, 32.1750 mm): Pad 20 [CS_LORA] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(49.6250 mm, 29.0000 mm): Pad 2 [CS_LORA] of R21 on F.Cu
+    @(45.1000 mm, 28.9100 mm): Pad 19 [CS_LORA] of U301 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(17.5000 mm, 32.1750 mm): Pad 21 [LORA_SCK] of U1 on F.Cu
+    @(45.1000 mm, 30.1800 mm): Pad 18 [LORA_SCK] of U301 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(18.0000 mm, 32.1750 mm): Pad 22 [LORA_MISO] of U1 on F.Cu
+    @(45.1000 mm, 32.7200 mm): Pad 16 [LORA_MISO] of U301 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(18.5000 mm, 32.1750 mm): Pad 23 [LORA_MOSI] of U1 on F.Cu
+    @(45.1000 mm, 31.4500 mm): Pad 17 [LORA_MOSI] of U301 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(20.0000 mm, 32.1750 mm): Pad 26 [LORA_BUSY] of U1 on F.Cu
+    @(45.1000 mm, 35.2600 mm): Pad 14 [LORA_BUSY] of U301 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.9250 mm, 27.2500 mm): Pad 39 [LED_ACT] of U1 on F.Cu
+    @(45.6750 mm, 16.5000 mm): Pad 1 [LED_ACT] of R24 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(9.6750 mm, 14.3000 mm): Pad 2 [CS_FLASH] of R23 on B.Cu
+    @(7.4125 mm, 14.5950 mm): Pad 1 [CS_FLASH] of U401 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.9250 mm, 26.7500 mm): Pad 40 [CS_FLASH] of U1 on F.Cu
+    @(9.6750 mm, 14.3000 mm): Pad 2 [CS_FLASH] of R23 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.9250 mm, 25.7500 mm): Pad 42 [DBG_TX] of U1 on F.Cu
+    @(42.3000 mm, 14.1500 mm): Pad 1 [DBG_TX] of TP9 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(42.3000 mm, 14.1500 mm): Pad 1 [DBG_TX] of TP9 on F.Cu
+    @(38.0000 mm, 4.8050 mm): PTH pad 2 [DBG_TX] of J5
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(7.4125 mm, 15.8650 mm): Pad 2 [FLASH_MISO] of U401 on F.Cu
+    @(21.5000 mm, 20.8250 mm): Pad 52 [FLASH_MISO] of U1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(18.0800 mm, 22.7550 mm): Track [BOOT0] on B.Cu, length 0.9122 mm
+    @(53.0000 mm, 15.9500 mm): Pad 1 [BOOT0] of TP1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(17.0000 mm, 20.8250 mm): Pad 61 [5V_EN] of U1 on F.Cu
+    @(27.4375 mm, 39.0500 mm): Pad 4 [5V_EN] of U7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(27.4375 mm, 39.0500 mm): Pad 4 [5V_EN] of U7 on F.Cu
+    @(47.4000 mm, 37.1750 mm): Pad 1 [5V_EN] of R11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(47.4000 mm, 37.1750 mm): Pad 1 [5V_EN] of R11 on F.Cu
+    @(47.4000 mm, 33.8750 mm): Pad 1 [5V_EN] of R12 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(4.7950 mm, 22.0000 mm): PTH pad 2 [Q7_G] of SW1
+    @(43.4000 mm, 48.5750 mm): Pad 1 [Q7_G] of R18 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(43.4000 mm, 48.5750 mm): Pad 1 [Q7_G] of R18 on F.Cu
+    @(50.8125 mm, 41.5500 mm): Pad 1 [Q7_G] of Q7 on F.Cu
+
+** Found 184 Footprint errors **
+[footprint_symbol_mismatch]: C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric)
+    Local override; warning
+    @(2.3000 mm, 32.7000 mm): Footprint C1
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(2.3000 mm, 35.7000 mm): Footprint C2
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(36.4000 mm, 45.1000 mm): Footprint C3
+[footprint_symbol_mismatch]: C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric)
+    Local override; warning
+    @(27.0000 mm, 30.6000 mm): Footprint C4
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(27.0000 mm, 28.6000 mm): Footprint C5
+[footprint_symbol_mismatch]: C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric)
+    Local override; warning
+    @(13.5800 mm, 34.8700 mm): Footprint C6
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(10.1600 mm, 35.1000 mm): Footprint C7
+[footprint_symbol_mismatch]: C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric)
+    Local override; warning
+    @(27.0000 mm, 32.8000 mm): Footprint C8
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(27.0000 mm, 34.8000 mm): Footprint C9
+[footprint_symbol_mismatch]: C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric)
+    Local override; warning
+    @(17.2200 mm, 34.8700 mm): Footprint C10
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(20.6400 mm, 35.1000 mm): Footprint C11
+[footprint_symbol_mismatch]: C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric)
+    Local override; warning
+    @(50.3000 mm, 39.5500 mm): Footprint C12
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(18.2000 mm, 28.1000 mm): Footprint C13
+[footprint_symbol_mismatch]: C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric)
+    Local override; warning
+    @(45.0000 mm, 41.8000 mm): Footprint C14
+[footprint_symbol_mismatch]: D_SMA doesn't match footprint given by symbol (Diode_SMD:D_SMA)
+    Local override; warning
+    @(20.4725 mm, 38.0500 mm): Footprint D1
+[footprint_symbol_field_mismatch]: Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.vishay.com/docs/88751/ss32.pdf')
+    Local override; warning
+    @(20.4725 mm, 38.0500 mm): Footprint D1
+[footprint_symbol_mismatch]: D_SMA doesn't match footprint given by symbol (Diode_SMD:D_SMA)
+    Local override; warning
+    @(10.5500 mm, 30.0775 mm): Footprint D2
+[footprint_symbol_field_mismatch]: Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet')
+    Local override; warning
+    @(10.5500 mm, 30.0775 mm): Footprint D2
+[footprint_symbol_mismatch]: USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal doesn't match footprint given by symbol (Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal)
+    Local override; warning
+    @(3.6750 mm, 34.0000 mm): Footprint J1
+[footprint_symbol_field_mismatch]: Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.usb.org/sites/default/files/documents/usb_type-c.zip')
+    Local override; warning
+    @(3.6750 mm, 34.0000 mm): Footprint J1
+[net_conflict]: Pad missing net given by schematic (unconnected-(J1-D+-PadA6))
+    Local override; warning
+    @(7.3550 mm, 33.7500 mm): Pad A6 [<no net>] of J1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(J1-D--PadA7))
+    Local override; warning
+    @(7.3550 mm, 34.2500 mm): Pad A7 [<no net>] of J1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(J1-SBU1-PadA8))
+    Local override; warning
+    @(7.3550 mm, 35.2500 mm): Pad A8 [<no net>] of J1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(J1-D+-PadB6))
+    Local override; warning
+    @(7.3550 mm, 34.7500 mm): Pad B6 [<no net>] of J1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(J1-D--PadB7))
+    Local override; warning
+    @(7.3550 mm, 33.2500 mm): Pad B7 [<no net>] of J1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(J1-SBU2-PadB8))
+    Local override; warning
+    @(7.3550 mm, 32.2500 mm): Pad B8 [<no net>] of J1 on F.Cu
+[footprint_symbol_mismatch]: JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical doesn't match footprint given by symbol (Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical)
+    Local override; warning
+    @(36.0000 mm, 51.0500 mm): Footprint J6
+[footprint_symbol_mismatch]: L_2512_6332Metric_Pad1.52x3.35mm_HandSolder doesn't match footprint given by symbol (Inductor_SMD:L_2512_6332Metric_Pad1.52x3.35mm_HandSolder)
+    Local override; warning
+    @(12.7000 mm, 38.1000 mm): Footprint L1
+[footprint_symbol_mismatch]: LED_0603_1608Metric doesn't match footprint given by symbol (LED_SMD:LED_0603_1608Metric)
+    Local override; warning
+    @(39.9000 mm, 18.2500 mm): Footprint LED1
+[footprint_symbol_mismatch]: LED_0603_1608Metric doesn't match footprint given by symbol (LED_SMD:LED_0603_1608Metric)
+    Local override; warning
+    @(43.2000 mm, 18.2500 mm): Footprint LED2
+[footprint_symbol_mismatch]: TSSOP-8_4.4x3mm_P0.65mm doesn't match footprint given by symbol (Package_SO:TSSOP-8_4.4x3mm_P0.65mm)
+    Local override; warning
+    @(37.2000 mm, 46.7000 mm): Footprint Q1
+[footprint_symbol_mismatch]: SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23)
+    Local override; warning
+    @(39.6000 mm, 43.0000 mm): Footprint Q3
+[footprint_symbol_field_mismatch]: Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf')
+    Local override; warning
+    @(39.6000 mm, 43.0000 mm): Footprint Q3
+[footprint_symbol_mismatch]: SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23)
+    Local override; warning
+    @(50.3000 mm, 36.6000 mm): Footprint Q5
+[footprint_symbol_field_mismatch]: Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf')
+    Local override; warning
+    @(50.3000 mm, 36.6000 mm): Footprint Q5
+[footprint_symbol_mismatch]: SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23)
+    Local override; warning
+    @(50.3000 mm, 32.5000 mm): Footprint Q6
+[footprint_symbol_field_mismatch]: Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF')
+    Local override; warning
+    @(50.3000 mm, 32.5000 mm): Footprint Q6
+[footprint_symbol_mismatch]: SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23)
+    Local override; warning
+    @(51.7500 mm, 42.5000 mm): Footprint Q7
+[footprint_symbol_field_mismatch]: Field 'Datasheet' differs (PCB: '', Schematic: 'http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf')
+    Local override; warning
+    @(51.7500 mm, 42.5000 mm): Footprint Q7
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(5.8000 mm, 32.7000 mm): Footprint R1
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(5.8000 mm, 34.7000 mm): Footprint R2
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(48.6000 mm, 40.6000 mm): Footprint R3
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(43.2000 mm, 16.5000 mm): Footprint R4
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(39.9000 mm, 16.5000 mm): Footprint R5
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(41.6000 mm, 53.6000 mm): Footprint R6
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(41.6000 mm, 50.2500 mm): Footprint R7
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(43.4000 mm, 52.6000 mm): Footprint R10
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(47.4000 mm, 38.0000 mm): Footprint R11
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(47.4000 mm, 34.7000 mm): Footprint R12
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(47.4000 mm, 31.5000 mm): Footprint R13
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(14.9000 mm, 33.2000 mm): Footprint R14
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(14.9000 mm, 31.5000 mm): Footprint R15
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(23.8400 mm, 35.1000 mm): Footprint R16
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(27.0400 mm, 35.1000 mm): Footprint R17
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(43.4000 mm, 49.4000 mm): Footprint R18
+[footprint_symbol_mismatch]: SW_CK_JS202011CQN_DPDT_Straight doesn't match footprint given by symbol (Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight)
+    Local override; warning
+    @(4.7950 mm, 19.5000 mm): Footprint SW1
+[net_conflict]: Pad missing net given by schematic (unconnected-(SW1-C-Pad3))
+    Local override; warning
+    @(4.7950 mm, 24.5000 mm): PTH pad 3 [<no net>] of SW1
+[net_conflict]: Pad missing net given by schematic (unconnected-(SW1-A-Pad4))
+    Local override; warning
+    @(1.4950 mm, 24.5000 mm): PTH pad 4 [<no net>] of SW1
+[net_conflict]: Pad missing net given by schematic (unconnected-(SW1-B-Pad5))
+    Local override; warning
+    @(1.4950 mm, 22.0000 mm): PTH pad 5 [<no net>] of SW1
+[net_conflict]: Pad missing net given by schematic (unconnected-(SW1-C-Pad6))
+    Local override; warning
+    @(1.4950 mm, 19.5000 mm): PTH pad 6 [<no net>] of SW1
+[footprint_symbol_mismatch]: TestPoint_Pad_D1.5mm doesn't match footprint given by symbol (TestPoint:TestPoint_Pad_D1.5mm)
+    Local override; warning
+    @(43.2000 mm, 45.9500 mm): Footprint TP2
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(43.2000 mm, 45.9500 mm): Footprint TP2
+[footprint_symbol_mismatch]: TestPoint_Pad_D1.5mm doesn't match footprint given by symbol (TestPoint:TestPoint_Pad_D1.5mm)
+    Local override; warning
+    @(33.9000 mm, 14.1500 mm): Footprint TP3
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(33.9000 mm, 14.1500 mm): Footprint TP3
+[footprint_symbol_mismatch]: TestPoint_Pad_D1.5mm doesn't match footprint given by symbol (TestPoint:TestPoint_Pad_D1.5mm)
+    Local override; warning
+    @(36.7000 mm, 14.1500 mm): Footprint TP4
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(36.7000 mm, 14.1500 mm): Footprint TP4
+[footprint_symbol_mismatch]: TestPoint_Pad_D1.5mm doesn't match footprint given by symbol (TestPoint:TestPoint_Pad_D1.5mm)
+    Local override; warning
+    @(51.5000 mm, 26.3500 mm): Footprint TP5
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(51.5000 mm, 26.3500 mm): Footprint TP5
+[footprint_symbol_mismatch]: TestPoint_Pad_D1.5mm doesn't match footprint given by symbol (TestPoint:TestPoint_Pad_D1.5mm)
+    Local override; warning
+    @(39.5000 mm, 14.1500 mm): Footprint TP6
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(39.5000 mm, 14.1500 mm): Footprint TP6
+[footprint_symbol_mismatch]: SOT-23-5 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23-5)
+    Local override; warning
+    @(28.0000 mm, 31.9600 mm): Footprint U6
+[footprint_symbol_field_mismatch]: Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.diodes.com/assets/Datasheets/AP2112.pdf')
+    Local override; warning
+    @(28.0000 mm, 31.9600 mm): Footprint U6
+[net_conflict]: Pad missing net given by schematic (unconnected-(U6-NC-Pad4))
+    Local override; warning
+    @(27.0500 mm, 33.0975 mm): Pad 4 [<no net>] of U6 on F.Cu
+[footprint_symbol_mismatch]: SOT-23-6 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23-6)
+    Local override; warning
+    @(26.3000 mm, 38.1000 mm): Footprint U7
+[footprint_symbol_field_mismatch]: Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.olimex.com/Products/Breadboarding/BB-PWR-3608/resources/MT3608.pdf')
+    Local override; warning
+    @(26.3000 mm, 38.1000 mm): Footprint U7
+[net_conflict]: Pad missing net given by schematic (unconnected-(U7-NC-Pad6))
+    Local override; warning
+    @(27.4375 mm, 37.1500 mm): Pad 6 [<no net>] of U7 on F.Cu
+[footprint_symbol_mismatch]: SOT-23-5 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23-5)
+    Local override; warning
+    @(47.0000 mm, 42.7000 mm): Footprint U8
+[footprint_symbol_field_mismatch]: Field 'Datasheet' differs (PCB: '', Schematic: 'http://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf')
+    Local override; warning
+    @(47.0000 mm, 42.7000 mm): Footprint U8
+[footprint_symbol_mismatch]: SOT-23-6 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23-6)
+    Local override; warning
+    @(35.3000 mm, 43.0000 mm): Footprint U9
+[footprint_symbol_field_mismatch]: Field 'Datasheet' differs (PCB: '', Schematic: 'https://hmsemi.com/downfile/DW01A.PDF')
+    Local override; warning
+    @(35.3000 mm, 43.0000 mm): Footprint U9
+[net_conflict]: Pad missing net given by schematic (unconnected-(U9-TD-Pad4))
+    Local override; warning
+    @(36.4375 mm, 43.9500 mm): Pad 4 [<no net>] of U9 on F.Cu
+[footprint_symbol_mismatch]: Buzzer_12x9.5RM7.6 doesn't match footprint given by symbol (Buzzer_Beeper:Buzzer_12x9.5RM7.6)
+    Local override; warning
+    @(18.7000 mm, 12.9000 mm): Footprint BZ1
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(14.7000 mm, 21.6000 mm): Footprint C20
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(18.2000 mm, 32.4000 mm): Footprint C21
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(23.2000 mm, 32.4000 mm): Footprint C22
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(24.3000 mm, 23.4000 mm): Footprint C23
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(17.9000 mm, 21.6000 mm): Footprint C24
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(18.2000 mm, 25.4000 mm): Footprint C25
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(14.9000 mm, 28.1000 mm): Footprint C26
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(14.9000 mm, 29.8000 mm): Footprint C27
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(14.9000 mm, 25.4000 mm): Footprint C28
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(10.5000 mm, 25.1000 mm): Footprint C29
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(7.2000 mm, 23.0000 mm): Footprint C30
+[footprint_symbol_mismatch]: L_0603_1608Metric doesn't match footprint given by symbol (Inductor_SMD:L_0603_1608Metric)
+    Local override; warning
+    @(10.6000 mm, 20.6000 mm): Footprint FB1
+[footprint_symbol_mismatch]: PinHeader_2x05_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical)
+    Local override; warning
+    @(29.0800 mm, 2.0300 mm): Footprint J4
+[net_conflict]: Pad missing net given by schematic (unconnected-(J4-Pin_6-Pad6))
+    Local override; warning
+    @(24.0000 mm, 4.5700 mm): PTH pad 6 [<no net>] of J4
+[net_conflict]: Pad missing net given by schematic (unconnected-(J4-Pin_7-Pad7))
+    Local override; warning
+    @(21.4600 mm, 2.0300 mm): PTH pad 7 [<no net>] of J4
+[net_conflict]: Pad missing net given by schematic (unconnected-(J4-Pin_8-Pad8))
+    Local override; warning
+    @(21.4600 mm, 4.5700 mm): PTH pad 8 [<no net>] of J4
+[footprint_symbol_mismatch]: PinHeader_1x04_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical)
+    Local override; warning
+    @(38.0000 mm, 2.2650 mm): Footprint J5
+[footprint_symbol_mismatch]: PinHeader_1x05_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical)
+    Local override; warning
+    @(55.7350 mm, 39.0800 mm): Footprint J7
+[footprint_symbol_mismatch]: PinHeader_1x04_P2.54mm_Vertical doesn't match footprint given by symbol (Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical)
+    Local override; warning
+    @(33.5000 mm, 2.2650 mm): Footprint J8
+[footprint_symbol_mismatch]: LED_0603_1608Metric doesn't match footprint given by symbol (LED_SMD:LED_0603_1608Metric)
+    Local override; warning
+    @(46.5000 mm, 18.2500 mm): Footprint LED3
+[footprint_symbol_mismatch]: LED_0603_1608Metric doesn't match footprint given by symbol (LED_SMD:LED_0603_1608Metric)
+    Local override; warning
+    @(49.8000 mm, 18.2500 mm): Footprint LED4
+[footprint_symbol_mismatch]: SOT-23 doesn't match footprint given by symbol (Package_TO_SOT_SMD:SOT-23)
+    Local override; warning
+    @(30.7000 mm, 14.8000 mm): Footprint Q4
+[footprint_symbol_field_mismatch]: Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf')
+    Local override; warning
+    @(30.7000 mm, 14.8000 mm): Footprint Q4
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(17.9000 mm, 23.4000 mm): Footprint R20
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(48.8000 mm, 29.0000 mm): Footprint R21
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(26.4000 mm, 43.1000 mm): Footprint R22
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(10.5000 mm, 14.3000 mm): Footprint R23
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(46.5000 mm, 16.5000 mm): Footprint R24
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(49.8000 mm, 16.5000 mm): Footprint R25
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(30.0000 mm, 18.2500 mm): Footprint R26
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(33.3000 mm, 18.2500 mm): Footprint R27
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(36.6000 mm, 18.2500 mm): Footprint R28
+[footprint_symbol_mismatch]: TestPoint_Pad_D1.5mm doesn't match footprint given by symbol (TestPoint:TestPoint_Pad_D1.5mm)
+    Local override; warning
+    @(53.0000 mm, 15.9500 mm): Footprint TP1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(53.0000 mm, 15.9500 mm): Footprint TP1
+[footprint_symbol_mismatch]: TestPoint_Pad_D1.5mm doesn't match footprint given by symbol (TestPoint:TestPoint_Pad_D1.5mm)
+    Local override; warning
+    @(51.8000 mm, 29.2500 mm): Footprint TP7
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(51.8000 mm, 29.2500 mm): Footprint TP7
+[footprint_symbol_mismatch]: TestPoint_Pad_D1.5mm doesn't match footprint given by symbol (TestPoint:TestPoint_Pad_D1.5mm)
+    Local override; warning
+    @(48.7000 mm, 26.3500 mm): Footprint TP8
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(48.7000 mm, 26.3500 mm): Footprint TP8
+[footprint_symbol_mismatch]: TestPoint_Pad_D1.5mm doesn't match footprint given by symbol (TestPoint:TestPoint_Pad_D1.5mm)
+    Local override; warning
+    @(42.3000 mm, 14.1500 mm): Footprint TP9
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(42.3000 mm, 14.1500 mm): Footprint TP9
+[footprint_symbol_mismatch]: TestPoint_Pad_D1.5mm doesn't match footprint given by symbol (TestPoint:TestPoint_Pad_D1.5mm)
+    Local override; warning
+    @(45.1000 mm, 14.1500 mm): Footprint TP10
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ
+    Local override; warning
+    @(45.1000 mm, 14.1500 mm): Footprint TP10
+[footprint_symbol_mismatch]: LQFP-64_10x10mm_P0.5mm doesn't match footprint given by symbol (Package_QFP:LQFP-64_10x10mm_P0.5mm)
+    Local override; warning
+    @(19.2500 mm, 26.5000 mm): Footprint U1
+[footprint_symbol_field_mismatch]: Field 'Datasheet' differs (PCB: '', Schematic: 'https://www.st.com/resource/en/datasheet/stm32l476rg.pdf')
+    Local override; warning
+    @(19.2500 mm, 26.5000 mm): Footprint U1
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PC13-Pad2))
+    Local override; warning
+    @(13.5750 mm, 23.2500 mm): Pad 2 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PH0-Pad5))
+    Local override; warning
+    @(13.5750 mm, 24.7500 mm): Pad 5 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PH1-Pad6))
+    Local override; warning
+    @(13.5750 mm, 25.2500 mm): Pad 6 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PC0-Pad8))
+    Local override; warning
+    @(13.5750 mm, 26.2500 mm): Pad 8 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PC1-Pad9))
+    Local override; warning
+    @(13.5750 mm, 26.7500 mm): Pad 9 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PC2-Pad10))
+    Local override; warning
+    @(13.5750 mm, 27.2500 mm): Pad 10 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PC3-Pad11))
+    Local override; warning
+    @(13.5750 mm, 27.7500 mm): Pad 11 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PC4-Pad24))
+    Local override; warning
+    @(19.0000 mm, 32.1750 mm): Pad 24 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PC5-Pad25))
+    Local override; warning
+    @(19.5000 mm, 32.1750 mm): Pad 25 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PB2-Pad28))
+    Local override; warning
+    @(21.0000 mm, 32.1750 mm): Pad 28 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PC6-Pad37))
+    Local override; warning
+    @(24.9250 mm, 28.2500 mm): Pad 37 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PC7-Pad38))
+    Local override; warning
+    @(24.9250 mm, 27.7500 mm): Pad 38 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PA8-Pad41))
+    Local override; warning
+    @(24.9250 mm, 26.2500 mm): Pad 41 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PA11-Pad44))
+    Local override; warning
+    @(24.9250 mm, 24.7500 mm): Pad 44 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PA12-Pad45))
+    Local override; warning
+    @(24.9250 mm, 24.2500 mm): Pad 45 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PA15-Pad50))
+    Local override; warning
+    @(22.5000 mm, 20.8250 mm): Pad 50 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PB5-Pad57))
+    Local override; warning
+    @(19.0000 mm, 20.8250 mm): Pad 57 [<no net>] of U1 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U1-PB9-Pad62))
+    Local override; warning
+    @(16.5000 mm, 20.8250 mm): Pad 62 [<no net>] of U1 on F.Cu
+[footprint_symbol_mismatch]: Crystal_SMD_3215-2Pin_3.2x1.5mm doesn't match footprint given by symbol (Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm)
+    Local override; warning
+    @(10.3000 mm, 22.9000 mm): Footprint Y1
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(30.7000 mm, 34.0000 mm): Footprint C301
+[footprint_symbol_mismatch]: C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric)
+    Local override; warning
+    @(30.9000 mm, 31.8000 mm): Footprint C302
+[footprint_symbol_mismatch]: C_1210_3225Metric doesn't match footprint given by symbol (Capacitor_SMD:C_1210_3225Metric)
+    Local override; warning
+    @(31.7500 mm, 28.7000 mm): Footprint C303
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(47.2500 mm, 22.8450 mm): Footprint C304
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ
+    Local override; warning
+    @(47.2500 mm, 22.8450 mm): Footprint C304
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(52.1500 mm, 22.8450 mm): Footprint C305
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ
+    Local override; warning
+    @(52.1500 mm, 22.8450 mm): Footprint C305
+[footprint_symbol_mismatch]: U.FL_Hirose_U.FL-R-SMT-1_Vertical doesn't match footprint given by symbol (Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical)
+    Local override; warning
+    @(55.6900 mm, 22.0700 mm): Footprint J301
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(49.7000 mm, 22.0700 mm): Footprint R302
+[footprint_symbol_mismatch]: E22-900M22S doesn't match footprint given by symbol (CanSat:E22-900M22S)
+    Local override; warning
+    @(38.1000 mm, 29.8000 mm): Footprint U301
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(24.0000 mm, 44.9000 mm): Footprint C401
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(27.2000 mm, 44.9000 mm): Footprint C402
+[footprint_symbol_mismatch]: C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric)
+    Local override; warning
+    @(25.5000 mm, 47.0000 mm): Footprint C403
+[footprint_symbol_mismatch]: microSD_HC_Hirose_DM3AT-SF-PEJM5 doesn't match footprint given by symbol (Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5)
+    Local override; warning
+    @(25.0750 mm, 49.1191 mm): Footprint J401
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(10.5000 mm, 18.0000 mm): Footprint R401
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(10.5000 mm, 16.0000 mm): Footprint R402
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(20.0000 mm, 43.1000 mm): Footprint R403
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(29.6000 mm, 43.1000 mm): Footprint R404
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(23.2000 mm, 43.1000 mm): Footprint R405
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(18.6000 mm, 51.9000 mm): Footprint R406
+[footprint_symbol_mismatch]: SOIC-8_5.3x5.3mm_P1.27mm doesn't match footprint given by symbol (Package_SO:SOIC-8_5.3x5.3mm_P1.27mm)
+    Local override; warning
+    @(11.0000 mm, 16.5000 mm): Footprint U401
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(15.0000 mm, 9.1000 mm): Footprint C501
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(15.0000 mm, 10.9000 mm): Footprint C502
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(29.8000 mm, 25.8000 mm): Footprint C503
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(15.0000 mm, 12.7000 mm): Footprint C504
+[footprint_symbol_mismatch]: C_0603_1608Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0603_1608Metric)
+    Local override; warning
+    @(26.5000 mm, 26.0000 mm): Footprint C505
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(21.1000 mm, 21.6000 mm): Footprint R501
+[footprint_symbol_mismatch]: R_0603_1608Metric doesn't match footprint given by symbol (Resistor_SMD:R_0603_1608Metric)
+    Local override; warning
+    @(24.3000 mm, 21.6000 mm): Footprint R502
+[footprint_symbol_mismatch]: Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering doesn't match footprint given by symbol (Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering)
+    Local override; warning
+    @(14.5850 mm, 7.4650 mm): Footprint U501
+[footprint_symbol_mismatch]: LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y doesn't match footprint given by symbol (Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y)
+    Local override; warning
+    @(28.0500 mm, 27.8000 mm): Footprint U502
+[net_conflict]: Pad missing net given by schematic (unconnected-(U502-RESV-Pad2))
+    Local override; warning
+    @(28.3000 mm, 26.6375 mm): Pad 2 [<no net>] of U502 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U502-RESV-Pad3))
+    Local override; warning
+    @(27.8000 mm, 26.6375 mm): Pad 3 [<no net>] of U502 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U502-INT2-Pad9))
+    Local override; warning
+    @(27.8000 mm, 28.9625 mm): Pad 9 [<no net>] of U502 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U502-RESV-Pad10))
+    Local override; warning
+    @(28.3000 mm, 28.9625 mm): Pad 10 [<no net>] of U502 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U502-RESV-Pad11))
+    Local override; warning
+    @(28.8000 mm, 28.9625 mm): Pad 11 [<no net>] of U502 on F.Cu
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(10.5000 mm, 47.5000 mm): Footprint H1
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(47.5000 mm, 10.5000 mm): Footprint H4
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(47.5000 mm, 47.5000 mm): Footprint H2
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(10.5000 mm, 10.5000 mm): Footprint H3
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

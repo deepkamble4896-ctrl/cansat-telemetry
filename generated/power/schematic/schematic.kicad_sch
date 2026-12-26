@@ -145,7 +145,7 @@
 (symbol (lib_id "Connector_Generic:Conn_01x02") (at 289.56 17.78 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5a18bfa8-7b9e-42b9-9374-7316fa1b092b")
   (property "Reference" "J6" (at 289.56 13.98 0) (effects (font (size 1.27 1.27))))
   (property "Value" "JST-PH 2P" (at 289.56 24.12 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal" (at 289.56 17.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical" (at 289.56 17.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
   (property "Datasheet" "" (at 289.56 17.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
   (instances (project "schematic" (path "/d6c014b2-503e-4ad9-aede-871231fa548c" (reference "J6") (unit 1))))
 )

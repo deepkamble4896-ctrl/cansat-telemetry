@@ -126,7 +126,7 @@ def build():
     # ---- battery connector J6 --------------------------------------------
     j6 = Component(symbol="Connector_Generic:Conn_01x02", ref="J6",
                    value="JST-PH 2P",
-                   footprint="Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal")
+                   footprint="Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical")
     cell_p = Net("CELL_P")
     j6["1"] += cell_p
     j6["2"] += batt_n

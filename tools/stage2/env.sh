@@ -1,0 +1,6 @@
+export KICAD_PYTHON_PATH="D:/00ddk/00EDA PCB/bin/Lib/site-packages"
+export KICAD_BIN="D:/00ddk/00EDA PCB/bin"
+export PYTHONPATH="D:/00ddk/00EDA PCB/bin/Lib/site-packages;C:/Users/Deep/AppData/Local/agent-eda/installs/969aa5154ee40f53/environments/40e6b0be67444cf89a0c2c99dc61e656/workspace/tools"
+export PATH="/d/00ddk/00EDA PCB/bin:$PATH"
+export LE_ENGINE="D:/eda_projects/cansat/tools/stage2/engine_le"
+export PY="/c/Users/Deep/agent_eda/tools/tool_environments/pcb_workflow/.venv/Scripts/python.exe"

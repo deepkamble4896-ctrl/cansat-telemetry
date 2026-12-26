@@ -1,0 +1,70 @@
+targets: 57 to route: 57 already connected: {}
+kept representative pads: 142 blocked pads: 267
+geo written: generated/pcb/signal_geo.json pre_items: 229
+running geometry stage... D:/eda_projects/cansat/tools/stage2/engine_le
+geometry stage exit 2 elapsed 891.7
+---- engine stdout (tail) ----
+  [LE] net Q3_G: 2 pads OK  
+  [LE] net CS_SD: 3 pads OK  
+  [LE] net CS_DW: 2 pads OK  
+  [LE] net BUZ_C: 3 pads OK  
+  [LE] net VCC_DW: 3 pads OK  
+  [LE] net SD_MISO: 3 pads FAIL
+  [LE] net FLASH_MISO: 2 pads FAIL
+  [LE] net LORA_RXEN: 2 pads OK  
+  [LE] net SWCLK: 2 pads OK  
+  [LE] net SD_DETECT: 3 pads OK  
+  [LE] net SWDIO: 2 pads FAIL
+  [LE] net NRST: 3 pads FAIL
+  [LE] net CHG_STAT: 2 pads OK  
+  [LE] net LORA_MOSI: 2 pads FAIL
+  [LE] net LORA_MISO: 2 pads FAIL
+  [LE] net LORA_BUSY: 2 pads FAIL
+  [LE] net LORA_SCK: 2 pads FAIL
+  [LE] net CS_FLASH: 3 pads FAIL
+  [LE] net LED_ACT: 2 pads FAIL
+  [LE] net LED_FLT: 2 pads FAIL
+  [LE] net LORA_DIO1: 2 pads OK  
+  [LE] net EXP_RX: 2 pads FAIL
+  [LE] net LORA_NRST: 2 pads OK  
+  [LE] net CS_LORA: 3 pads FAIL
+  [LE] net EXP_TX: 2 pads FAIL
+  [LE] net DBG_RX: 3 pads FAIL
+  [LE] net DBG_TX: 3 pads FAIL
+  [LE] net BOOT0: 3 pads FAIL
+  [LE] net 5V_EN: 4 pads FAIL
+  [LE] net I2C1_SDA: 6 pads FAIL
+  [LE] net I2C1_SCL: 6 pads FAIL
+  [LE] net Q7_G: 3 pads FAIL
+  [LE] --- retry 1: failed nets first ---
+  [LE] net IMU_INT: 2 pads OK  
+  [LE] net SD_MISO: 3 pads OK  
+  [LE] net FLASH_MISO: 2 pads OK  
+  [LE] net SWDIO: 2 pads OK  
+  [LE] net NRST: 3 pads FAIL
+  [LE] --- retry 2: longest-span first ---
+  [LE] net Q7_G: 3 pads FAIL
+items total 525 new 296 failures 22
+applied 262 tracks 34 vias -> generated/pcb/work_step5.kicad_pcb
+  FAIL 5V_EN ['U7@27.4,39.0', 'R12@47.4,33.9', 'R11@47.4,37.2']
+  FAIL BOOT0 ['TP1@53.0,15.9']
+  FAIL CS_FLASH ['U401@7.4,14.6', 'R23@9.7,14.3']
+  FAIL CS_LORA ['U301@45.1,28.9', 'R21@49.6,29.0']
+  FAIL DBG_RX ['U1@24.9,25.2 (net_time_budget_exhausted)', 'J5@38.0,7.3 (net_time_budget_exhausted)']
+  FAIL DBG_TX ['TP9@42.3,14.2', 'J5@38.0,4.8']
+  FAIL EXP_RX ['U1@22.0,32.2']
+  FAIL EXP_TX ['U1@21.5,32.2']
+  FAIL FLASH_MISO ['U401@7.4,15.9']
+  FAIL I2C1_SCL ['U502@29.0,27.8 (net_time_budget_exhausted)', 'U501@15.6,6.4 (net_time_budget_exhausted)', 'U1@18.5,20.8 (net_time_budget_exhausted)', 'J8@33.5,7.3 (net_time_budget_exhausted)', 'R501@20.3,21.6 (net_time_budget_exhausted)']
+  FAIL I2C1_SDA ['U501@14.9,6.4', 'TP8@48.7,26.4', 'U1@18.0,20.8', 'J8@33.5,9.9', 'R502@23.5,21.6']
+  FAIL IMU_INT ['U1@20.0,20.8 (net_time_budget_exhausted)']
+  FAIL LED_ACT ['R24@45.7,16.5']
+  FAIL LED_FLT ['U1@20.5,20.8 (net_time_budget_exhausted)']
+  FAIL LORA_BUSY ['U301@45.1,35.3']
+  FAIL LORA_MISO ['U301@45.1,32.7']
+  FAIL LORA_MOSI ['U301@45.1,31.4']
+  FAIL LORA_SCK ['U301@45.1,30.2']
+  FAIL NRST ['U1@13.6,25.8 (net_time_budget_exhausted)', 'C28@15.7,25.4 (net_time_budget_exhausted)']
+  FAIL Q7_G ['R18@43.4,48.6', 'SW1@4.8,22.0']
+  FAIL SD_MISO ['U1@24.9,29.2']
+  FAIL SWDIO ['U1@24.9,23.8 (net_time_budget_exhausted)']

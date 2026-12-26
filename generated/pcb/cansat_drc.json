@@ -1,0 +1,12 @@
+{
+  "sources": {
+    "project": "D:\\eda_projects\\cansat\\full\\cansat.kicad_pro"
+  },
+  "minimum_rules": {},
+  "rule_severities": {},
+  "clearance": 0.2,
+  "trace_width": 0.2,
+  "via_track_width": 0.6,
+  "via_drill": 0.3,
+  "via_annular_ring": 0.15
+}

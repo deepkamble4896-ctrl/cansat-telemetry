@@ -1,10 +1,10 @@
-ERC report (2026-12-24T23:16:33, Encoding UTF8)
+ERC report (2026-12-25T19:36:14, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
 [lib_symbol_mismatch]: Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT'
     ; warning
-    @(66.04 mm, 176.53 mm): Symbol Q4 [MMBT3904]
+    @(74.93 mm, 212.09 mm): Symbol Q4 [MMBT3904]
 
 ***** Sheet /Power/
 
@@ -18,11 +18,11 @@ Report includes: Errors, Warnings
 [pin_to_pin]: Pins of type Bidirectional and Power output are connected
     ; warning
     @(91.44 mm, 68.58 mm): Symbol U501 Pin 5 [SDO, Bidirectional, Line]
-    @(269.24 mm, 144.78 mm): Symbol #FLG01 Pin 1 [Power output, Line]
+    @(280.67 mm, 184.15 mm): Symbol #FLG01 Pin 1 [Power output, Line]
 [pin_to_pin]: Pins of type Bidirectional and Power output are connected
     ; warning
     @(165.10 mm, 81.28 mm): Symbol U502 Pin 1 [AP_SDO/AD0, Bidirectional, Line]
-    @(269.24 mm, 144.78 mm): Symbol #FLG01 Pin 1 [Power output, Line]
+    @(280.67 mm, 184.15 mm): Symbol #FLG01 Pin 1 [Power output, Line]
 
  ** ERC messages: 3  Errors 0  Warnings 3
 

@@ -1,0 +1,67 @@
+{
+  "status": "prepared_netlist_only",
+  "netlist": "D:\\eda_projects\\cansat\\generated\\pcb\\cansat.net",
+  "board": null,
+  "project": "D:\\eda_projects\\cansat\\full\\cansat.kicad_pro",
+  "custom_rules": null,
+  "output_directory": "D:\\eda_projects\\cansat\\generated\\pcb",
+  "prefix": "cansat",
+  "files_written": [
+    "components.csv",
+    "nets.csv",
+    "net_nodes.csv",
+    "footprints_list.csv",
+    "cansat_footprints.json",
+    "cansat_drc.json",
+    "cansat_placement_preprocessor_result.json"
+  ],
+  "component_count": 116,
+  "footprint_count": 116,
+  "net_count": 112,
+  "net_node_count": 396,
+  "footprint_geometry_source": "kicad_library_or_board",
+  "footprint_geometry_counts": {
+    "library_geometry": 116,
+    "board_geometry": 0,
+    "unresolved": 0,
+    "no_footprint": 0
+  },
+  "footprint_library_root": "C:\\Users\\Deep\\AppData\\Local\\Temp\\cansat_fp_root",
+  "missing_board_footprint_refs": [],
+  "board_refs_not_in_netlist": [],
+  "missing_placement_inputs": [
+    "cansat_board.json",
+    "cansat_drc.json:outline_clearance"
+  ],
+  "missing_placement_rule_fields": [
+    "outline_clearance"
+  ],
+  "custom_rule_count": 0,
+  "netlist_metadata": {
+    "version": "E",
+    "date": "2026-12-25T19:36:07",
+    "tool": "Eeschema 10.0.9",
+    "component_prefix_counts": {
+      "C": 38,
+      "D": 2,
+      "J": 8,
+      "L": 1,
+      "LED": 4,
+      "Q": 6,
+      "R": 34,
+      "SW": 1,
+      "TP": 10,
+      "U": 9,
+      "BZ": 1,
+      "FB": 1,
+      "Y": 1
+    },
+    "footprint_count": 116
+  },
+  "notes": [
+    "The board, project settings, and custom-rule files are optional inputs.",
+    "Physical footprint dimensions are resolved from the netlist footprint ID using KiCad .pretty libraries when available; otherwise a matching supplied board can provide geometry.",
+    "Some placement-required rule values were not available. The parser did not invent them; supply the missing values before running placement."
+  ],
+  "manifest_file": "cansat_placement_preprocessor_result.json"
+}

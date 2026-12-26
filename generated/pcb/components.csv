@@ -1,0 +1,117 @@
+ref,value,footprint,datasheet,description,symbol_library,symbol_part,sheetpath
+BZ1,Passive piezo,Buzzer_Beeper:Buzzer_12x9.5RM7.6,,"Buzzer, polarized",Device,Buzzer,/Mcu/
+C1,10uF,Capacitor_SMD:C_0805_2012Metric,,Unpolarized capacitor,Device,C,/Power/
+C10,22uF,Capacitor_SMD:C_0805_2012Metric,,Unpolarized capacitor,Device,C,/Power/
+C11,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Power/
+C12,10uF,Capacitor_SMD:C_0805_2012Metric,,Unpolarized capacitor,Device,C,/Power/
+C13,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Power/
+C14,10uF,Capacitor_SMD:C_0805_2012Metric,,Unpolarized capacitor,Device,C,/Power/
+C2,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Power/
+C20,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Mcu/
+C21,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Mcu/
+C22,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Mcu/
+C23,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Mcu/
+C24,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Mcu/
+C25,4.7uF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Mcu/
+C26,1uF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Mcu/
+C27,10nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Mcu/
+C28,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Mcu/
+C29,10pF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Mcu/
+C3,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Power/
+C30,10pF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Mcu/
+C301,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Lora/
+C302,10uF,Capacitor_SMD:C_0805_2012Metric,,Unpolarized capacitor,Device,C,/Lora/
+C303,100uF 10V,Capacitor_SMD:C_1210_3225Metric,,Unpolarized capacitor,Device,C,/Lora/
+C304,DNP,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Lora/
+C305,DNP,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Lora/
+C4,10uF,Capacitor_SMD:C_0805_2012Metric,,Unpolarized capacitor,Device,C,/Power/
+C401,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Storage/
+C402,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Storage/
+C403,22uF,Capacitor_SMD:C_0805_2012Metric,,Unpolarized capacitor,Device,C,/Storage/
+C5,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Power/
+C501,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Sensors/
+C502,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Sensors/
+C503,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Sensors/
+C504,2.2uF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Sensors/
+C505,10nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Sensors/
+C6,10uF,Capacitor_SMD:C_0805_2012Metric,,Unpolarized capacitor,Device,C,/Power/
+C7,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Power/
+C8,10uF,Capacitor_SMD:C_0805_2012Metric,,Unpolarized capacitor,Device,C,/Power/
+C9,100nF,Capacitor_SMD:C_0603_1608Metric,,Unpolarized capacitor,Device,C,/Power/
+D1,SS34,Diode_SMD:D_SMA,https://www.vishay.com/docs/88751/ss32.pdf,"40V 3A Schottky Diode, SMA",Diode,SS34,/Power/
+D2,SMAJ5.0A,Diode_SMD:D_SMA,https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet,"400W unidirectional Transient Voltage Suppressor, 5.0Vr, SMA(DO-214AC)",Diode,SMAJ5.0A,/Power/
+FB1,600R@100MHz,Inductor_SMD:L_0603_1608Metric,,"Ferrite bead, small symbol",Device,FerriteBead_Small,/Mcu/
+J1,USB-C 16P,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,https://www.usb.org/sites/default/files/documents/usb_type-c.zip,USB 2.0-only 16P Type-C Receptacle connector,Connector,USB_C_Receptacle_USB2.0_16P,/Power/
+J301,U.FL antenna,Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical,,"coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)",Connector,Conn_Coaxial,/Lora/
+J4,SWD,Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical,,"Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)",Connector_Generic,Conn_02x05_Odd_Even,/Mcu/
+J401,microSD,Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5,,Micro SD Card Socket with card detection pins,Connector,Micro_SD_Card_Det_Hirose_DM3AT,/Storage/
+J5,UART,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,,"Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)",Connector_Generic,Conn_01x04,/Mcu/
+J6,JST-PH 2P,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,,"Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)",Connector_Generic,Conn_01x02,/Power/
+J7,EXPANSION,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,,"Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)",Connector_Generic,Conn_01x05,/Mcu/
+J8,I2C,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,,"Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)",Connector_Generic,Conn_01x04,/Mcu/
+L1,4.7uH,Inductor_SMD:L_2512_6332Metric_Pad1.52x3.35mm_HandSolder,,Inductor,Device,L,/Power/
+LED1,LED,LED_SMD:LED_0603_1608Metric,,Light emitting diode,Device,LED,/Power/
+LED2,LED,LED_SMD:LED_0603_1608Metric,,Light emitting diode,Device,LED,/Power/
+LED3,LED_ACT,LED_SMD:LED_0603_1608Metric,,Light emitting diode,Device,LED,/Mcu/
+LED4,LED_FLT,LED_SMD:LED_0603_1608Metric,,Light emitting diode,Device,LED,/Mcu/
+Q1,FS8205A,Package_SO:TSSOP-8_4.4x3mm_P0.65mm,,,CanSat,FS8205A,/Power/
+Q3,AO3401A,Package_TO_SOT_SMD:SOT-23,http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf,"-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23",Transistor_FET,AO3401A,/Power/
+Q4,S8050,Package_TO_SOT_SMD:SOT-23,https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf,"0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23",Transistor_BJT,MMBT3904,/Mcu/
+Q5,AO3401A,Package_TO_SOT_SMD:SOT-23,http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf,"-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23",Transistor_FET,AO3401A,/Power/
+Q6,2N7002,Package_TO_SOT_SMD:SOT-23,https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF,"0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23",Transistor_FET,2N7002,/Power/
+Q7,AO3401A,Package_TO_SOT_SMD:SOT-23,http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf,"-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23",Transistor_FET,AO3401A,/Power/
+R1,5.1k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R10,100k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R11,10k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R12,1k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R13,100k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R14,1M,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R15,680k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R16,73.2k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R17,10k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R18,100k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R2,5.1k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R20,100k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Mcu/
+R21,10k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Mcu/
+R22,10k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Mcu/
+R23,10k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Mcu/
+R24,1k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Mcu/
+R25,1k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Mcu/
+R26,1k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Mcu/
+R27,10k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Mcu/
+R28,1k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Mcu/
+R3,2k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R302,0R,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Lora/
+R4,470,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R401,10k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Storage/
+R402,10k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Storage/
+R403,47k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Storage/
+R404,47k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Storage/
+R405,47k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Storage/
+R406,47k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Storage/
+R5,470,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R501,4.7k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Sensors/
+R502,4.7k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Sensors/
+R6,470,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+R7,1k,Resistor_SMD:R_0603_1608Metric,,Resistor,Device,R,/Power/
+SW1,JS202011CQN,Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight,,"Slide Switch, dual pole double throw",Switch,SW_Slide_DPDT,/Power/
+TP1,BOOT0,TestPoint:TestPoint_Pad_D1.5mm,,test point,Connector,TestPoint,/Mcu/
+TP10,DBG_RX,TestPoint:TestPoint_Pad_D1.5mm,,test point,Connector,TestPoint,/Mcu/
+TP2,BATT_P,TestPoint:TestPoint_Pad_D1.5mm,,test point,Connector,TestPoint,/Power/
+TP3,VBAT_SYS,TestPoint:TestPoint_Pad_D1.5mm,,test point,Connector,TestPoint,/Power/
+TP4,+3V3,TestPoint:TestPoint_Pad_D1.5mm,,test point,Connector,TestPoint,/Power/
+TP5,+5V,TestPoint:TestPoint_Pad_D1.5mm,,test point,Connector,TestPoint,/Power/
+TP6,GND,TestPoint:TestPoint_Pad_D1.5mm,,test point,Connector,TestPoint,/Power/
+TP7,I2C1_SCL,TestPoint:TestPoint_Pad_D1.5mm,,test point,Connector,TestPoint,/Mcu/
+TP8,I2C1_SDA,TestPoint:TestPoint_Pad_D1.5mm,,test point,Connector,TestPoint,/Mcu/
+TP9,DBG_TX,TestPoint:TestPoint_Pad_D1.5mm,,test point,Connector,TestPoint,/Mcu/
+U1,STM32L476RGT6,Package_QFP:LQFP-64_10x10mm_P0.5mm,https://www.st.com/resource/en/datasheet/stm32l476rg.pdf,"STMicroelectronics Arm Cortex-M4 MCU, 1024KB flash, 128KB RAM, 80 MHz, 1.71-3.6V, 51 GPIO, LQFP64",MCU_ST_STM32L4,STM32L476RGTx,/Mcu/
+U301,E22-900M22S,CanSat:E22-900M22S,,,CanSat,E22-900M22S,/Lora/
+U401,W25Q128JVS,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm,,"128Mbit / 16MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8",Memory_Flash,W25Q128JVS,/Storage/
+U501,BME280,Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering,,"3-in-1 sensor, humidity, pressure, temperature, I2C and SPI interface, 1.71-3.6V, LGA-8",Sensor,BME280,/Sensors/
+U502,ICM-42670-P,Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y,,,CanSat,ICM-42670-P,/Sensors/
+U6,AP2112K-3.3,Package_TO_SOT_SMD:SOT-23-5,https://www.diodes.com/assets/Datasheets/AP2112.pdf,"600mA low dropout linear regulator, with enable pin, 3.8V-6V input voltage range, 3.3V fixed positive output, SOT-23-5",Regulator_Linear,AP2112K-3.3,/Power/
+U7,MT3608,Package_TO_SOT_SMD:SOT-23-6,https://www.olimex.com/Products/Breadboarding/BB-PWR-3608/resources/MT3608.pdf,"High Efficiency 1.2MHz 2A Step Up Converter, 2-24V Vin, 28V Vout, 4A current limit, 1.2MHz, SOT23-6",Regulator_Switching,MT3608,/Power/
+U8,MCP73831-2-OT,Package_TO_SOT_SMD:SOT-23-5,http://ww1.microchip.com/downloads/en/DeviceDoc/20001984g.pdf,"Single cell, Li-Ion/Li-Po charge management controller, 4.20V, Tri-State Status Output, in SOT23-5 package",Battery_Management,MCP73831-2-OT,/Power/
+U9,DW01A,Package_TO_SOT_SMD:SOT-23-6,https://hmsemi.com/downfile/DW01A.PDF,"Overcharge, overcurrent and overdischarge protection IC for single cell lithium-ion/polymer battery",Battery_Management,DW01A,/Power/
+Y1,32.768kHz,Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm,,Two pin crystal,Device,Crystal,/Mcu/

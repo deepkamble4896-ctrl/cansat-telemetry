@@ -1,0 +1,1732 @@
+{
+ "nfail_dist": {
+  "1": 88,
+  "2": 7
+ },
+ "bind1": {
+  "stub-clr": 81,
+  "pad-bbox": 7
+ },
+ "combos": {
+  "pad-bbox+stub-clr": 7
+ },
+ "detail": [
+  {
+   "ref": "LED1",
+   "pin": "1",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    39.112,
+    18.25
+   ],
+   "best_via": [
+    40.931,
+    19.3
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "J1",
+   "pin": "B1",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    7.355,
+    37.2
+   ],
+   "best_via": [
+    8.155,
+    38.586
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R17",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    27.865,
+    35.1
+   ],
+   "best_via": [
+    27.259,
+    35.45
+   ],
+   "min_nfail": 2,
+   "constraints": [
+    "pad-bbox",
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "Q1",
+   "pin": "7",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    40.062,
+    46.375
+   ],
+   "best_via": [
+    41.881,
+    47.425
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "J401",
+   "pin": "6",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    22.35,
+    41.394
+   ],
+   "best_via": [
+    22.35,
+    44.794
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "J401",
+   "pin": "9",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    19.2,
+    41.394
+   ],
+   "best_via": [
+    17.172,
+    41.938
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U502",
+   "pin": "1",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    28.8,
+    26.637
+   ],
+   "best_via": [
+    28.981,
+    27.314
+   ],
+   "min_nfail": 2,
+   "constraints": [
+    "pad-bbox",
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U502",
+   "pin": "5",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    27.137,
+    27.3
+   ],
+   "best_via": [
+    27.774,
+    26.664
+   ],
+   "min_nfail": 2,
+   "constraints": [
+    "pad-bbox",
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U502",
+   "pin": "6",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    27.137,
+    27.8
+   ],
+   "best_via": [
+    30.422,
+    26.92
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U502",
+   "pin": "7",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    27.137,
+    28.3
+   ],
+   "best_via": [
+    26.643,
+    28.795
+   ],
+   "min_nfail": 2,
+   "constraints": [
+    "pad-bbox",
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U502",
+   "pin": "8",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    27.3,
+    28.962
+   ],
+   "best_via": [
+    26.95,
+    29.569
+   ],
+   "min_nfail": 2,
+   "constraints": [
+    "pad-bbox",
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U502",
+   "pin": "12",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    28.962,
+    28.3
+   ],
+   "best_via": [
+    30.447,
+    26.815
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U501",
+   "pin": "5",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    15.56,
+    8.49
+   ],
+   "best_via": [
+    15.741,
+    7.814
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U501",
+   "pin": "7",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    14.26,
+    8.49
+   ],
+   "best_via": [
+    14.079,
+    7.814
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "pad-bbox"
+   ]
+  },
+  {
+   "ref": "TP4",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    36.7,
+    14.15
+   ],
+   "best_via": [
+    37.9,
+    14.15
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    13.575,
+    22.75
+   ],
+   "best_via": [
+    12.875,
+    22.75
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "pad-bbox"
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "12",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    13.575,
+    28.25
+   ],
+   "best_via": [
+    12.875,
+    28.25
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "pad-bbox"
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "18",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    16.0,
+    32.175
+   ],
+   "best_via": [
+    17.485,
+    30.69
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "19",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    16.5,
+    32.175
+   ],
+   "best_via": [
+    17.3,
+    30.789
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "31",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    22.5,
+    32.175
+   ],
+   "best_via": [
+    23.985,
+    33.66
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "32",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    23.0,
+    32.175
+   ],
+   "best_via": [
+    24.131,
+    33.306
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "47",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    24.925,
+    23.25
+   ],
+   "best_via": [
+    23.016,
+    25.159
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "48",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    24.925,
+    22.75
+   ],
+   "best_via": [
+    27.533,
+    23.449
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U1",
+   "pin": "63",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    16.0,
+    20.825
+   ],
+   "best_via": [
+    15.301,
+    23.433
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C10",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    18.17,
+    34.87
+   ],
+   "best_via": [
+    18.87,
+    34.87
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "pad-bbox"
+   ]
+  },
+  {
+   "ref": "U6",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    28.0,
+    30.823
+   ],
+   "best_via": [
+    26.841,
+    30.512
+   ],
+   "min_nfail": 2,
+   "constraints": [
+    "pad-bbox",
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U6",
+   "pin": "5",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    28.95,
+    33.097
+   ],
+   "best_via": [
+    29.65,
+    33.097
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "pad-bbox"
+   ]
+  },
+  {
+   "ref": "U301",
+   "pin": "4",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    31.1,
+    28.91
+   ],
+   "best_via": [
+    30.556,
+    26.882
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U301",
+   "pin": "5",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    31.1,
+    30.18
+   ],
+   "best_via": [
+    33.128,
+    30.724
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U301",
+   "pin": "10",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    31.1,
+    36.53
+   ],
+   "best_via": [
+    33.438,
+    37.88
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U301",
+   "pin": "12",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    45.1,
+    37.8
+   ],
+   "best_via": [
+    45.333,
+    38.669
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R21",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    47.975,
+    29.0
+   ],
+   "best_via": [
+    48.425,
+    29.779
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U7",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    25.163,
+    38.1
+   ],
+   "best_via": [
+    23.678,
+    39.585
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R28",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    35.775,
+    18.25
+   ],
+   "best_via": [
+    35.325,
+    19.029
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "U8",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    45.862,
+    42.7
+   ],
+   "best_via": [
+    45.319,
+    44.728
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C26",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    14.125,
+    28.1
+   ],
+   "best_via": [
+    12.097,
+    28.644
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C502",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    15.775,
+    10.9
+   ],
+   "best_via": [
+    16.225,
+    11.679
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C502",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    14.225,
+    10.9
+   ],
+   "best_via": [
+    13.992,
+    11.769
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R15",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    14.075,
+    31.5
+   ],
+   "best_via": [
+    13.206,
+    31.267
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C13",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    17.425,
+    28.1
+   ],
+   "best_via": [
+    16.646,
+    28.55
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C21",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    18.975,
+    32.4
+   ],
+   "best_via": [
+    18.561,
+    30.855
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C21",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    17.425,
+    32.4
+   ],
+   "best_via": [
+    17.425,
+    30.8
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C303",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    33.225,
+    28.7
+   ],
+   "best_via": [
+    34.825,
+    28.7
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C14",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    44.05,
+    41.8
+   ],
+   "best_via": [
+    43.181,
+    42.033
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C5",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    26.225,
+    28.6
+   ],
+   "best_via": [
+    26.72,
+    29.095
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "pad-bbox"
+   ]
+  },
+  {
+   "ref": "C24",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    18.675,
+    21.6
+   ],
+   "best_via": [
+    19.806,
+    22.731
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C24",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    17.125,
+    21.6
+   ],
+   "best_via": [
+    17.125,
+    22.5
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R401",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    11.325,
+    18.0
+   ],
+   "best_via": [
+    10.875,
+    17.221
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C27",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    14.125,
+    29.8
+   ],
+   "best_via": [
+    13.325,
+    31.186
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C2",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    1.525,
+    35.7
+   ],
+   "best_via": [
+    1.292,
+    36.569
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R23",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    11.325,
+    14.3
+   ],
+   "best_via": [
+    11.775,
+    13.521
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R502",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    25.125,
+    21.6
+   ],
+   "best_via": [
+    24.449,
+    21.419
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "pad-bbox"
+   ]
+  },
+  {
+   "ref": "C401",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    24.775,
+    44.9
+   ],
+   "best_via": [
+    25.225,
+    44.121
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C401",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    23.225,
+    44.9
+   ],
+   "best_via": [
+    22.325,
+    44.9
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C23",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    25.075,
+    23.4
+   ],
+   "best_via": [
+    23.166,
+    25.309
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C23",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    23.525,
+    23.4
+   ],
+   "best_via": [
+    22.746,
+    23.85
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C25",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    18.975,
+    25.4
+   ],
+   "best_via": [
+    19.425,
+    26.179
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C25",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    17.425,
+    25.4
+   ],
+   "best_via": [
+    16.975,
+    26.179
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C503",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    29.025,
+    25.8
+   ],
+   "best_via": [
+    29.925,
+    25.8
+   ],
+   "min_nfail": 2,
+   "constraints": [
+    "pad-bbox",
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C4",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    26.05,
+    30.6
+   ],
+   "best_via": [
+    26.05,
+    34.0
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C301",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    31.475,
+    34.0
+   ],
+   "best_via": [
+    33.075,
+    34.0
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C301",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    29.925,
+    34.0
+   ],
+   "best_via": [
+    29.475,
+    34.779
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R20",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    17.075,
+    23.4
+   ],
+   "best_via": [
+    16.625,
+    22.621
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C501",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    15.775,
+    9.1
+   ],
+   "best_via": [
+    16.225,
+    9.879
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C501",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    14.225,
+    9.1
+   ],
+   "best_via": [
+    13.992,
+    9.969
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R2",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    4.975,
+    34.7
+   ],
+   "best_via": [
+    4.075,
+    34.7
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C28",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    14.125,
+    25.4
+   ],
+   "best_via": [
+    15.944,
+    26.45
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R406",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    19.425,
+    51.9
+   ],
+   "best_via": [
+    20.274,
+    52.749
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C505",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    27.275,
+    26.0
+   ],
+   "best_via": [
+    27.275,
+    23.3
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C505",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    25.725,
+    26.0
+   ],
+   "best_via": [
+    23.117,
+    26.699
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C8",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    27.95,
+    32.8
+   ],
+   "best_via": [
+    24.666,
+    33.68
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C8",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    26.05,
+    32.8
+   ],
+   "best_via": [
+    26.05,
+    34.0
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R1",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    4.975,
+    32.7
+   ],
+   "best_via": [
+    4.525,
+    31.921
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R402",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    11.325,
+    16.0
+   ],
+   "best_via": [
+    11.325,
+    16.9
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C504",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    15.775,
+    12.7
+   ],
+   "best_via": [
+    16.225,
+    13.479
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C504",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    14.225,
+    12.7
+   ],
+   "best_via": [
+    13.992,
+    13.569
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R22",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    27.225,
+    43.1
+   ],
+   "best_via": [
+    29.563,
+    44.45
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R404",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    30.425,
+    43.1
+   ],
+   "best_via": [
+    29.625,
+    44.486
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R3",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    47.775,
+    40.6
+   ],
+   "best_via": [
+    50.475,
+    40.6
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R403",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    20.825,
+    43.1
+   ],
+   "best_via": [
+    20.592,
+    43.969
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C403",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    26.45,
+    47.0
+   ],
+   "best_via": [
+    26.864,
+    48.545
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C403",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    24.55,
+    47.0
+   ],
+   "best_via": [
+    24.964,
+    48.545
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R405",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    24.025,
+    43.1
+   ],
+   "best_via": [
+    21.687,
+    44.45
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "R501",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    21.925,
+    21.6
+   ],
+   "best_via": [
+    22.339,
+    23.145
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C22",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    23.975,
+    32.4
+   ],
+   "best_via": [
+    24.425,
+    33.179
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C22",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    22.425,
+    32.4
+   ],
+   "best_via": [
+    22.839,
+    33.945
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C402",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    27.975,
+    44.9
+   ],
+   "best_via": [
+    29.575,
+    44.9
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C402",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    26.425,
+    44.9
+   ],
+   "best_via": [
+    25.975,
+    44.121
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C1",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    1.35,
+    32.7
+   ],
+   "best_via": [
+    0.481,
+    32.933
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C20",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    15.475,
+    21.6
+   ],
+   "best_via": [
+    15.475,
+    23.7
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C20",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    13.925,
+    21.6
+   ],
+   "best_via": [
+    13.146,
+    22.05
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C9",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    27.775,
+    34.8
+   ],
+   "best_via": [
+    25.167,
+    34.101
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C9",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    26.225,
+    34.8
+   ],
+   "best_via": [
+    25.775,
+    34.021
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C302",
+   "pin": "1",
+   "net": "+3V3",
+   "layer": "F.Cu",
+   "pad": [
+    31.85,
+    31.8
+   ],
+   "best_via": [
+    33.05,
+    31.8
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  },
+  {
+   "ref": "C302",
+   "pin": "2",
+   "net": "GND",
+   "layer": "F.Cu",
+   "pad": [
+    29.95,
+    31.8
+   ],
+   "best_via": [
+    33.35,
+    31.8
+   ],
+   "min_nfail": 1,
+   "constraints": [
+    "stub-clr"
+   ]
+  }
+ ]
+}

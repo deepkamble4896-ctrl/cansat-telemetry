@@ -1,0 +1,30 @@
+targets: 10 to route: 9 already connected: {'SW_X': 1}
+kept representative pads: 95 blocked pads: 314
+geo written: generated/pcb/power_geo.json pre_items: 45
+running geometry stage...
+CMD: ['C:\\Users\\Deep\\agent_eda\\tools\\tool_environments\\pcb_workflow\\.venv\\Scripts\\python.exe', '-u', 'C:/Users/Deep/AppData/Local/agent-eda/installs/969aa5154ee40f53/environments/40e6b0be67444cf89a0c2c99dc61e656/workspace/tools\\pcb_workflow\\router_tool\\engine\\lineexplore.py', '--geometry-stage', 'D:\\eda_projects\\cansat\\generated\\pcb\\power_geo.json', 'D:\\eda_projects\\cansat\\generated\\pcb\\power_routes.json', '2.0', '38706.171']
+geometry stage exit 2 elapsed 229.6
+STDOUT:   [LE] net BAT_MID: 2 pads FAIL
+  [LE] net CELL_P: 2 pads OK  
+  [LE] net +5V: 4 pads OK  
+  [LE] net BATT_N: 6 pads FAIL
+  [LE] net BATT_P: 7 pads OK  
+  [LE] net B5_OUT: 3 pads OK  
+  [LE] net VBAT_SYS: 9 pads FAIL
+  [LE] net VBUS: 9 pads FAIL
+  [LE] net +3V3: 53 pads FAIL
+  [LE] --- retry 1: failed nets first ---
+  [LE] net BAT_MID: 2 pads FAIL
+  [LE] net BATT_N: 6 pads FAIL
+  [LE] net VBAT_SYS: 9 pads FAIL
+  [LE] --- retry 2: longest-span first ---
+  [LE] net +3V3: 53 pads FAIL
+
+STDERR: 
+items total 157 new 112 failures 5
+applied 93 tracks 19 vias -> generated/pcb/work_step4.kicad_pcb
+  FAIL +3V3 ['U502@29.0,28.3 (net_time_budget_exhausted)', 'J401@24.6,41.4 (net_time_budget_exhausted)', 'U502@27.1,27.3 (net_time_budget_exhausted)', 'U502@27.3,29.0 (net_time_budget_exhausted)', 'U501@14.3,6.4 (net_time_budget_exhausted)', 'U501@14.9,8.5 (net_time_budget_exhausted)', 'U501@13.6,8.5 (net_time_budget_exhausted)', 'FB1@9.8,20.6 (net_time_budget_exhausted)', 'U1@13.6,22.8 (net_time_budget_exhausted)', 'U1@16.5,32.2 (net_time_budget_exhausted)', 'U1@23.0,32.2 (net_time_budget_exhausted)', 'U1@24.9,22.8 (net_time_budget_exhausted)', 'U1@15.5,20.8 (net_time_budget_exhausted)', 'U6@28.9,33.1 (net_time_budget_exhausted)', 'BZ1@18.7,12.9 (net_time_budget_exhausted)', 'U301@31.1,35.3 (net_time_budget_exhausted)', 'U401@14.6,14.6 (net_time_budget_exhausted)', 'C502@15.8,10.9 (net_time_budget_exhausted)', 'C21@19.0,32.4 (net_time_budget_exhausted)', 'C303@33.2,28.7 (net_time_budget_exhausted)', 'C24@18.7,21.6 (net_time_budget_exhausted)', 'R401@11.3,18.0 (net_time_budget_exhausted)', 'R23@11.3,14.3 (net_time_budget_exhausted)', 'R502@25.1,21.6 (net_time_budget_exhausted)', 'C401@24.8,44.9 (net_time_budget_exhausted)', 'C23@25.1,23.4 (net_time_budget_exhausted)', 'C25@19.0,25.4 (net_time_budget_exhausted)', 'C301@31.5,34.0 (net_time_budget_exhausted)', 'C501@15.8,9.1 (net_time_budget_exhausted)', 'R406@19.4,51.9 (net_time_budget_exhausted)', 'C505@27.3,26.0 (net_time_budget_exhausted)', 'C8@27.9,32.8 (net_time_budget_exhausted)', 'R402@11.3,16.0 (net_time_budget_exhausted)', 'C504@15.8,12.7 (net_time_budget_exhausted)', 'R22@27.2,43.1 (net_time_budget_exhausted)', 'R404@30.4,43.1 (net_time_budget_exhausted)', 'R403@20.8,43.1 (net_time_budget_exhausted)', 'C403@26.4,47.0 (net_time_budget_exhausted)', 'R405@24.0,43.1 (net_time_budget_exhausted)', 'R501@21.9,21.6 (net_time_budget_exhausted)', 'C22@24.0,32.4 (net_time_budget_exhausted)', 'C402@28.0,44.9 (net_time_budget_exhausted)', 'C20@15.5,21.6 (net_time_budget_exhausted)', 'C9@27.8,34.8 (net_time_budget_exhausted)', 'C302@31.9,31.8 (net_time_budget_exhausted)']
+  FAIL BATT_N ['Q1@34.3,47.0', 'R10@43.4,53.4', 'J6@38.0,51.0', 'U9@36.4,42.0', 'C3@35.6,45.1']
+  FAIL BAT_MID ['Q1@40.1,45.7']
+  FAIL VBAT_SYS ['U6@27.1,30.8 (net_time_budget_exhausted)', 'U6@28.9,30.8 (net_time_budget_exhausted)', 'R5@39.1,16.5 (net_time_budget_exhausted)', 'TP3@33.9,14.2 (net_time_budget_exhausted)']
+  FAIL VBUS ['J1@7.4,36.4', 'J1@7.4,36.4', 'D2@10.6,32.1', 'R4@42.4,16.5', 'U8@48.1,43.6', 'C2@3.1,35.7', 'C1@3.2,32.7']
