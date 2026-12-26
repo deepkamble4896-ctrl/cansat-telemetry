@@ -548,8 +548,42 @@ The 13 clearance + 4 hole_clearance errors present in the pre-route baseline
 - Via-size dry runs (fixed, via-size-aware margins; NOT applied to the board):
   0.6/0.3 → 32 placed; 0.5/0.25 → 35; 0.45/0.2 → 39; 0.4/0.2 → 44 (25 still walled in).
 
-### Status
-- **Awaiting user decision** on via size (the task requires asking before using a
-  smaller one). Options: keep 0.6 mm (32 connected, standard fab) or accept a smaller
-  via to connect more power pads (0.4 mm → 44). The 2 keepout pads stay unconnected
-  either way. Steps 4–7 follow once decided.
+### User decision on via size (2026-12-26)
+User approved **0.4 mm pad / 0.2 mm drill** vias, but **only where a 0.6 mm via does
+not fit**; existing 0.6 mm vias stay. No via at the pad for pads that still can't take
+one — route out to a via in free space or a neighbouring same-net pad's via.
+
+**Design-rule change (disclosed):** to permit 0.4/0.2 mm vias the sibling `.kicad_pro`
+minimums were lowered: `min_via_diameter` 0.5 → 0.4 and `min_through_hole_diameter`
+0.3 → 0.2. `min_via_annular_width` (0.1) is met exactly ((0.4−0.2)/2 = 0.1). Copper
+clearances (0.2 mm) were NOT relaxed. **A 0.2 mm drill requires an HDI-capable
+fabricator — flagged for a fabricator capability check.**
+
+### Step 3 result (4-layer stackup) — 47 of 70 power pads connected
+- 0.6/0.3 mm stubs: **32** connected (step3_b, layer/net-corrected).
+- 0.4/0.2 mm stubs: **+11** (step3_b re-run from the clean 32-stub board; target
+  detection fixed so already-connected pads are not re-targeted). Step3_b total
+  **43**, no redundant vias (177 vias, +11 over the 0.6 mm board).
+- Route-out (stub from pad to an *existing* same-net via, no new vias): **+2**
+  (U301.10, C303.2), then **+2** more (C401.2, TP6.1) from a DRC-driven target list.
+- **Total connected: 47.** Every pass added **zero** new DRC violations and 0 shorts.
+- Stackup confirmed correct: copper only on F.Cu (0) and B.Cu (2); In1 (4) = solid GND
+  plane (filled), In2 (6) = +3V3 plane (filled); **no tracks on the inner layers.**
+  (The 4 unfilled `layer -1` zones are the non-copper keep-outs.)
+
+### Remaining 23 unconnected power pads — BLOCKED, user decision needed
+- **21 path-blocked** (dense QFP/QFN fields): U502 ×6, U1 ×6, U6.2, U7.2, LED1.1,
+  C10.2, C23.1, C302.2, C505.2, R501.1, R17.2, and others. No room for a via or
+  dogbone beside the pin; "no vias inside pads" rules out via-in-pad.
+- **2 keep-out**: C403.1 / C403.2 (J401 antenna RF keep-out) — must stay open.
+- **CRITICAL:** U502 (IMU) has **0 of 6** power pins connected — it is completely
+  unpowered. U1 (MCU) has only **4 of 10** (pins 1/32/47/64 connected). Functional
+  failure caused by dense QFP/QFN power pins + the no-via-in-pad rule.
+- Asked the user how to proceed (via-in-pad / accept / move parts) — **no response
+  (timed out)**. No unapproved change made.
+
+### Current DRC (step3_stubs5, refill, no parity)
+- **83 distinct unconnected pads** = 23 power + 60 signal (across ~25 nets, for steps
+  4–5). 70 unconnected *items* (pair-reporting artifact). **0 shorts, 0 parity issues.**
+- Pre-existing violations unchanged: 13 clearance (U502 QFP pad-to-pad) + 4
+  hole_clearance (J1 shield vs NPTH) + 175 silkscreen. None introduced by step 3.

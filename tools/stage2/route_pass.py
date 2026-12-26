@@ -26,7 +26,7 @@ ALL_POWER = PWR_1A0 + PWR_3V3
 def drc_config(target_nets):
     classes = []
     if any(n in target_nets for n in PWR_1A0):
-        classes.append({"name": "PWR_1A0", "nets": [n for n in PWR_1A0 if n in target_nets], "trace_width": 1.0})
+        classes.append({"name": "PWR_1A0", "nets": [n for n in PWR_1A0 if n in target_nets], "trace_width": 0.5})
     if any(n in target_nets for n in PWR_3V3):
         classes.append({"name": "PWR_3V3", "nets": [n for n in PWR_3V3 if n in target_nets], "trace_width": 0.5})
     if any(n in target_nets for n in RF):
