@@ -104,9 +104,18 @@ def path_clear(px, py, vx, vy, net, layer):
     return True
 
 
-src = json.load(open(SRC_RES))
-failed = [r for r in src.get('results', []) if r.get('status') != 'ok']
-print('failed pads from', SRC_RES, ':', len(failed), flush=True)
+import re
+_drc = json.load(open(DRC_SRC))
+_targets = {}
+for _u in _drc.get('unconnected_items', []):
+    for _it in _u.get('items', []):
+        _m = re.match(r'Pad (\S+) \[(.*?)\] of (\S+)', _it.get('description', ''))
+        if _m:
+            _pin, _net, _ref = _m.group(1), _m.group(2), _m.group(3)
+            if _net in ('GND', '+3V3'):
+                _targets[(_ref, _pin)] = _net
+failed = [{'ref': r, 'pin': p, 'net': n} for (r, p), n in sorted(_targets.items())]
+print('DRC power pads to route out:', len(failed), flush=True)
 
 results, n_ok, n_fail, n_skip = [], 0, 0, 0
 for r in failed:
