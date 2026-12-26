@@ -1,26 +1,8 @@
 ** Drc report for cansat.kicad_pcb **
-** Created on 2026-12-26T16:07:56 **
+** Created on 2026-12-26T16:59:00 **
 ** Report includes: Errors, Warnings, Exclusions **
 
-** Found 181 DRC violations **
-[track_dangling]: Track has unconnected end
-    Local override; warning
-    @(76.6217 mm, 68.4500 mm): Track [DBG_RX] on F.Cu, length 0.1724 mm
-[track_dangling]: Track has unconnected end
-    Local override; warning
-    @(74.9000 mm, 72.5014 mm): Track [EXP_TX] on F.Cu, length 2.8736 mm
-[track_dangling]: Track has unconnected end
-    Local override; warning
-    @(75.5052 mm, 72.7473 mm): Track [EXP_RX] on F.Cu, length 0.9812 mm
-[track_dangling]: Track has unconnected end
-    Local override; warning
-    @(75.8644 mm, 69.9500 mm): Track [CS_FLASH] on F.Cu, length 0.1547 mm
-[track_dangling]: Track has unconnected end
-    Local override; warning
-    @(78.3250 mm, 68.9500 mm): Track [DBG_TX] on F.Cu, length 4.3594 mm
-[track_dangling]: Track has unconnected end
-    Local override; warning
-    @(63.6100 mm, 60.1005 mm): Track [FLASH_MISO] on F.Cu, length 1.4644 mm
+** Found 175 DRC violations **
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
     @(111.4000 mm, 60.2000 mm): Segment on Edge.Cuts
@@ -43,16 +25,16 @@
     @(91.4000 mm, 43.0850 mm): Reference field of J5
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(83.6500 mm, 71.0000 mm): Reference field of U502
     @(82.8100 mm, 69.3900 mm): Polygon of U502 on F.Silkscreen
+    @(83.6500 mm, 71.0000 mm): Reference field of U502
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(79.7000 mm, 78.9000 mm): Reference field of U7
     @(80.2027 mm, 78.8225 mm): Segment of R17 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(78.4000 mm, 82.7941 mm): Reference field of J401
     @(80.6100 mm, 82.8600 mm): Segment of U7 on F.Silkscreen
+    @(78.4000 mm, 82.7941 mm): Reference field of J401
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(62.5750 mm, 77.2000 mm): Reference field of J1
@@ -63,68 +45,68 @@
     @(62.3000 mm, 76.7875 mm): Segment of D2 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(62.5750 mm, 77.2000 mm): Reference field of J1
     @(63.5600 mm, 76.8700 mm): Reference field of C7
+    @(62.5750 mm, 77.2000 mm): Reference field of J1
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(62.3000 mm, 76.7875 mm): Segment of D2 on F.Silkscreen
     @(63.5600 mm, 76.8700 mm): Reference field of C7
+    @(62.3000 mm, 76.7875 mm): Segment of D2 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(63.0250 mm, 66.9750 mm): Segment of Y1 on F.Silkscreen
     @(63.9000 mm, 66.8700 mm): Reference field of C29
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(64.0000 mm, 62.3700 mm): Reference field of FB1
     @(67.1600 mm, 62.4600 mm): Segment of U401 on F.Silkscreen
+    @(64.0000 mm, 62.3700 mm): Reference field of FB1
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(63.8372 mm, 64.3100 mm): Segment of FB1 on F.Silkscreen
     @(63.7000 mm, 64.1000 mm): Reference field of Y1
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(59.7950 mm, 65.4500 mm): Reference field of SW1
     @(60.0900 mm, 66.0594 mm): Segment of C30 on F.Silkscreen
+    @(59.7950 mm, 65.4500 mm): Reference field of SW1
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(92.9100 mm, 91.5100 mm): Segment of Q1 on F.Silkscreen
     @(90.4000 mm, 91.3500 mm): Reference field of J6
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(106.9800 mm, 66.0450 mm): Reference field of C305
     @(107.7300 mm, 64.5100 mm): Segment of J301 on F.Silkscreen
+    @(106.9800 mm, 66.0450 mm): Reference field of C305
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(103.2000 mm, 60.0200 mm): Reference field of LED4
     @(102.9627 mm, 60.2225 mm): Segment of R25 on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
     @(103.2000 mm, 60.0200 mm): Reference field of LED4
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
     @(99.9000 mm, 60.0200 mm): Reference field of LED3
+    @(103.2000 mm, 60.0200 mm): Reference field of LED4
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(102.1000 mm, 67.9020 mm): Reference field of TP8
     @(102.0800 mm, 66.0450 mm): Reference field of C304
+    @(102.1000 mm, 67.9020 mm): Reference field of TP8
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(104.9000 mm, 69.5500 mm): Circle of TP5 on F.Silkscreen
     @(105.2000 mm, 70.8020 mm): Reference field of TP7
+    @(104.9000 mm, 69.5500 mm): Circle of TP5 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(103.7000 mm, 73.3000 mm): Reference field of Q6
     @(105.2000 mm, 72.4500 mm): Circle of TP7 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(102.2000 mm, 70.7700 mm): Reference field of R21
     @(102.1000 mm, 69.5500 mm): Circle of TP8 on F.Silkscreen
+    @(102.2000 mm, 70.7700 mm): Reference field of R21
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
+    @(103.7000 mm, 81.0700 mm): Reference field of C12
     @(102.9400 mm, 81.3600 mm): Segment of Q5 on F.Silkscreen
-    @(103.7000 mm, 81.0700 mm): Reference field of C12
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(104.4600 mm, 81.3600 mm): Segment of Q5 on F.Silkscreen
     @(103.7000 mm, 81.0700 mm): Reference field of C12
+    @(104.4600 mm, 81.3600 mm): Segment of Q5 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(103.7000 mm, 81.0700 mm): Reference field of C12
@@ -135,12 +117,12 @@
     @(103.7000 mm, 81.0700 mm): Reference field of C12
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(101.3100 mm, 87.4600 mm): Segment of U8 on F.Silkscreen
     @(100.9000 mm, 87.0500 mm): Reference field of H2
+    @(101.3100 mm, 87.4600 mm): Segment of U8 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(101.3100 mm, 87.4100 mm): Segment of U8 on F.Silkscreen
     @(100.9000 mm, 87.0500 mm): Reference field of H2
+    @(101.3100 mm, 87.4100 mm): Segment of U8 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(91.5000 mm, 84.5000 mm): Reference field of U301
@@ -183,48 +165,48 @@
     @(96.2775 mm, 92.3627 mm): Segment of R18 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(99.9000 mm, 58.2700 mm): Reference field of R24
     @(98.5000 mm, 57.3500 mm): Circle of TP10 on F.Silkscreen
+    @(99.9000 mm, 58.2700 mm): Reference field of R24
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(99.9000 mm, 60.0200 mm): Reference field of LED3
     @(99.6627 mm, 60.2225 mm): Segment of R24 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(99.9000 mm, 60.0200 mm): Reference field of LED3
     @(96.6000 mm, 60.0200 mm): Reference field of LED2
+    @(99.9000 mm, 60.0200 mm): Reference field of LED3
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(83.8600 mm, 49.1500 mm): Segment of J4 on F.Silkscreen
     @(75.9000 mm, 48.9000 mm): Reference field of BZ1
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(93.3000 mm, 58.2700 mm): Reference field of R5
     @(92.9000 mm, 57.3500 mm): Circle of TP6 on F.Silkscreen
+    @(93.3000 mm, 58.2700 mm): Reference field of R5
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(87.3000 mm, 57.3500 mm): Circle of TP3 on F.Silkscreen
     @(86.5000 mm, 58.0000 mm): Reference field of Q4
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(93.3000 mm, 60.0200 mm): Reference field of LED1
     @(93.0627 mm, 60.2225 mm): Segment of R5 on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(95.7000 mm, 55.7020 mm): Reference field of TP9
-    @(98.5000 mm, 55.7020 mm): Reference field of TP10
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(96.6000 mm, 58.2700 mm): Reference field of R4
-    @(95.7000 mm, 57.3500 mm): Circle of TP9 on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
     @(93.3000 mm, 60.0200 mm): Reference field of LED1
-    @(96.6000 mm, 60.0200 mm): Reference field of LED2
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(96.3627 mm, 60.2225 mm): Segment of R4 on F.Silkscreen
+    @(98.5000 mm, 55.7020 mm): Reference field of TP10
+    @(95.7000 mm, 55.7020 mm): Reference field of TP9
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(95.7000 mm, 57.3500 mm): Circle of TP9 on F.Silkscreen
+    @(96.6000 mm, 58.2700 mm): Reference field of R4
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
     @(96.6000 mm, 60.0200 mm): Reference field of LED2
+    @(93.3000 mm, 60.0200 mm): Reference field of LED1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(96.6000 mm, 60.0200 mm): Reference field of LED2
+    @(96.3627 mm, 60.2225 mm): Segment of R4 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(83.4000 mm, 60.0200 mm): Reference field of R26
@@ -455,8 +437,8 @@
     @(95.7750 mm, 59.7000 mm): Pad 1 [VBUS] of R4 on F.Cu
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(68.5373 mm, 75.2225 mm): Segment of R15 on B.Silkscreen
     @(68.3000 mm, 74.9700 mm): Reference field of R14
+    @(68.5373 mm, 75.2225 mm): Segment of R15 on B.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(68.4406 mm, 73.5100 mm): Segment of C27 on B.Silkscreen
@@ -467,24 +449,24 @@
     @(68.3000 mm, 71.5700 mm): Reference field of C27
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(85.1500 mm, 69.6000 mm): Reference field of C303
     @(83.3406 mm, 69.5100 mm): Segment of C503 on B.Silkscreen
+    @(85.1500 mm, 69.6000 mm): Reference field of C303
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(80.6613 mm, 74.5350 mm): Segment of C4 on B.Silkscreen
     @(80.4000 mm, 74.3200 mm): Reference field of C8
+    @(80.6613 mm, 74.5350 mm): Segment of C4 on B.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(84.3000 mm, 73.3200 mm): Reference field of C302
     @(85.8613 mm, 73.2600 mm): Segment of C303 on B.Silkscreen
+    @(84.3000 mm, 73.3200 mm): Reference field of C302
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(84.5613 mm, 75.7350 mm): Segment of C302 on B.Silkscreen
     @(84.1000 mm, 75.7700 mm): Reference field of C301
+    @(84.5613 mm, 75.7350 mm): Segment of C302 on B.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(80.5406 mm, 72.3100 mm): Segment of C5 on B.Silkscreen
     @(80.4000 mm, 72.1200 mm): Reference field of C4
+    @(80.5406 mm, 72.3100 mm): Segment of C5 on B.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(80.0406 mm, 69.7100 mm): Segment of C505 on B.Silkscreen
@@ -511,20 +493,20 @@
     @(80.0373 mm, 86.8225 mm): Segment of R22 on B.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(77.7000 mm, 63.3700 mm): Reference field of R502
     @(74.5000 mm, 63.3700 mm): Reference field of R501
+    @(77.7000 mm, 63.3700 mm): Reference field of R502
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(77.9373 mm, 65.3225 mm): Segment of R502 on B.Silkscreen
     @(77.7000 mm, 65.1700 mm): Reference field of C23
+    @(77.9373 mm, 65.3225 mm): Segment of R502 on B.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(76.8373 mm, 86.8225 mm): Segment of R405 on B.Silkscreen
     @(77.4000 mm, 86.6700 mm): Reference field of C401
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(76.6000 mm, 84.8700 mm): Reference field of R405
     @(73.4000 mm, 84.8700 mm): Reference field of R403
+    @(76.6000 mm, 84.8700 mm): Reference field of R405
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(64.1373 mm, 59.7225 mm): Segment of R402 on B.Silkscreen
@@ -543,16 +525,16 @@
     @(59.2000 mm, 76.4700 mm): Reference field of R2
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(68.5406 mm, 52.8100 mm): Segment of C501 on B.Silkscreen
     @(68.4000 mm, 52.6700 mm): Reference field of C502
+    @(68.5406 mm, 52.8100 mm): Segment of C501 on B.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(68.5406 mm, 54.6100 mm): Segment of C502 on B.Silkscreen
     @(68.4000 mm, 54.4700 mm): Reference field of C504
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(71.5373 mm, 67.1225 mm): Segment of R20 on B.Silkscreen
     @(71.6000 mm, 67.1700 mm): Reference field of C25
+    @(71.5373 mm, 67.1225 mm): Segment of R20 on B.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(68.3000 mm, 74.9700 mm): Reference field of R14
@@ -722,143 +704,7 @@
     @(71.6000 mm, 67.1700 mm): Reference field of C25
     @(70.4750 mm, 66.6000 mm): Pad 2 [GND] of R20 on B.Cu
 
-** Found 34 unconnected pads **
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(69.4000 mm, 64.0250 mm): Pad 63 [GND] of U1 on F.Cu
-    @(70.5250 mm, 64.8000 mm): Track [GND] on B.Cu, length 0.9000 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(78.5625 mm, 81.3000 mm): Pad 2 [GND] of U7 on F.Cu
-    @(79.6250 mm, 78.0000 mm): Track [GND] on B.Cu, length 0.9000 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(79.1250 mm, 69.2000 mm): Pad 2 [GND] of C505 on B.Cu
-    @(80.5375 mm, 71.0000 mm): Track [GND] on F.Cu, length 0.5000 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(80.2985 mm, 72.9515 mm): Via [GND] on F.Cu - B.Cu
-    @(81.4000 mm, 74.0225 mm): Pad 2 [GND] of U6 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(80.5375 mm, 71.5000 mm): Pad 7 [GND] of U502 on F.Cu
-    @(79.6250 mm, 71.8000 mm): Track [GND] on B.Cu, length 0.7000 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(82.2000 mm, 69.8375 mm): Pad 1 [GND] of U502 on F.Cu
-    @(82.4250 mm, 69.0000 mm): Track [GND] on B.Cu, length 0.7000 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(92.5125 mm, 61.4500 mm): Pad 1 [GND] of LED1 on F.Cu
-    @(92.9000 mm, 57.3500 mm): Pad 1 [GND] of TP6 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(73.9000 mm, 64.0250 mm): Pad 54 [LED_FLT] of U1 on F.Cu
-    @(102.3750 mm, 59.7000 mm): Pad 1 [LED_FLT] of R25 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(91.4000 mm, 50.5450 mm): PTH pad 3 [DBG_RX] of J5
-    @(78.3250 mm, 68.4500 mm): Pad 43 [DBG_RX] of U1 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(71.9609 mm, 74.0545 mm): Via [+3V3] on F.Cu - B.Cu
-    @(69.9000 mm, 75.3750 mm): Pad 19 [+3V3] of U1 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(75.3250 mm, 64.8000 mm): Pad 1 [+3V3] of R501 on B.Cu
-    @(74.7925 mm, 66.4098 mm): Track [+3V3] on F.Cu, length 0.8364 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(78.4750 mm, 66.6000 mm): Pad 1 [+3V3] of C23 on B.Cu
-    @(78.3250 mm, 65.9500 mm): Pad 48 [+3V3] of U1 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(74.9000 mm, 75.3750 mm): Pad 29 [EXP_TX] of U1 on F.Cu
-    @(109.1350 mm, 77.2000 mm): PTH pad 3 [EXP_TX] of J7
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(109.1350 mm, 74.6600 mm): PTH pad 4 [EXP_RX] of J7
-    @(75.5052 mm, 72.7473 mm): Track [EXP_RX] on F.Cu, length 0.9812 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(78.3250 mm, 66.9500 mm): Pad 46 [SWDIO] of U1 on F.Cu
-    @(82.4800 mm, 47.7700 mm): PTH pad 2 [SWDIO] of J4
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(66.9750 mm, 68.9500 mm): Pad 7 [NRST] of U1 on F.Cu
-    @(68.2761 mm, 67.8011 mm): Track [NRST] on B.Cu, length 1.1298 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(71.9000 mm, 64.0250 mm): Track [I2C1_SCL] on F.Cu, length 1.4988 mm
-    @(77.2215 mm, 49.6400 mm): Track [I2C1_SCL] on F.Cu, length 7.7848 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(73.8326 mm, 64.9576 mm): Track [I2C1_SCL] on B.Cu, length 1.7788 mm
-    @(82.3625 mm, 71.0000 mm): Pad 13 [I2C1_SCL] of U502 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(78.3250 mm, 72.4500 mm): Pad 35 [SD_MISO] of U1 on F.Cu
-    @(74.6500 mm, 85.7450 mm): Track [SD_MISO] on F.Cu, length 1.1509 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(73.4000 mm, 64.0250 mm): Pad 55 [IMU_INT] of U1 on F.Cu
-    @(80.7000 mm, 69.8375 mm): Pad 4 [IMU_INT] of U502 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(71.4000 mm, 64.0250 mm): Pad 59 [I2C1_SDA] of U1 on F.Cu
-    @(76.8750 mm, 64.8000 mm): Pad 2 [I2C1_SDA] of R502 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(82.3625 mm, 70.5000 mm): Pad 14 [I2C1_SDA] of U502 on F.Cu
-    @(76.8925 mm, 64.8000 mm): Track [I2C1_SDA] on B.Cu, length 0.3147 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(98.5000 mm, 72.1100 mm): Pad 19 [CS_LORA] of U301 on F.Cu
-    @(70.4000 mm, 75.3750 mm): Pad 20 [CS_LORA] of U1 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(70.9000 mm, 75.3750 mm): Pad 21 [LORA_SCK] of U1 on F.Cu
-    @(98.5000 mm, 73.3800 mm): Pad 18 [LORA_SCK] of U301 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(71.4000 mm, 75.3750 mm): Pad 22 [LORA_MISO] of U1 on F.Cu
-    @(98.5000 mm, 75.9200 mm): Pad 16 [LORA_MISO] of U301 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(71.9000 mm, 75.3750 mm): Pad 23 [LORA_MOSI] of U1 on F.Cu
-    @(98.5000 mm, 74.6500 mm): Pad 17 [LORA_MOSI] of U301 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(73.4000 mm, 75.3750 mm): Pad 26 [LORA_BUSY] of U1 on F.Cu
-    @(98.5000 mm, 78.4600 mm): Pad 14 [LORA_BUSY] of U301 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(75.8644 mm, 69.9500 mm): Track [CS_FLASH] on F.Cu, length 0.1547 mm
-    @(63.0750 mm, 57.5000 mm): Pad 2 [CS_FLASH] of R23 on B.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(78.3250 mm, 68.9500 mm): Pad 42 [DBG_TX] of U1 on F.Cu
-    @(95.7000 mm, 57.3500 mm): Pad 1 [DBG_TX] of TP9 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(63.6100 mm, 60.1005 mm): Track [FLASH_MISO] on F.Cu, length 1.4644 mm
-    @(74.9000 mm, 64.0250 mm): Pad 52 [FLASH_MISO] of U1 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(72.1250 mm, 66.6000 mm): Pad 1 [BOOT0] of R20 on B.Cu
-    @(106.4000 mm, 59.1500 mm): Pad 1 [BOOT0] of TP1 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(70.4000 mm, 64.0250 mm): Pad 61 [5V_EN] of U1 on F.Cu
-    @(80.8375 mm, 82.2500 mm): Pad 4 [5V_EN] of U7 on F.Cu
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(80.8375 mm, 82.2500 mm): Pad 4 [5V_EN] of U7 on F.Cu
-    @(100.0009 mm, 79.5759 mm): Track [5V_EN] on F.Cu, length 1.7018 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(58.1950 mm, 65.2000 mm): PTH pad 2 [Q7_G] of SW1
-    @(87.5282 mm, 70.8879 mm): Track [Q7_G] on F.Cu, length 4.8103 mm
+** Found 0 unconnected pads **
 
 ** Found 184 Footprint errors **
 [footprint_symbol_mismatch]: C_0805_2012Metric doesn't match footprint given by symbol (Capacitor_SMD:C_0805_2012Metric)
