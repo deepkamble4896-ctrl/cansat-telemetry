@@ -1,0 +1,17 @@
+== 2026-12-25T11:52:41.964781 ==
+sim2_ap2112_vin_sweep
+* First-order dropout-aware model: Vout = MIN(3.3, Vin - Iload*Rpass)
+* Fixed-load approximation; knee is linear extrapolation of 250mV@600mA spec
+Vsrc in 0 0
+I150 n150 0 150m
+B150 n150 0 V={MIN(3.3, V(in) - 150m*416.667m)}
+I5 n5 0 5m
+B5 n5 0 V={MIN(3.3, V(in) - 5m*416.667m)}
+.options TEMP=27
+.dc Vsrc 3.0 4.3 0.005
+.end
+
+== ngspice stdout ==
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Using SPARSE 1.3 as Direct Linear Solver
+No. of Data Rows : 261

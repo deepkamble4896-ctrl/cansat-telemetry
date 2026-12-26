@@ -1,0 +1,9 @@
+sim3_mt3608_feedback
+* MT3608 FB divider: B5_OUT -- R16 -- FB -- R17 -- GND (exact netlist values)
+* Passive network only; switching converter not modeled (no vendor model).
+Vout b5_out 0 DC 0
+R16 b5_out fb 73.2k
+R17 fb 0 10k
+.options TEMP=27
+.dc Vout 0 6 0.002
+.end

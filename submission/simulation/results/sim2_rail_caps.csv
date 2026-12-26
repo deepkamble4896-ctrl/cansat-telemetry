@@ -1,0 +1,22 @@
+# +3V3 rail capacitors from cansat_kicad.net (all pin1=+3V3, pin2=GND verified)
+# ref,value_raw,value_F
+C8,10uF,1e-05
+C9,100nF,1e-07
+C20,100nF,1e-07
+C21,100nF,1e-07
+C22,100nF,1e-07
+C23,100nF,1e-07
+C24,100nF,1e-07
+C25,4.7uF,4.7e-06
+C301,100nF,1e-07
+C302,10uF,1e-05
+C303,100uF 10V,0.0001
+C401,100nF,1e-07
+C402,100nF,1e-07
+C403,22uF,2.2e-05
+C501,100nF,1e-07
+C502,100nF,1e-07
+C503,100nF,1e-07
+C504,2.2uF,2.2e-06
+C505,10nF,1e-08
+# total,,0.00015011

@@ -1,0 +1,24 @@
+sim4_i2c_rise
+* I2C bus rise: 4.7k pull-up to 3.3 V, lumped Cbus swept 25..400 pF
+* One identical RC section per Cbus value (all driven from ideal VDD).
+* Generic model: no device models; UIC = bus discharged (just after low pulse).
+Vvdd vdd 0 3.3
+Rp0 vdd sda0 4.7k
+Cs0 sda0 0 25p
+Rp1 vdd sda1 4.7k
+Cs1 sda1 0 50p
+Rp2 vdd sda2 4.7k
+Cs2 sda2 0 75p
+Rp3 vdd sda3 4.7k
+Cs3 sda3 0 100p
+Rp4 vdd sda4 4.7k
+Cs4 sda4 0 150p
+Rp5 vdd sda5 4.7k
+Cs5 sda5 0 200p
+Rp6 vdd sda6 4.7k
+Cs6 sda6 0 300p
+Rp7 vdd sda7 4.7k
+Cs7 sda7 0 400p
+.options TEMP=27
+.tran 0.2n 3u UIC
+.end
