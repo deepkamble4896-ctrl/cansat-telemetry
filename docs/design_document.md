@@ -5,7 +5,7 @@ Project: `D:\eda_projects\cansat`
 Schematic sources: `generated/power/schematic/`, `generated/mcu/schematic/`, `generated/lora/schematic/`,
 `generated/storage/schematic/`, `generated/sensors/schematic/`; assembled into `full/cansat.kicad_sch`.
 PCB: `full/cansat.kicad_pcb` (4 layers, 58 mm across-flats octagon).
-Evidence used for this document: `erc_full.rpt` (per the project record), the final DRC report,
+Evidence used for this document: `submission/erc_full.rpt`, `submission/drc_final.rpt`,
 `docs/netlist_review.md` (re-exported from that netlist), `docs/stage1_plan.md`,
 `docs/stage2_decisions.md`, `docs/pcb_notes.md`, `docs/power_budget.md`, `simulation/summary.md`, and the
 generator sources. ERC and DRC figures were checked against submission/erc_full.rpt (0 errors, 3 warnings) and submission/drc_final.rpt (0 violations, 0 unconnected, 184 footprint parity notices). Electrical rules were
@@ -42,9 +42,9 @@ drawing, top-entry J6, 4-layer stackup).
 | R15 | Test points | TP1 BOOT0, TP2 BATT_P, TP3 VBAT_SYS, TP4 +3V3, TP5 +5V, TP6 GND (power); TP7 I2C1_SCL, TP8 I2C1_SDA, TP9 DBG_TX, TP10 DBG_RX (MCU). All `TestPoint:TestPoint_Pad_D1.5mm` | [netlist] |
 | R16 | VBUS transient protection | D2 SMAJ5.0A unidirectional TVS (5.0 V standoff, 400 W, SMA): pin 1 (cathode) = VBUS, pin 2 (anode) = GND; footprint `Diode_SMD:D_SMA` | [netlist] |
 | R17 | Pull-ups on all SPI chip selects, bulk cap at LoRa, BME280 placed away from LDO/LoRa | R21/R22/R23 10k on CS_LORA/CS_SD/CS_FLASH; C301–C303 at U301 | Pull-ups & caps [netlist]; placement recorded in `docs/pcb_notes.md` |
-| R18 | Schematic pass: ERC clean | ERC on `full/cansat.kicad_sch`: 0 errors, 3 warnings (all explained in §9) | [ERC] `erc_full.rpt` (recorded; not re-opened) |
+| R18 | Schematic pass: ERC clean | ERC on `full/cansat.kicad_sch`: 0 errors, 3 warnings (all explained in §9) | [ERC] `submission/erc_full.rpt` (checked 27 Dec 2026) |
 | R19 | Label-style drawing (short pin stubs + global net labels) | Power and MCU sheets: 129 and 125 global labels respectively on 2.54 mm stubs, 0 local labels; all sheets use global labels | [netlist]/file inspection |
-| R20 | Final board routed and DRC-clean | 4-layer board (F.Cu / GND plane / +3V3 plane / B.Cu), 58 mm octagon; final DRC: 0 violations, 0 unconnected; 184 schematic parity notices reviewed as harmless (library prefixes, unused pins, datasheet fields, 4 mounting holes) | [DRC] recorded; not re-opened |
+| R20 | Final board routed and DRC-clean | 4-layer board (F.Cu / GND plane / +3V3 plane / B.Cu), 58 mm octagon; final DRC: 0 violations, 0 unconnected; 184 schematic parity notices reviewed as harmless (library prefixes, unused pins, datasheet fields, 4 mounting holes) | [DRC] `submission/drc_final.rpt` (checked 27 Dec 2026) |
 
 ---
 
@@ -365,7 +365,7 @@ everything else is an explicit engineering assumption.
 | A13 | Battery sense divider drain (1M + 680k at 3.7 V) | 2.20 µA | [calc] |
 | A14 | Power LED LED1 current (Vf = 2.0 V, R5 = 470 Ω, Vbat = 3.7 V) | 3.617 mA | [calc] with Vf [assumption] |
 | A15 | LDO efficiency factor | none (battery current = load current) | Stage 2 change 2 |
-| A16 | +5 V boost disabled and unloaded in the baseline | 0 mA | 5V_EN pulled low by R11; U7 shutdown current assumed negligible [assumption] |
+| A16 | +5 V boost disabled and unloaded in the baseline | 0 mA | 5V_EN pulled low by R11; U7 shutdown current assumed negligible; power_budget.md estimates about 42 uA leakage through the feedback divider (about +0.04 mA average), not included here [assumption] |
 | A17 | Cell capacity / nominal voltage | 2000 mAh / 3.7 V | Stage 1 block diagram |
 | A18 | Storage writes (W25Q128, microSD) | 0 in baseline | [assumption]; logging rate is mission-dependent |
 | A19 | Charge LED is off during discharge | — | LED2 is sourced from VBUS only |
@@ -468,7 +468,7 @@ capacitance swept because it is unknown. Bench-test of the 313 mA peak remains a
 ## 9. ERC result and warning explanations
 
 Report: `erc_full.rpt` (kicad-cli 10.0.9, `kicad-cli sch erc -o erc_full.rpt full/cansat.kicad_sch`).
-Cited as recorded by the project record; not re-opened.
+Figures checked against submission/erc_full.rpt on 27 Dec 2026.
 
 ```
 ** ERC messages: 3  Errors 0  Warnings 3
@@ -513,11 +513,10 @@ Standalone-sheet ERC (context): `erc_power.rpt` 0 violations; `erc_mcu.rpt` 0 er
 
 ### 10.2 Routing and design rules
 
-- Routed partly by the agent's own router and partly by Freerouting. Layout, placement and nets were
-  not edited after routing.
+- The final routing was produced by Freerouting (run from KiCad on a copy of the board), except the LoRa antenna track, which was kept from the agent-generated routing. After routing, VBAT_SYS was re-routed at 0.3 mm, the antenna track width and the stackup were set by script, one via drill was reduced, and part reference text was hidden. Placement and nets were not changed.
 - Design rules were relaxed: **0.15 mm tracks** and **0.4 mm pad / 0.2 mm drill vias** (min via
   diameter 0.4, min drill 0.2, min annular 0.1 — the 0.2 mm drill requires an HDI-capable fabricator).
-  **A fabricator capability check is required before ordering.** Copper clearances were not relaxed.
+  **A fabricator capability check is required before ordering.** Copper clearance was also reduced to 0.15 mm in the net classes.
 - `VBAT_SYS` is routed at **0.3 mm**, narrower than the 0.5 mm target. The peak current through
   VBAT_SYS is **not yet estimated**; track sizing must be confirmed against the fabricator's capability
   and a real peak-current estimate before the board is relied on.

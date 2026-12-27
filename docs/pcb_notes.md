@@ -1,4 +1,6 @@
-﻿# PCB Stage 1 â€” Placement notes (CanSat telemetry board)
+﻿> **READ FIRST (27 Dec 2026):** this file is a chronological working log. Several sections describe intermediate states (2-layer placement, partial routing, a blocked 4-layer step) that were later superseded. The final state is in docs/design_document.md: 4 layers, fully routed, 0 DRC violations, 0 unconnected.
+
+# PCB Stage 1 â€” Placement notes (CanSat telemetry board)
 
 STATUS: **PLACEMENT DONE â€” waiting for your review. NOT routed.**
 File: `full/cansat.kicad_pcb` (new). DRC report: `generated/pcb/cansat_placement_drc.json`.
@@ -464,6 +466,8 @@ The 13 clearance + 4 hole_clearance errors present in the pre-route baseline
 ---
 
 # 4-Layer conversion (2026-12-25)
+
+**SUPERSEDED (27 Dec 2026):** the 4-layer notes below are an intermediate log. The blocked power pads were later connected by re-routing the board with Freerouting; the final board reports 0 unconnected items and 0 DRC violations.
 
 ## Step 1 â€” Backup and rules (2026-12-25)
 
