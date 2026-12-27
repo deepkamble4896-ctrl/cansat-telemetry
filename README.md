@@ -48,6 +48,36 @@ flowchart LR
 - Components on both sides
 - Design rules: 0.15 mm minimum track and clearance, 0.4 mm / 0.2 mm smallest via (confirm with your fabricator)
 
+## Board views
+
+| Top | Bottom |
+|---|---|
+| ![Top](docs/images/pcb_top.png) | ![Bottom](docs/images/pcb_bottom.png) |
+
+## Schematics
+
+[Full schematic (PDF)](docs/cansat_schematic.pdf)
+
+### Lora
+
+![Lora](docs/images/cansat-Lora.svg)
+
+### Mcu
+
+![Mcu](docs/images/cansat-Mcu.svg)
+
+### Power
+
+![Power](docs/images/cansat-Power.svg)
+
+### Sensors
+
+![Sensors](docs/images/cansat-Sensors.svg)
+
+### Storage
+
+![Storage](docs/images/cansat-Storage.svg)
+
 ## Verification
 
 | Check | Result |
