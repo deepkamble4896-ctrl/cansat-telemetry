@@ -1,6 +1,6 @@
-# PCB Stage 1 — Placement notes (CanSat telemetry board)
+﻿# PCB Stage 1 â€” Placement notes (CanSat telemetry board)
 
-STATUS: **PLACEMENT DONE — waiting for your review. NOT routed.**
+STATUS: **PLACEMENT DONE â€” waiting for your review. NOT routed.**
 File: `full/cansat.kicad_pcb` (new). DRC report: `generated/pcb/cansat_placement_drc.json`.
 
 Revision 2 (2026-12-25, after the mechanical / can-fit review approved by the user):
@@ -43,15 +43,15 @@ the 58 x 58 square, mm; rotation = degrees clockwise as seen from the top.
 | Edge connectors (hand reachable) | J1 USB-C left edge (y 18.7..29.3), SW1 slide switch left edge (y 31.3..40.7), J4 SWD top edge, J8 I2C + J5 UART top edge, J7 expansion right edge (y 17.2..30.8), J401 microSD bottom edge (x 17.3..32.9), J6 JST-PH battery bottom edge (x 33.6..40.4, top-entry), J301 U.FL right edge (x 54.0..57.5) | every user-facing connector is on a flat edge; all pads are inside the outline (only the connector courtyards overhang the edge: J1 mouth 0.5 mm, J401 sits on the edge, J4 courtyard reaches 0.27 mm past the 0.5 mm clearance line). J6 (vertical) courtyard starts 3.66 mm inside the bottom edge |
 | LoRa module + RF line | U301 at (37.75, 28.2) rot 180 (module at the right edge, antenna side to the right); **ANT pin 21 at (45.10, 35.93)** -> C304 pad 1 (47.25, 35.93) -> R302 (48.875 / 50.525, 35.93) -> C305 pad 1 (52.15, 35.93) -> J301 pad 1 (54.165, 35.93) | **straight horizontal line at y = 35.93**, all four RF parts + connector on top, shunt caps C304/C305 vertical (GND pad 1.55 mm off the line, GND vias), GND pins 20 (45.10, 34.66) and 22 (45.10, 37.20) of the module straddle the line; bottom side under the whole RF corridor (x 44.3..57.6, y 33.4..38.6) is empty so the ground plane stays solid there |
 | LoRa decoupling | C301 (30.7, 24.0), C302 (30.9, 26.2), C303 (31.75, 29.3) on the bottom under the module, behind U301 pin 9 (+3V3 at (31.10, 22.74)) | +3V3 pads 1.3 mm / 3.5 mm / 6.9 mm from pin 9 (C303 is the 100 uF bulk), short vias |
-| Crystal | Y1 (10.3, 35.1) rot 0, C29 (10.5, 32.9), C30 (7.2, 35.0) rot 90, FB1 (10.6, 37.4), D2 (10.6, 27.9) rot 270 | Y1 pad 1 is 2.2 mm from U1 pin 3 (13.58, 34.25), pad 2 4.7 mm from pin 4 (13.58, 33.75); C29 2.9 mm from Y1 pad 1 (OSC32_IN), C30 2.0 mm from Y1 pad 2 (OSC32_OUT); all on top; FB1 (VDDA ferrite) is above Y1, 8.4 mm from U1 pin 13 — the 1 uF/10 nF VDDA caps C26/C27 sit on the bottom 2.2 mm from pin 13 |
+| Crystal | Y1 (10.3, 35.1) rot 0, C29 (10.5, 32.9), C30 (7.2, 35.0) rot 90, FB1 (10.6, 37.4), D2 (10.6, 27.9) rot 270 | Y1 pad 1 is 2.2 mm from U1 pin 3 (13.58, 34.25), pad 2 4.7 mm from pin 4 (13.58, 33.75); C29 2.9 mm from Y1 pad 1 (OSC32_IN), C30 2.0 mm from Y1 pad 2 (OSC32_OUT); all on top; FB1 (VDDA ferrite) is above Y1, 8.4 mm from U1 pin 13 â€” the 1 uF/10 nF VDDA caps C26/C27 sit on the bottom 2.2 mm from pin 13 |
 | MCU | U1 (19.25, 31.5) rot 0 | centre-left; pin 1 top-left; SPI1 (LoRa) pins on the bottom/left facing the module, SPI2 (SD) right/bottom facing J401, SPI3 (flash) top facing U401, I2C on the top pins, OSC32 on the left pins |
 | MCU decoupling (bottom, under U1) | C20 (14.7, 36.4), C24 (17.9, 36.4), R501 (21.1, 36.4), R502 (24.3, 36.4); R20 (17.9, 34.6), C23 (24.3, 34.6); C28 (14.9, 32.6), C25 (18.2, 32.6); C26 (14.9, 29.9), C13 (18.2, 29.9); C27 (14.9, 28.2); R15 (14.9, 26.5); R14 (14.9, 24.8); C21 (18.2, 25.6), C22 (23.2, 25.6) | +3V3 pad to pin: C20 0.78 mm (pin 64), C24 3.3 mm (pin 64), C21 2.5 mm (pin 19), C22 1.0 mm (pin 32), C23 0.67 mm (pin 48), C25 4.7 uF bulk at the MCU centre; C26/C27 2.2/2.4 mm (pin 13 VDDA); C28 2.1 mm (pin 7 NRST); R20 2.9 mm (pin 60 BOOT0); R15 3.1 mm / C13 5.5 mm (pin 14 VBAT_ADC); R501 1.9 mm (pin 58 SCL), R502 5.5 mm (pin 59 SDA) |
-| Boost converter (U7, L1, D1, C10, C11) | L1 (12.7, 19.9), D1 (20.45, 19.9), U7 (26.3, 19.9) in row 1; C7 (10.16, 22.9), C6 (13.58, 23.13), C10 (17.22, 23.13), C11 (20.64, 22.9), R16 (23.84, 22.9), R17 (27.04, 22.9) in row 2 — all inside x 8.7..28.5, y 17.9..24.1 | tight 2-row group in the strip below U1: SW node L1 pin 2 -> D1 anode -> U7 pin 1 (SW) left-to-right; C7/C6 at L1 pin 1 (3.0/4.4 mm), C10/C11 at D1 cathode (3.9/3.3 mm), R16/R17 at U7 pin 3 (FB, 4.0/4.1 mm). Distance to the antenna pin 24 mm, to the crystal 11 mm, to the IMU 7.5 mm, to the ADC divider (bottom, behind pin 14) 7.3 mm from L1; the top/bottom split keeps the ground plane between them |
-| 5 V load switch | Q5 (50.3, 21.4), Q6 (50.3, 25.5), R11/R12/R13 (47.4, 20.0 / 23.3 / 26.5) rot 90, C12 (50.3, 18.45), TP5 (51.5, 31.6) | right-hand strip between the module and J7, next to J7 pin 1 (+5V at (55.74, 18.92)); Q5 pin 3 (+5V) 5.1 mm from J7 pin 1. Note: the B5_OUT feed from the boost (x ~20) to Q5 is ~30 mm long and the 5V_EN net runs from U1 pin 61 (17.5, 37.2) to U7 EN (27.4, 19.0) and to the R11/R12/R13 network — both are low-current control / 5 V rails (no base-board load), accepted |
+| Boost converter (U7, L1, D1, C10, C11) | L1 (12.7, 19.9), D1 (20.45, 19.9), U7 (26.3, 19.9) in row 1; C7 (10.16, 22.9), C6 (13.58, 23.13), C10 (17.22, 23.13), C11 (20.64, 22.9), R16 (23.84, 22.9), R17 (27.04, 22.9) in row 2 â€” all inside x 8.7..28.5, y 17.9..24.1 | tight 2-row group in the strip below U1: SW node L1 pin 2 -> D1 anode -> U7 pin 1 (SW) left-to-right; C7/C6 at L1 pin 1 (3.0/4.4 mm), C10/C11 at D1 cathode (3.9/3.3 mm), R16/R17 at U7 pin 3 (FB, 4.0/4.1 mm). Distance to the antenna pin 24 mm, to the crystal 11 mm, to the IMU 7.5 mm, to the ADC divider (bottom, behind pin 14) 7.3 mm from L1; the top/bottom split keeps the ground plane between them |
+| 5 V load switch | Q5 (50.3, 21.4), Q6 (50.3, 25.5), R11/R12/R13 (47.4, 20.0 / 23.3 / 26.5) rot 90, C12 (50.3, 18.45), TP5 (51.5, 31.6) | right-hand strip between the module and J7, next to J7 pin 1 (+5V at (55.74, 18.92)); Q5 pin 3 (+5V) 5.1 mm from J7 pin 1. Note: the B5_OUT feed from the boost (x ~20) to Q5 is ~30 mm long and the 5V_EN net runs from U1 pin 61 (17.5, 37.2) to U7 EN (27.4, 19.0) and to the R11/R12/R13 network â€” both are low-current control / 5 V rails (no base-board load), accepted |
 | LDO | U6 (28.0, 26.04) rot 90; C4 (27.0, 27.4), C5 (27.0, 29.4), C8 (27.0, 25.2), C9 (27.0, 23.2) on the bottom | in the 3.86 mm channel between U1 and the LoRa module, next to U1's +3V3 pins and U301 pin 9; at rot 90 pin 5 (+3V3) is at (28.95, 24.9) and pins 1/3 (VBAT_SYS) at (28.95, 27.18)/(27.05, 27.18); C8 +3V3 pad 1.0 mm from pin 5, C9 2.1 mm, C4 VBAT_SYS pad 1.0 mm from pin 1, C5 2.5 mm |
 | Battery protection + charger | U9 (35.3, 15.0), U8 (47.0, 15.3), Q1 (37.2, 11.3), Q3 (39.6, 15.0), Q7 (51.75, 15.5), R6 (41.6, 4.4), R7 (41.6, 7.75), R10 (43.4, 5.4), R18 (43.4, 8.6), TP2 (43.2, 12.0) on top; C3 (36.4, 12.9), R3 (48.6, 17.4), C14 (45.0, 16.2) on the bottom | all in the pocket above / right of J6, grouped around the battery connector (J6 pin 1 CELL_P at (36.0, 6.95)); C3 2.2 mm from U9 pin 5 (VCC_DW), R3 1.7 mm from U8 pin 5 (IPROG), C14 1.9 mm from U8 pin 3 (BATT_P) |
 | Battery connector J6 | **top-entry (vertical) JST PH** `Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical`, pads unchanged at (36.0, 6.95) CELL_P and (38.0, 6.95) BATT_N, 0.75 mm drill; courtyard 6.89 x 5.49 mm at x 33.56..40.45, y 3.66..9.15 | changed from the horizontal S2B-PH-K because a PHR-2 plug cannot fit between the bottom edge and the 66 mm can wall (see section 3). Gaps after the swap: 0.36 mm to Q1, 0.37 mm to R6/R7, 0.55 mm to J401, 3.66 mm to the bottom edge. The plug inserts from above |
-| USB-C input parts | C1 (2.3, 25.3), C2 (2.3, 22.3), R1 (5.8, 25.3), R2 (5.8, 23.3) — bottom side behind J1's pads; D2 on top at (10.6, 27.9) | R1 (CC1) / R2 (CC2) 0.73 mm from J1 pads A5 / B5 (at x 7.355), VBUS caps 4..6 mm from the VBUS pads; kept clear of J1's four shell holes (2.6/6.78, 19.68/28.32) and the two NPTH locating pegs (6.28, 21.11) and (6.28, 26.89) |
+| USB-C input parts | C1 (2.3, 25.3), C2 (2.3, 22.3), R1 (5.8, 25.3), R2 (5.8, 23.3) â€” bottom side behind J1's pads; D2 on top at (10.6, 27.9) | R1 (CC1) / R2 (CC2) 0.73 mm from J1 pads A5 / B5 (at x 7.355), VBUS caps 4..6 mm from the VBUS pads; kept clear of J1's four shell holes (2.6/6.78, 19.68/28.32) and the two NPTH locating pegs (6.28, 21.11) and (6.28, 26.89) |
 | microSD parts (bottom) | C401 (24.0, 13.1), C402 (27.2, 13.1), C403 (25.5, 11.0), R22 (26.4, 14.9), R403 (20.0, 14.9), R404 (29.6, 14.9), R405 (23.2, 14.9), R406 (18.6, 6.1) | +3V3 pads 3.5 / 4.9 / 5.9 mm from J401 pin 4 (24.55, 16.61); R22 (CS_SD) 2.1 mm from pin 2; R403..R405 (DAT1/DAT2/MISO pull-ups) 1.9..2.0 mm from pins 8/1/7; R406 (SD_DETECT) 0.5 mm from pin 10 |
 | Flash | U401 (11.0, 41.5); R401 (10.5, 40.0), R402 (10.5, 42.0), R23 (10.5, 43.7) bottom side | SPI3 pins (51..53) are on U1's top edge, U401 above U1; R401 (WP) 2.4 mm, R402 (HOLD) 4.9 mm, R23 (CS) 2.3 mm from U401 pins 3/7/1 |
 | BME280 | U501 (14.6, 50.5); C501 (15.0, 48.9), C502 (15.0, 47.1), C504 (15.0, 45.3) bottom | top-left, 1.5 mm from the diagonal board edge; 27..28 mm from the LDO and the boost, 16 mm from the LoRa module courtyard, 8 mm from the buzzer; caps 3.1 / 2.6 / 6.4 mm from U501 pins 2 / 6 |
@@ -67,7 +67,7 @@ The 58 mm octagon's vertex radius is 29 / cos(22.5 deg) = **31.38 mm**, so the b
 clears the can by **1.62 mm at the vertices and 4.0 mm at the flat-edge midpoints**; 4.0 mm
 is the maximum radial space anywhere on the perimeter.
 
-### 3.1 J6 battery connector — changed to top-entry (approved)
+### 3.1 J6 battery connector â€” changed to top-entry (approved)
 - The horizontal S2B-PH-K had its mating face at y = 0.59 on the bottom edge. The can wall
   below that edge is at y = -3.69 (x 33.5) .. -1.93 (x 40.5), i.e. only **2.7..3.8 mm** from
   the connector face. A PHR-2 plug plus the battery wires needs ~5-6 mm beyond the face
@@ -86,7 +86,7 @@ is the maximum radial space anywhere on the perimeter.
 - If the 25 mm is not available, the fallback is a recessed horizontal J6 in a ~3.5 mm deep
   notch in the bottom edge plus moving Q1/R6/R7 (not done).
 
-### 3.2 J4 SWD 10-pin header — used with individual 2.54 mm jumper sockets
+### 3.2 J4 SWD 10-pin header â€” used with individual 2.54 mm jumper sockets
 - As placed, a standard 2x5 IDC ribbon plug (assumed 20.3 x 8.5 mm body, sitting at
   z ~2.5..13 mm) does not fit: it overlaps J8's courtyard by 17 mm2 (would sit on J8's
   pins), overlaps the buzzer body by 2.6 mm2 (~0.7 mm deep; buzzer is 9.5 mm tall) and its
@@ -130,10 +130,10 @@ KiCad footprints):
 | Item | Count | Comment |
 |---|---|---|
 | Courtyard overlap | **0** | required check passed |
-| Unconnected items | 287 | expected — nothing is routed yet |
-| `clearance` error | 13 | **all inside footprint U502** (ICM-42670 LGA-14: its own 0.5 mm-pitch pads are 0.15..0.175 mm apart, board rule is 0.20 mm) — library footprint geometry, not placement |
-| `hole_clearance` error | 4 | **inside footprint J1** (its own NPTH locating pegs 0.194 mm from pads A1/A12/B1/B12) — library footprint geometry, not placement |
-| `silk_over_copper` / `silk_overlap` / `silk_edge_clearance` | 99 / 71 / 5 (warnings) | reference designator text left at the library default positions lands on pads / other silk in this dense layout — silkscreen cleanup pass, not done here |
+| Unconnected items | 287 | expected â€” nothing is routed yet |
+| `clearance` error | 13 | **all inside footprint U502** (ICM-42670 LGA-14: its own 0.5 mm-pitch pads are 0.15..0.175 mm apart, board rule is 0.20 mm) â€” library footprint geometry, not placement |
+| `hole_clearance` error | 4 | **inside footprint J1** (its own NPTH locating pegs 0.194 mm from pads A1/A12/B1/B12) â€” library footprint geometry, not placement |
+| `silk_over_copper` / `silk_overlap` / `silk_edge_clearance` | 99 / 71 / 5 (warnings) | reference designator text left at the library default positions lands on pads / other silk in this dense layout â€” silkscreen cleanup pass, not done here |
 
 ## 5. Footprint problems / observations
 
@@ -150,7 +150,7 @@ KiCad footprints):
   locating pegs (6.28, 21.11) and (6.28, 26.89); its own peg-to-pad clearance is
   0.194 mm, below the 0.25 mm hole-clearance rule. Library footprint geometry.
 - J401 microSD card overhangs the board edge when inserted (card outline outside the
-  courtyard) — see 3.3.
+  courtyard) â€” see 3.3.
 - The E22 footprint's courtyard is a plain 16.29 x 20.49 rectangle; the module was put
   at x = 37.75 (not 37.6) so that both the LDO channel (U1 right edge 25.95 to module
   left edge 29.96, 3.86 mm for the 3.39 mm-wide SOT-23-5) and the RF chain (module
@@ -158,12 +158,12 @@ KiCad footprints):
 - Silkscreen: reference texts were left at their library positions; see DRC warnings
   above. Not moved/hidden in this stage.
 - J6 footprint: `JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical` has oval/roundrect pads 1.2 x 1.75
-  with 0.75 mm drill — the same two hole positions as the horizontal part, so the PCB
+  with 0.75 mm drill â€” the same two hole positions as the horizontal part, so the PCB
   hole pattern did not change.
 
 ## 6. Not done / unverified
 
-- **Not routed** (no tracks, no vias, no copper pours) — next stage.
+- **Not routed** (no tracks, no vias, no copper pours) â€” next stage.
 - No silkscreen text cleanup / reference re-placement.
 - E22 pad size and pin geometry (assumption, see section 5).
 - Mounting-hole positions (10.5 / 47.5 mm) and the 2.6 mm screw-head keepout radius are
@@ -189,7 +189,7 @@ KiCad footprints):
 
 ---
 
-## Appendix A — top-side placement (71 parts)
+## Appendix A â€” top-side placement (71 parts)
 
 | Ref | Value | Footprint | x | y | rot |
 |---|---|---|---|---|---|
@@ -265,7 +265,7 @@ KiCad footprints):
 | R10 | 100k | R_0603_1608Metric | 43.40 | 5.40 | 90 |
 | R6 | 470 | R_0603_1608Metric | 41.60 | 4.40 | 90 |
 
-## Appendix B — bottom-side placement (45 parts, all R/C)
+## Appendix B â€” bottom-side placement (45 parts, all R/C)
 
 | Ref | Value | Footprint | x | y | rot |
 |---|---|---|---|---|---|
@@ -315,7 +315,7 @@ KiCad footprints):
 | C403 | 22uF | C_0805_2012Metric | 25.50 | 11.00 | 0 |
 | R406 | 47k | R_0603_1608Metric | 18.60 | 6.10 | 0 |
 
-## Appendix C — mounting holes and keepouts
+## Appendix C â€” mounting holes and keepouts
 
 | Ref | Footprint | x | y | Keepout |
 |---|---|---|---|---|
@@ -326,16 +326,16 @@ KiCad footprints):
 
 ---
 
-# PCB Stage 2 — Routing notes
+# PCB Stage 2 â€” Routing notes
 
 ## 1. Backup and record (before any routing)
 
 - Pristine pre-route board saved as `full/cansat_preroute.kicad_pcb`.
-- Net / pad record saved to `generated/pcb/preroute_record.json` (73 nets, 409 pads, pad→net lists).
+- Net / pad record saved to `generated/pcb/preroute_record.json` (73 nets, 409 pads, padâ†’net lists).
 - Schematic, nets, values and footprints were not edited. Placement unchanged.
 - Net classes added to `full/cansat.kicad_pro`: `PWR_1A0` (track 1.0 mm, via 0.6/0.3, clearance 0.2),
   `PWR_3V3` (track 0.5 mm), `RF_50R` (track 1.7 mm); assignments as required.
-- Custom DRC rules `full/cansat.kicad_dru` — only the two allowed exceptions:
+- Custom DRC rules `full/cansat.kicad_dru` â€” only the two allowed exceptions:
   `U502` own pads 0.15 mm clearance (`memberOfFootprint('U502')` both sides);
   `J1` internal hole clearance 0.19 mm (`memberOfFootprint('J1')` both sides).
   No check was disabled, ignored or downgraded.
@@ -352,25 +352,25 @@ KiCad footprints):
 | 6 | GND zones + stitching | `drc_step6_bridge.json`, `drc_final.json` | 0 |
 
 The 13 clearance + 4 hole_clearance errors present in the pre-route baseline
-(`drc_preroute_parity.json`) are exactly U502 own-pad (0.15–0.175 mm) and J1 hole
+(`drc_preroute_parity.json`) are exactly U502 own-pad (0.15â€“0.175 mm) and J1 hole
 (0.1944 mm) items, i.e. the two allowed exceptions now covered by the custom rules.
 
 ## 3. RF line (step 1)
 
-- 50 Ω grounded coplanar waveguide on F.Cu, **no vias**: 1.70 mm trace, 0.30 mm gap,
+- 50 Î© grounded coplanar waveguide on F.Cu, **no vias**: 1.70 mm trace, 0.30 mm gap,
   necked to 0.90 mm at pads.
 - **Assumed dielectric: FR-4, Er = 4.3, h = 1.6 mm, 1 oz copper** (assumption, not
   measured). Width/gap computed with the analytic CPWG conformal-mapping model
-  (`tools/stage2/cpwg_analytic.py`), Z0 ≈ 50 Ω at 1.70/0.30 mm.
+  (`tools/stage2/cpwg_analytic.py`), Z0 â‰ˆ 50 Î© at 1.70/0.30 mm.
 - Ground reference: B.Cu GND pour continuous under the RF line + F.Cu GND pour on
   both sides (gap 0.30 mm). No other signal is routed under the RF line
   (B.Cu RF corridor keepout (43.5,18.5)-(58,25.5), F.Cu (44,20.8)-(58,23.4) checked).
 
 ## 4. Crystal (step 2)
 
-- `OSC32_IN`: Y1.1 → C29.1 and → U1.3; `OSC32_OUT`: Y1.2 → C30.1 and → U1.4.
+- `OSC32_IN`: Y1.1 â†’ C29.1 and â†’ U1.3; `OSC32_OUT`: Y1.2 â†’ C30.1 and â†’ U1.4.
   All on F.Cu, 0.20 mm, short; no other signal (and no via) in the crystal box
-  (5.5–15.5, 20–27.5). GND pour is present under the crystal as guard.
+  (5.5â€“15.5, 20â€“27.5). GND pour is present under the crystal as guard.
 
 ## 5. Boost (step 3)
 
@@ -382,10 +382,10 @@ The 13 clearance + 4 hole_clearance errors present in the pre-route baseline
 - Widths: 1.0 mm for `BATT_P, BATT_N, CELL_P, BAT_MID, VBAT_SYS, SW_X, B5_OUT, +5V, VBUS`
   (narrowing only at pads); `+3V3` 0.5 mm.
 - Fully routed: `BATT_P`, `BATT_N`, `CELL_P`, `BAT_MID`, `SW_X`, `B5_OUT`, `+5V`.
-- `VBAT_SYS`: 11 of 12 pads (U6.3 left unconnected — no clean path to that pin).
-- `VBUS`: J1.A4/B9 → D2.1 is connected, but J1.A9/B4 (2 pads), R4.1, U8.4, C2.1, C1.1
-  are not joined. **The USB VBUS feed J1 → D2/C1/C2/R4/U8 is incomplete.**
-- `+3V3`: only the 8-pad chain J4/J5/J8 – R21 – TP4 – C503 – J7 is connected.
+- `VBAT_SYS`: 11 of 12 pads (U6.3 left unconnected â€” no clean path to that pin).
+- `VBUS`: J1.A4/B9 â†’ D2.1 is connected, but J1.A9/B4 (2 pads), R4.1, U8.4, C2.1, C1.1
+  are not joined. **The USB VBUS feed J1 â†’ D2/C1/C2/R4/U8 is incomplete.**
+- `+3V3`: only the 8-pad chain J4/J5/J8 â€“ R21 â€“ TP4 â€“ C503 â€“ J7 is connected.
   Two LineExplore passes (45 s/net and 420 s/net) failed; the second also placed
   2 tracks in the J401 keepout and was discarded. 45 of 53 `+3V3` pads are unrouted
   and listed in `generated/pcb/unrouted_final.json`.
@@ -401,18 +401,18 @@ The 13 clearance + 4 hole_clearance errors present in the pre-route baseline
   5V_EN, BOOT0, CS_FLASH, CS_LORA, DBG_RX, DBG_TX, EXP_RX, EXP_TX, FLASH_MISO,
   I2C1_SCL, I2C1_SDA, IMU_INT, LED_ACT, LED_FLT, LORA_BUSY, LORA_MISO, LORA_MOSI,
   LORA_SCK, NRST, Q7_G, SD_MISO, SWDIO.
-- Signal width 0.20 mm. Track width census: 0.2 mm ×279, 0.4 mm ×6 (necks),
-  0.5 mm ×41, 0.6 mm ×12 (necks), 0.9 mm ×4 (RF pad necks), 1.0 mm ×116,
-  1.7 mm ×2 (RF line).
+- Signal width 0.20 mm. Track width census: 0.2 mm Ã—279, 0.4 mm Ã—6 (necks),
+  0.5 mm Ã—41, 0.6 mm Ã—12 (necks), 0.9 mm Ã—4 (RF pad necks), 1.0 mm Ã—116,
+  1.7 mm Ã—2 (RF line).
 
 ## 8. GND zones and stitching (step 6)
 
 - `GND_F` F.Cu: clearance 0.22 mm, min thickness 0.25 mm, solid pad connection,
-  priority 0, filled **1630.5 mm²**.
+  priority 0, filled **1630.5 mmÂ²**.
 - `GND_B` B.Cu: clearance 0.20 mm, min thickness 0.25 mm, solid pad connection,
-  priority 0, filled **1941.8 mm²**.
+  priority 0, filled **1941.8 mmÂ²**.
 - Thermal relief was tried first (gap 0.25/0.20/0.15, spoke 0.4/0.3/0.25) but left
-  13–22 `starved_thermal` errors on pads the pour reaches from one side only;
+  13â€“22 `starved_thermal` errors on pads the pour reaches from one side only;
   **solid pad connection** was chosen (valid for a ground plane; rework needs a
   hotter iron).
 - **82 stitching vias** 0.6/0.3 on a 3 mm grid, only where both pours are present
@@ -424,6 +424,8 @@ The 13 clearance + 4 hole_clearance errors present in the pre-route baseline
   crystal loop.
 
 ## 9. Final DRC (`docs/drc_report.txt`)
+
+**SUPERSEDED (27 Dec 2026):** this section describes an old intermediate routing state. The final board has 0 DRC violations and 0 unconnected items (submission/drc_final.rpt). Statements below such as '95 unconnected' and 'will not power up as routed' no longer apply.
 
 `kicad-cli pcb drc --severity-all --schematic-parity` on the refilled/filled board:
 
@@ -450,7 +452,9 @@ The 13 clearance + 4 hole_clearance errors present in the pre-route baseline
 
 ## 10. Not done / unverified
 
-- `+3V3` distribution and the USB VBUS feed are incomplete (see section 6/9) — the
+**SUPERSEDED (27 Dec 2026):** the list below describes the intermediate state. In the final board all nets are routed (0 unconnected, 0 DRC violations). Gerbers and a drill file were exported to submission/gerbers on 26 Dec 2026 and have not been checked by a fabricator. Still unverified: the E22 pad size, the stackup, the 50 ohm antenna width, the relaxed 0.15 mm / 0.4 mm design rules, VBAT_SYS at 0.3 mm, and all hardware behaviour. See docs/design_document.md.
+
+- `+3V3` distribution and the USB VBUS feed are incomplete (see section 6/9) â€” the
   board will not power up as routed.
 - 22 signal nets unrouted; list above.
 - No Gerbers generated (as instructed).
@@ -461,7 +465,7 @@ The 13 clearance + 4 hole_clearance errors present in the pre-route baseline
 
 # 4-Layer conversion (2026-12-25)
 
-## Step 1 — Backup and rules (2026-12-25)
+## Step 1 â€” Backup and rules (2026-12-25)
 
 - Backup of the 2-layer routed board saved as `full/cansat_pre4layer_backup.kicad_pcb` (1004973 bytes, same size as the working board). Working board `full/cansat.kicad_pcb` untouched by this step.
 - Rules (read from `full/cansat.kicad_pro`, design_rules):
@@ -470,48 +474,48 @@ The 13 clearance + 4 hole_clearance errors present in the pre-route baseline
   - Vias: default **0.6 mm pad / 0.3 mm drill** (annular 0.15 mm). No class overrides (PWR/RF same 0.6/0.3). Min via size 0.5 mm.
   - Min copper-edge clearance 0.5 mm, min hole clearance 0.25 mm.
   - `full/cansat.kicad_dru` exceptions unchanged: U502 own pads 0.15 mm, J1 hole 0.19 mm (memberOfFootprint).
-- Current board: 2 layers, 171 vias, ~280 segments (grep shows 10 `(segment` at top-level per earlier count 10 lines matching 'segment' at col 0... see step 2 notes — exact track count via pcbnew not yet recorded this stage), 12 zones (4 rule areas + GND_F + GND_B + 6 more).
+- Current board: 2 layers, 171 vias, ~280 segments (grep shows 10 `(segment` at top-level per earlier count 10 lines matching 'segment' at col 0... see step 2 notes â€” exact track count via pcbnew not yet recorded this stage), 12 zones (4 rule areas + GND_F + GND_B + 6 more).
 
-## Step 1 (continued) — current copper census
+## Step 1 (continued) â€” current copper census
 
-- Tracks: 460 segments (F.Cu 308, B.Cu 152). Widths: 0.2 mm x279, 1.0 mm x116, 0.5 mm x41, 0.6 mm x12, 0.9 mm x4, 1.7 mm x2 (RF), 0.4 mm x6 — matches the stage-2 census.
+- Tracks: 460 segments (F.Cu 308, B.Cu 152). Widths: 0.2 mm x279, 1.0 mm x116, 0.5 mm x41, 0.6 mm x12, 0.9 mm x4, 1.7 mm x2 (RF), 0.4 mm x6 â€” matches the stage-2 census.
 - Vias: 161 (all 0.6 mm pad / 0.3 mm drill, all routed layers F.Cu<->B.Cu). Net census: GND 96, BATT_P 9, VBAT_SYS 8, B5_OUT 6, BATT_N 3, CS_SD 3, VCC_DW 3, +5V 2, BAT_MID 2, G2_DRV 2, SD_MOSI 2, LORA_RXEN 2, LORA_NRST 2, LORA_DIO1 2, BUZ_C 2, CHG_STAT 2, CS_DW 2, CC1_RD 1, CC2_RD 1, +3V3 1, SD_DAT2 1, SD_MISO 1, SD_DAT1 1, SD_DETECT 1, VDDA 1, VBAT_ADC 1, BOOT0 1, FLASH_WP 1, FLASH_HOLD 1, IPROG 1.
 - Zones: GND_F (F.Cu) and GND_B (B.Cu), both solid-pad-connection, plus 4 screw_head_keepout rule zones on F.Cu+B.Cu.
 - Vias currently span F.Cu<->B.Cu only (layers "F.Cu" "B.Cu"); after adding inner layers this needs extending to all four copper layers.
 
-## Step 2 — 4-layer conversion (scratch test)
+## Step 2 â€” 4-layer conversion (scratch test)
 
-- Scratch copy `C:/Users/Deep/AppData/Local/agent-eda/cache/scratch/work4l.kicad_pcb` tested with `SetCopperLayerCount(4)` — reloads cleanly as 4 copper layers.
+- Scratch copy `C:/Users/Deep/AppData/Local/agent-eda/cache/scratch/work4l.kicad_pcb` tested with `SetCopperLayerCount(4)` â€” reloads cleanly as 4 copper layers.
 - Design rules (0.2 mm clearance, 0.2/0.5/1.0/1.7 mm track widths, 0.6/0.3 via) unchanged. No design rule was loosened.
-- Layers after conversion: 0=F.Cu, 4=In1.Cu, 6=In2.Cu, 2=B.Cu (KiCad 4-layer order: F, In1, In2, B — yes, 4-layer stackup is F / In1 / In2 / B).
+- Layers after conversion: 0=F.Cu, 4=In1.Cu, 6=In2.Cu, 2=B.Cu (KiCad 4-layer order: F, In1, In2, B â€” yes, 4-layer stackup is F / In1 / In2 / B).
 
-## Step 2 — 4-layer conversion + planes (2026-12-25)
+## Step 2 â€” 4-layer conversion + planes (2026-12-25)
 
 - `full/cansat.kicad_pcb` converted 2->4 layers (F.Cu + In1.Cu + In2.Cu + B.Cu); `SetCopperLayerCount(4)`.
 - Working `full/cansat.kicad_pcb` backed up before each step as `full/cansat_pre4layer_planes.kicad_pcb` (pre-plane) and `full/cansat_pre4layer_backup.kicad_pcb` (pre-conversion).
 - All 161 through vias extended to all 4 copper layers (`SetLayerSet(LSET.AllCuMask())`). Their `(layers ...)` now span F.Cu/In1.Cu/In2.Cu/B.Cu.
-- Removed the two old outer GND pours (GND_F F.Cu, GND_B B.Cu) — per the stackup they are signal layers now. Rule-area keepout zones (4 screw_head_keepout, F+B) retained unchanged.
+- Removed the two old outer GND pours (GND_F F.Cu, GND_B B.Cu) â€” per the stackup they are signal layers now. Rule-area keepout zones (4 screw_head_keepout, F+B) retained unchanged.
 - Added two new solid-plane zones (octagon outline, exactly the same 8-edge polygon as before):
   - `GND_In1` on **In1.Cu** (net GND), solid pad connection (ZONE_CONNECTION_FULL), clearance 0.25 mm, min_thickness 0.25 mm, priority 0, filled 2493.8 mm2.
   - `P3V3_In2` on **In2.Cu** (net +3V3), solid pad connection, clearance 0.25 mm, min_thickness 0.25 mm, priority 0, filled 2389.0 mm2.
 - Board saved. 6 zones now: 2 inner planes + 4 screw-head keepout rule areas.
 - F.Cu / B.Cu are now signal-only (no GND pour). Existing RF line and all copper/tracks/vias/footprints unchanged.
 
-## Step 3 — SMD +3V3/GND stub+via connection (IN PROGRESS — blocked, user decision needed)
+## Step 3 â€” SMD +3V3/GND stub+via connection (IN PROGRESS â€” blocked, user decision needed)
 
-### Cleanup of 2L→4L conversion collateral
+### Cleanup of 2Lâ†’4L conversion collateral
 - Removing the old outer GND pours (step 2) left orphaned copper: via ends of deleted
-  tracks plus stub tracks with floating ends. Ran DRC → delete every `via_dangling` /
-  `track_dangling` item → repeat, to convergence: **0 dangling vias, 0 dangling tracks**.
-- Working files: `generated/pcb/step3_pass1b.kicad_pcb` (post-plane input) →
-  `step3_cleanup_work.kicad_pcb` → promoted to `step3_pass1c.kicad_pcb` (+ `.kicad_prl`,
+  tracks plus stub tracks with floating ends. Ran DRC â†’ delete every `via_dangling` /
+  `track_dangling` item â†’ repeat, to convergence: **0 dangling vias, 0 dangling tracks**.
+- Working files: `generated/pcb/step3_pass1b.kicad_pcb` (post-plane input) â†’
+  `step3_cleanup_work.kicad_pcb` â†’ promoted to `step3_pass1c.kicad_pcb` (+ `.kicad_prl`,
   `.kicad_pro`). Unconnected items after cleanup: **111**.
 
 ### Stub router (`tools/stage2/step3_b.py`)
-- Targets: SMD (no-drill) pads on GND / +3V3 that lack a ≤1.5 mm stub-to-via.
-- Searches 24 directions × 7 distances for a via; enforces: no via inside any pad
+- Targets: SMD (no-drill) pads on GND / +3V3 that lack a â‰¤1.5 mm stub-to-via.
+- Searches 24 directions Ã— 7 distances for a via; enforces: no via inside any pad
   (margins scale with via size: same-net = via radius so the annular ring may touch a
-  pad edge but never enter it — "no vias inside pads"; other-net = via radius + 0.2 mm
+  pad edge but never enter it â€” "no vias inside pads"; other-net = via radius + 0.2 mm
   clearance), board outline, J401 antenna keepout strips + `top_keepout` rect +
   screw-head keepout circles, track/via clearance using actual track widths, stub
   centerline clearance, stub-vs-via spacing.
@@ -522,10 +526,10 @@ The 13 clearance + 4 hole_clearance errors present in the pre-route baseline
    so their stubs were drawn on the wrong layer and clearance was checked against the
    wrong layer. Fixed to use `fp.GetLayer()` (the footprint's true side). This also
    corrected target detection: bottom-side pads that already had a B.Cu stub-to-via are
-   no longer re-targeted (103 → 69 genuine targets).
+   no longer re-targeted (103 â†’ 69 genuine targets).
 2. **Net/layer-blind clearance**: the stub-vs-track and stub-vs-pad checks ignored net
-   and layer, so a GND stub crossing a GND track (same net — legal) or crossing a B.Cu
-   track (different layer — legal) was flagged as a violation. The closest-miss analysis
+   and layer, so a GND stub crossing a GND track (same net â€” legal) or crossing a B.Cu
+   track (different layer â€” legal) was flagged as a violation. The closest-miss analysis
    (`tools/stage2/diag_closest.py`) showed 81 of 95 failures were this false `stub-clr`,
    not pad density. Fixed: a stub only avoids *different-net, same-layer* copper; vias
    (through-hole) only avoid *different-net* copper on any layer. The real DRC rules
@@ -535,31 +539,31 @@ The 13 clearance + 4 hole_clearance errors present in the pre-route baseline
 - **32 of 69** genuine target pads placed (stub + via); bottom-side pads now correctly
   get B.Cu stubs. Placed stubs are **DRC-clean**: the 32-stub board has the *identical*
   violation set as the pre-stub board (13 clearance + 4 hole_clearance + 175 silkscreen,
-  all pre-existing from stage 2). Unconnected 111 → **83**.
+  all pre-existing from stage 2). Unconnected 111 â†’ **83**.
 - The earlier "8/103, smaller vias do not fix it" conclusion was an artifact of the two
   bugs above and is superseded.
 
-### Remaining 37 (at 0.6 mm) — need a user decision on via size
+### Remaining 37 (at 0.6 mm) â€” need a user decision on via size
 - **35 pad-bbox**: no via fits without overlapping a pad bbox. Concentrated in dense
-  packages — U502 (IMU QFN, 6 pins), U1 (QFP, 7 pins), U6/U301/U7/Q1/R17/LED1/J1.B1,
+  packages â€” U502 (IMU QFN, 6 pins), U1 (QFP, 7 pins), U6/U301/U7/Q1/R17/LED1/J1.B1,
   and 11 bottom-side decoupling caps. The via position itself is blocked (not the stub
   path), so a routed/bent stub would not help; only a smaller via frees more room.
-- **2 keepout**: C403.1 / C403.2 sit in the J401 antenna RF keepout — vias prohibited.
+- **2 keepout**: C403.1 / C403.2 sit in the J401 antenna RF keepout â€” vias prohibited.
 - Via-size dry runs (fixed, via-size-aware margins; NOT applied to the board):
-  0.6/0.3 → 32 placed; 0.5/0.25 → 35; 0.45/0.2 → 39; 0.4/0.2 → 44 (25 still walled in).
+  0.6/0.3 â†’ 32 placed; 0.5/0.25 â†’ 35; 0.45/0.2 â†’ 39; 0.4/0.2 â†’ 44 (25 still walled in).
 
 ### User decision on via size (2026-12-26)
 User approved **0.4 mm pad / 0.2 mm drill** vias, but **only where a 0.6 mm via does
 not fit**; existing 0.6 mm vias stay. No via at the pad for pads that still can't take
-one — route out to a via in free space or a neighbouring same-net pad's via.
+one â€” route out to a via in free space or a neighbouring same-net pad's via.
 
 **Design-rule change (disclosed):** to permit 0.4/0.2 mm vias the sibling `.kicad_pro`
-minimums were lowered: `min_via_diameter` 0.5 → 0.4 and `min_through_hole_diameter`
-0.3 → 0.2. `min_via_annular_width` (0.1) is met exactly ((0.4−0.2)/2 = 0.1). Copper
+minimums were lowered: `min_via_diameter` 0.5 â†’ 0.4 and `min_through_hole_diameter`
+0.3 â†’ 0.2. `min_via_annular_width` (0.1) is met exactly ((0.4âˆ’0.2)/2 = 0.1). Copper
 clearances (0.2 mm) were NOT relaxed. **A 0.2 mm drill requires an HDI-capable
-fabricator — flagged for a fabricator capability check.**
+fabricator â€” flagged for a fabricator capability check.**
 
-### Step 3 result (4-layer stackup) — 47 of 70 power pads connected
+### Step 3 result (4-layer stackup) â€” 47 of 70 power pads connected
 - 0.6/0.3 mm stubs: **32** connected (step3_b, layer/net-corrected).
 - 0.4/0.2 mm stubs: **+11** (step3_b re-run from the clean 32-stub board; target
   detection fixed so already-connected pads are not re-targeted). Step3_b total
@@ -571,19 +575,19 @@ fabricator — flagged for a fabricator capability check.**
   plane (filled), In2 (6) = +3V3 plane (filled); **no tracks on the inner layers.**
   (The 4 unfilled `layer -1` zones are the non-copper keep-outs.)
 
-### Remaining 23 unconnected power pads — BLOCKED, user decision needed
-- **21 path-blocked** (dense QFP/QFN fields): U502 ×6, U1 ×6, U6.2, U7.2, LED1.1,
+### Remaining 23 unconnected power pads â€” BLOCKED, user decision needed
+- **21 path-blocked** (dense QFP/QFN fields): U502 Ã—6, U1 Ã—6, U6.2, U7.2, LED1.1,
   C10.2, C23.1, C302.2, C505.2, R501.1, R17.2, and others. No room for a via or
   dogbone beside the pin; "no vias inside pads" rules out via-in-pad.
-- **2 keep-out**: C403.1 / C403.2 (J401 antenna RF keep-out) — must stay open.
-- **CRITICAL:** U502 (IMU) has **0 of 6** power pins connected — it is completely
+- **2 keep-out**: C403.1 / C403.2 (J401 antenna RF keep-out) â€” must stay open.
+- **CRITICAL:** U502 (IMU) has **0 of 6** power pins connected â€” it is completely
   unpowered. U1 (MCU) has only **4 of 10** (pins 1/32/47/64 connected). Functional
   failure caused by dense QFP/QFN power pins + the no-via-in-pad rule.
-- Asked the user how to proceed (via-in-pad / accept / move parts) — **no response
+- Asked the user how to proceed (via-in-pad / accept / move parts) â€” **no response
   (timed out)**. No unapproved change made.
 
 ### Current DRC (step3_stubs5, refill, no parity)
 - **83 distinct unconnected pads** = 23 power + 60 signal (across ~25 nets, for steps
-  4–5). 70 unconnected *items* (pair-reporting artifact). **0 shorts, 0 parity issues.**
+  4â€“5). 70 unconnected *items* (pair-reporting artifact). **0 shorts, 0 parity issues.**
 - Pre-existing violations unchanged: 13 clearance (U502 QFP pad-to-pad) + 4
   hole_clearance (J1 shield vs NPTH) + 175 silkscreen. None introduced by step 3.

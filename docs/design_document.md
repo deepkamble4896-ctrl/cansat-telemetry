@@ -1,47 +1,50 @@
 # CanSat Telemetry Board — Design Document
 
-Status: schematic-stage document. No PCB layout exists yet.
+Status: schematic final, PCB placed and routed. Board not fabricated; no hardware built or tested.
 Project: `D:\eda_projects\cansat`
 Schematic sources: `generated/power/schematic/`, `generated/mcu/schematic/`, `generated/lora/schematic/`,
-`generated/storage/schematic/`, `generated/sensors/schematic/`; assembled into the full hierarchy at
-`full/cansat.kicad_sch`.
-Evidence used for this document: exported full netlist (`kicad-cli sch export netlist --format kicadsexpr`
-on `full/cansat.kicad_sch`), `erc_full.rpt`, `docs/netlist_review.md` (re-exported from that netlist),
-`docs/stage1_plan.md`, `docs/stage2_decisions.md`, and the generator sources. Electrical rules were
-checked by ERC only; no simulation, no hardware and no layout work was done.
+`generated/storage/schematic/`, `generated/sensors/schematic/`; assembled into `full/cansat.kicad_sch`.
+PCB: `full/cansat.kicad_pcb` (4 layers, 58 mm across-flats octagon).
+Evidence used for this document: `erc_full.rpt` (per the project record), the final DRC report,
+`docs/netlist_review.md` (re-exported from that netlist), `docs/stage1_plan.md`,
+`docs/stage2_decisions.md`, `docs/pcb_notes.md`, `docs/power_budget.md`, `simulation/summary.md`, and the
+generator sources. ERC and DRC figures were checked against submission/erc_full.rpt (0 errors, 3 warnings) and submission/drc_final.rpt (0 violations, 0 unconnected, 184 footprint parity notices). Electrical rules were
+checked by ERC and DRC only; no hardware measurements exist.
 
-Legend: [netlist] = confirmed in the exported netlist; [ERC] = ERC report; [calc] = arithmetic computed
-from the stated inputs; [plan] = figure recorded in the project plan/decision notes (the plan's own
-verified/unverified tags are kept); [assumption] = engineering assumption, not verified.
+Legend: [netlist] = confirmed in the exported netlist; [ERC] = ERC report; [DRC] = final DRC report;
+[calc] = arithmetic computed from stated inputs; [plan] = figure recorded in the project plan/decision
+notes; [assumption] = engineering assumption, not verified; [unverified] = not checked in this project.
 
 ---
 
 ## 1. Requirements and how each is met
 
-Requirements are taken from the approved Stage 1 plan, the Stage 2 directed changes, and the later
-schematic changes (high-side battery switch, I2C header, test points, VBUS TVS, label-style drawing).
+Requirements are taken from the approved Stage 1 plan, the Stage 2 directed changes, and later
+schematic/PCB changes (high-side battery switch, I2C header, test points, VBUS TVS, label-style
+drawing, top-entry J6, 4-layer stackup).
 
-| # | Requirement | How it is met in the current schematic | Status / evidence |
-|---|-------------|-----------------------------------------|-------------------|
-| R1 | Fit a 58 mm across-flats octagonal board in a 66 mm can (mechanical) | Board outline was accepted in Stage 1 | Not verifiable in schematic; no PCB layout exists |
-| R2 | Single Li-ion cell, JST-PH 2-pin battery connector with solder pads | J6 `Connector_Generic:Conn_01x02`, value `JST-PH 2P`, footprint `Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal`; J6.1 = CELL_P, J6.2 = BATT_N | [netlist] |
-| R3 | USB-C 5 V charging (charge-only is acceptable) | USB-C 16P receptacle J1: VBUS = A4/A9/B4/B9, GND = A1/A12/B1/B12/SH; CC1 (A5) and CC2 (B5) each to GND through 5.1k (R1, R2). MCP73831 U8: VDD = VBUS, VBAT (pin 3) = BATT_P, PROG (pin 5) via R3 2k to GND, STAT (pin 1) sinks LED2 through R4 470 from VBUS. D+/D− (A6/A7/B6/B7) and SBU (A8/B8) left unconnected | [netlist]; R3 = 2k ~ 500 mA charge per plan [plan] |
+| # | Requirement | How it is met in the current design | Status / evidence |
+|---|-------------|----------------------------------------|-------------------|
+| R1 | Fit a 58 mm across-flats octagonal board in a 66 mm can | 58 mm octagon outline; can-fit checks recorded in `docs/pcb_notes.md` §3 | Geometry recorded; 1.62 mm clearance at vertices, 4.0 mm at flat midpoints; 25 mm clear height assumption for the vertical J6 is NOT checked against a real can |
+| R2 | Single Li-ion cell, JST-PH 2-pin battery connector with solder pads | J6 `Connector_Generic:Conn_01x02`, value `JST-PH 2P`; footprint `Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical` (top-entry, changed from horizontal S2B-PH-K after can-fit review); J6.1 = CELL_P, J6.2 = BATT_N | [netlist]; placement recorded |
+| R3 | USB-C 5 V charging (charge-only acceptable) | USB-C 16P receptacle J1: VBUS = A4/A9/B4/B9, GND = A1/A12/B1/B12/SH; CC1 (A5) and CC2 (B5) each to GND through 5.1k (R1, R2). MCP73831 U8: VDD = VBUS, VBAT (pin 3) = BATT_P, PROG (pin 5) via R3 2k to GND, STAT (pin 1) sinks LED2 through R4 470 from VBUS. D+/D− (A6/A7/B6/B7) and SBU (A8/B8) left unconnected | [netlist]; R3 = 2k ~ 500 mA charge per plan [plan] |
 | R4 | Cell protection and reverse-polarity protection | DW01A U9 + FS8205A Q1 dual N-FET: OD→G1_DRV→Q1.4, OC→G2_DRV→Q1.5, VCC via R6 470 (C3 100 nF), CS via R7 1k from GND (S2 side); Q1 D12 (1,8) = BAT_MID, S1 (2,3) = BATT_N, S2 (6,7) = GND. Q3 AO3401A between BATT_P (S) and CELL_P (D), G via R10 100k to BATT_N | [netlist] |
-| R5 | Battery ON/OFF switching without battery current through the mechanical switch | Q7 AO3401A high-side P-FET: S = BATT_P (pin 2), D = VBAT_SYS (pin 3), G = Q7_G (pin 1); R18 100k gate-to-source (Q7_G–BATT_P). SW1 (JS202011CQN DPDT slide): pin 2 = Q7_G, pin 1 = GND, pins 3/4/5/6 no-connect. Only gate current (µA through 100k) flows through SW1 | [netlist] |
+| R5 | Battery ON/OFF switching without battery current through the mechanical switch | Q7 AO3401A high-side P-FET: S = BATT_P (pin 2), D = VBAT_SYS (pin 3), G = Q7_G (pin 1); R18 100k gate-to-source (Q7_G–BATT_P). SW1 (JS202011CQN DPDT slide): pin 2 = Q7_G, pin 1 = GND, pins 3/4/5/6 no-connect. Only gate current flows through SW1 | [netlist] |
 | R6 | 3.3 V rail for all electronics | U6 AP2112K-3.3: VIN (1) and EN (3) on VBAT_SYS, GND (2), VOUT (5) = +3V3, pin 4 NC. Input C4 10 µF + C5 100 nF, output C8 10 µF + C9 100 nF. LDO: battery current = load current (no efficiency factor) | [netlist]; rated 600 mA [plan] |
-| R7 | 5 V rail, MCU-gated, with output isolation when disabled | U7 MT3608 boost: IN (5) = VBAT_SYS, EN (4) = 5V_EN, SW (1) = SW_X, GND (2), FB (3) = FB_NODE, pin 6 NC; L1 4.7 µH VBAT_SYS–SW_X; D1 SS34 K = B5_OUT (pin 1), A = SW_X (pin 2); R16 73.2k / R17 10k feedback (0.6 V → 4.99 V [calc]); C10 22 µF + C11 100 nF on B5_OUT, C6 10 µF + C7 100 nF on VBAT_SYS. Load switch Q5 AO3401A: S = B5_OUT (2), D = +5V (3), G = LS_GATE (1) pulled to S by R13 100k; Q6 2N7002 level shifter (G = LS_G via R12 1k from 5V_EN, S = GND, D = LS_GATE); R11 10k pulldown on 5V_EN; C12 10 µF on +5V | [netlist] |
-| R8 | MCU with SWD, UART debug/bootloader, RTC crystal | U1 STM32L476RGT6 (LQFP-64): SWD on J4 (SWDIO PA13/J4.2, SWCLK PA14/J4.4, NRST/J4.10, +3V3 J4.1, GND 3/5/9; J4.6/7/8 NC); debug UART J5 (1 +3V3, 2 DBG_TX = PA9, 3 DBG_RX = PA10, 4 GND); BOOT0 (pin 60) with R20 100k pulldown and TP1; Y1 32.768 kHz on PC14/PC15 with C29/C30 10 pF; NRST C28 100 nF; decoupling C20–C24 100 nF, C25 4.7 µF; VDDA via FB1 600 Ω@100 MHz with C26 1 µF, C27 10 nF | [netlist] |
-| R9 | LoRa telemetry on SPI1, with RXEN/TXEN control | U301 E22-900M22S: 9 VCC = +3V3; 6 RXEN = LORA_RXEN (MCU PA1); 7 TXEN and 8 DIO2 tied together on LORA_TXEN (DIO2 drives TXEN, firmware setting); 15 NRST = LORA_NRST (PA2); 13 DIO1 = LORA_DIO1 (PA3); 14 BUSY = LORA_BUSY (PB0); 19 NSS = CS_LORA (PA4, R21 10k pull-up); 18 SCK = LORA_SCK (PA5); 16 MISO = LORA_MISO (PA6); 17 MOSI = LORA_MOSI (PA7); 21 ANT = LORA_ANT_MOD; 1-5/10-12/20/22 GND. Local bulk caps C301 100 nF, C302 10 µF, C303 100 µF 10 V. Antenna: R302 0R from LORA_ANT_MOD to LORA_ANT, U.FL J301, C304/C305 DNP shunt caps | [netlist] |
-| R10 | Temperature/pressure sensor and 6-axis IMU on I2C1 | U501 BME280 (LGA-8): CSB (2) = +3V3 (I2C mode), SDI (3) = I2C1_SDA, SCK (4) = I2C1_SCL, SDO (5) = GND (address 0x76), VDDIO (6) and VDD (8) = +3V3, GND 1/7. U502 ICM-42670-P (replacement for obsolete MPU6050): AP_SDO/AD0 (1) = GND (0x68), AP_CS (12) = +3V3 (I2C mode), AP_SCL (13) = I2C1_SCL, AP_SDA (14) = I2C1_SDA, INT1 (4) = IMU_INT (MCU PB3), FSYNC (7) = GND, VDDIO (5) and VDD (8) = +3V3, GND (6); INT2 (9) and RESV (2/3/10/11) unconnected. Pull-ups R501/R502 4.7k to +3V3. Decoupling C501–C505 (100 nF ×3, 2.2 µF, 10 nF) | [netlist] |
-| R11 | Redundant storage: SPI flash on its own bus, microSD on its own bus | U401 W25Q128JVS (SOIC-8): CS (1) = CS_FLASH (PC9, R23 10k pull-up), DO (2) = FLASH_MISO (PC11), WP (3) = FLASH_WP (R401 10k pull-up), DI (5) = FLASH_MOSI (PC12), CLK (6) = FLASH_SCK (PC10), HOLD (7) = FLASH_HOLD (R402 10k pull-up), VCC (8) = +3V3; C401/C402 100 nF, C403 22 µF. J401 microSD: VDD (4) = +3V3, VSS (6) = GND, CMD (3) = SD_MOSI (PB15), CLK (5) = SD_SCK (PB13), DAT0 (7) = SD_MISO (PB14, R405 47k pull-up), DAT3/CD (2) = CS_SD (PB12, R22 10k pull-up), DAT1 (8) = SD_DAT1 (R403 47k pull-up), DAT2 (1) = SD_DAT2 (R404 47k pull-up), DET_A (10) = SD_DETECT (PB1, R406 47k pull-up to +3V3), DET_B (9) = GND, SH = GND | [netlist] |
+| R7 | 5 V rail, MCU-gated, with output isolation when disabled | U7 MT3608 boost: IN (5) = VBAT_SYS, EN (4) = 5V_EN, SW (1) = SW_X, GND (2), FB (3) = FB_NODE, pin 6 NC; L1 4.7 µH VBAT_SYS–SW_X; D1 = rectifier (see below), K = B5_OUT (pin 1), A = SW_X (pin 2); R16 73.2k / R17 10k feedback (0.6 V → 4.99 V [calc]); C10 22 µF + C11 100 nF on B5_OUT, C6 10 µF + C7 100 nF on VBAT_SYS. Load switch Q5 AO3401A: S = B5_OUT (2), D = +5V (3), G = LS_GATE (1) pulled to S by R13 100k; Q6 2N7002 level shifter (G = LS_G via R12 1k from 5V_EN, S = GND, D = LS_GATE); R11 10k pulldown on 5V_EN; C12 10 µF on +5V | [netlist]; D1 part unresolved (see below) |
+| R8 | MCU with SWD, UART debug/bootloader, RTC crystal | U1 STM32L476RGT6 (LQFP-64): SWD on J4 (SWDIO PA13/J4.2, SWCLK PA14/J4.4, NRST/J4.10, +3V3 J4.1, GND 3/5/9; J4.6/7/8 NC); debug UART J5 (1 +3V3, 2 DBG_TX = PA9, 3 DBG_RX = PA10, 4 GND); BOOT0 (pin 60) with R20 100k pulldown and TP1; Y1 32.768 kHz on PC14/PC15 with C29/C30 10 pF; NRST C28 100 nF; decoupling C20–C24 100 nF, C25 4.7 µF; VDDA via FB1 600 Ω@100 MHz with C26 1 µF, C27 10 nF. NOTE: MCU pin 1 (VBAT) is tied to +3V3 | [netlist] |
+| R9 | LoRa telemetry on SPI1, with RXEN/TXEN control | U301 E22-900M22S: 9 VCC = +3V3; 6 RXEN = LORA_RXEN (MCU PA1); 7 TXEN and 8 DIO2 tied together on LORA_TXEN; 15 NRST = LORA_NRST (PA2); 13 DIO1 = LORA_DIO1 (PA3); 14 BUSY = LORA_BUSY (PB0); 19 NSS = CS_LORA (PA4, R21 10k pull-up); 18 SCK = LORA_SCK (PA5); 16 MISO = LORA_MISO (PA6); 17 MOSI = LORA_MOSI (PA7); 21 ANT = LORA_ANT_MOD; 1-5/10-12/20/22 GND. Local bulk caps C301 100 nF, C302 10 µF, C303 100 µF 10 V. Antenna: R302 0R from LORA_ANT_MOD to LORA_ANT, U.FL J301, C304/C305 DNP shunt caps | [netlist] |
+| R10 | Temperature/pressure sensor and 6-axis IMU on I2C1 | U501 BME280 (LGA-8): CSB (2) = +3V3 (I2C mode), SDI (3) = I2C1_SDA, SCK (4) = I2C1_SCL, SDO (5) = GND (address 0x76), VDDIO (6) and VDD (8) = +3V3, GND 1/7. U502 ICM-42670-P: AP_SDO/AD0 (1) = GND (0x68), AP_CS (12) = +3V3 (I2C mode), AP_SCL (13) = I2C1_SCL, AP_SDA (14) = I2C1_SDA, INT1 (4) = IMU_INT (MCU PB3), FSYNC (7) = GND, VDDIO (5) and VDD (8) = +3V3, GND (6); INT2 (9) and RESV (2/3/10/11) unconnected. Pull-ups R501/R502 4.7k to +3V3. Decoupling C501–C505 (100 nF ×3, 2.2 µF, 10 nF) | [netlist] |
+| R11 | Redundant storage: SPI flash on its own bus, microSD on its own bus | U401 W25Q128JVS (SOIC-8): CS (1) = CS_FLASH (PC9, R23 10k pull-up), DO (2) = FLASH_MISO (PC11), WP (3) = FLASH_WP (R401 10k pull-up), DI (5) = FLASH_MOSI (PC12), CLK (6) = FLASH_SCK (PC10), HOLD (7) = FLASH_HOLD (R402 10k pull-up), VCC (8) = +3V3; C401/C402 100 nF, C403 22 µF. J401 microSD: VDD (4) = +3V3, VSS (6) = GND, CMD (3) = SD_MOSI (PB15), CLK (5) = SD_SCK (PB13), DAT0 (7) = SD_MISO (PB14, R405 47k pull-up), DAT3/CD (2) = CS_SD (PB12, R22 10k pull-up), DAT1 (8) = SD_DAT1 (R403 47k pull-up), DAT2 (1) = SD_DAT2 (R404 47k pull-up), DET_A (10) = SD_DETECT (PB1, R406 47k pull-up), DET_B (9) = GND, SH = GND | [netlist] |
 | R12 | Battery voltage sense to ADC | R14 1M from VBAT_SYS to VBAT_ADC, R15 680k from VBAT_ADC to GND, C13 100 nF, VBAT_ADC → U1 pin 14 (PA0). 3.7 V → 1.498 V, 4.2 V → 1.70 V [calc]; divider drain 2.2 µA at 3.7 V [calc] | [netlist] |
 | R13 | Expansion header for USART3 (PB10/PB11 verified as USART3, not USART2) | J7 1x05: 1 = +5V, 2 = +3V3, 3 = EXP_TX (PB10), 4 = EXP_RX (PB11), 5 = GND | [netlist]; PB10/PB11 = USART3 (AF7) per Stage 2 finding [plan] |
 | R14 | 4-pin I2C header | J8 1x04: 1 = +3V3, 2 = GND, 3 = I2C1_SCL, 4 = I2C1_SDA | [netlist] |
-| R15 | Test points | TP1 BOOT0, TP2 BATT_P, TP3 VBAT_SYS, TP4 +3V3, TP5 +5V, TP6 GND (power sheet); TP7 I2C1_SCL, TP8 I2C1_SDA, TP9 DBG_TX, TP10 DBG_RX (MCU sheet). All `TestPoint:TestPoint_Pad_D1.5mm` | [netlist] |
-| R16 | VBUS transient protection | D2 SMAJ5.0A unidirectional TVS (5.0 V standoff, 400 W, SMA): pin 1 (cathode) = VBUS, pin 2 (anode) = GND; footprint `Diode_SMD:D_SMA` | [netlist]; part description from stock symbol `Diode:SMAJ5.0A` |
-| R17 | Pull-ups on all SPI chip selects, bulk cap at LoRa, BME280 placed away from LDO/LoRa | R21/R22/R23 10k on CS_LORA/CS_SD/CS_FLASH; C301–C303 at U301 | Pull-ups & caps [netlist]; placement is a PCB-layout matter, not yet done |
-| R18 | Schematic pass: ERC clean | ERC on `full/cansat.kicad_sch`: 0 errors, 3 warnings (all explained in §9) | [ERC] `erc_full.rpt` |
+| R15 | Test points | TP1 BOOT0, TP2 BATT_P, TP3 VBAT_SYS, TP4 +3V3, TP5 +5V, TP6 GND (power); TP7 I2C1_SCL, TP8 I2C1_SDA, TP9 DBG_TX, TP10 DBG_RX (MCU). All `TestPoint:TestPoint_Pad_D1.5mm` | [netlist] |
+| R16 | VBUS transient protection | D2 SMAJ5.0A unidirectional TVS (5.0 V standoff, 400 W, SMA): pin 1 (cathode) = VBUS, pin 2 (anode) = GND; footprint `Diode_SMD:D_SMA` | [netlist] |
+| R17 | Pull-ups on all SPI chip selects, bulk cap at LoRa, BME280 placed away from LDO/LoRa | R21/R22/R23 10k on CS_LORA/CS_SD/CS_FLASH; C301–C303 at U301 | Pull-ups & caps [netlist]; placement recorded in `docs/pcb_notes.md` |
+| R18 | Schematic pass: ERC clean | ERC on `full/cansat.kicad_sch`: 0 errors, 3 warnings (all explained in §9) | [ERC] `erc_full.rpt` (recorded; not re-opened) |
 | R19 | Label-style drawing (short pin stubs + global net labels) | Power and MCU sheets: 129 and 125 global labels respectively on 2.54 mm stubs, 0 local labels; all sheets use global labels | [netlist]/file inspection |
+| R20 | Final board routed and DRC-clean | 4-layer board (F.Cu / GND plane / +3V3 plane / B.Cu), 58 mm octagon; final DRC: 0 violations, 0 unconnected; 184 schematic parity notices reviewed as harmless (library prefixes, unused pins, datasheet fields, 4 mounting holes) | [DRC] recorded; not re-opened |
 
 ---
 
@@ -49,16 +52,16 @@ schematic changes (high-side battery switch, I2C header, test points, VBUS TVS, 
 
 ```
                       +--------------------+
- USB-C J1             |  U8 MCP73831-2-OT  |  VBAT pin 3
- (16P, charge-only)-->|  VDD=VBUS          |----> BATT_P ----+--> C14 10uF, R6 470 --> DW01A VCC (C3 100nF)
-   CC1 --R1 5.1k-->GND |  PROG=IPROG (R3 2k)|      |           |
-   CC2 --R2 5.1k-->GND|  STAT --> LED2 <-- R4 470 <-- VBUS      |
-   VBUS --D2 SMAJ5.0A--> GND (TVS)  |  |         |           |
-   C1 10uF, C2 100nF on VBUS               |      |           |
+USB-C J1             |  U8 MCP73831-2-OT  |  VBAT pin 3
+(16P, charge-only)-->|  VDD=VBUS          |----> BATT_P ----+--> C14 10uF, R6 470 --> DW01A VCC (C3 100nF)
+  CC1 --R1 5.1k-->GND |  PROG=IPROG (R3 2k)|      |           |
+  CC2 --R2 5.1k-->GND|  STAT --> LED2 <-- R4 470 <-- VBUS      |
+  VBUS --D2 SMAJ5.0A--> GND (TVS)  |  |         |           |
+  C1 10uF, C2 100nF on VBUS               |      |           |
                                            |      |           |
- Cell J6 (JST-PH 2P)                       |      |           |
-   1 = CELL_P -----------------+---+       |      |           |
-   2 = BATT_N ----------------+  |  |       |      |           |
+Cell J6 (JST-PH 2P, top-entry)           |      |           |
+  1 = CELL_P -----------------+---+       |      |           |
+  2 = BATT_N ----------------+  |  |       |      |           |
                               |  |  |       |      |           |
               Q3 AO3401A (S=BATT_P, D=CELL_P, G=Q3_G via R10 100k to BATT_N)
                               |  |  |       |      |           |
@@ -67,46 +70,45 @@ schematic changes (high-side battery switch, I2C header, test points, VBUS TVS, 
      Q1 FS8205A (1,8=D12=BAT_MID; 2,3=S1=BATT_N; 4=G1; 5=G2; 6,7=S2=GND)
      R6 470 BATT_P->VCC_DW, C3 100nF VCC_DW-BATT_N, R7 1k GND->CS_DW
                               |
- BATT_P ---------------------+--> Q7 AO3401A high-side switch (S=BATT_P, D=VBAT_SYS, G=Q7_G)
-   R18 100k Q7_G-BATT_P (gate pull-up)                SW1: 2=Q7_G, 1=GND, 3/4/5/6 NC
+BATT_P ---------------------+--> Q7 AO3401A high-side switch (S=BATT_P, D=VBAT_SYS, G=Q7_G)
+  R18 100k Q7_G-BATT_P (gate pull-up)                SW1: 2=Q7_G, 1=GND, 3/4/5/6 NC
                               |
                          VBAT_SYS ----+--> R14 1M --> VBAT_ADC --+--> U1.14 (PA0), R15 680k, C13 100nF
                                       +--> R5 470 --> LED1 (PWR) --> GND
                                       +--> U6 AP2112K-3.3 (EN=VIN) --> +3V3 rail
                                       |       C4 10uF, C5 100nF in; C8 10uF, C9 100nF out
-                                      +--> L1 4.7uH --> U7 MT3608 SW node --D1 SS34--> B5_OUT
+                                      +--> L1 4.7uH --> U7 MT3608 SW node --D1--> B5_OUT
                                       |       U7: IN=VBAT_SYS, EN=5V_EN (R11 10k pulldown),
                                       |       FB=FB_NODE (R16 73.2k to B5_OUT, R17 10k to GND)
                                       |       C6 10uF/C7 100nF in; C10 22uF/C11 100nF on B5_OUT
                                       |       B5_OUT -> Q5 AO3401A high-side load switch -> +5V
                                       |       Q5 G=LS_GATE (R13 100k to B5_OUT), driven by Q6 2N7002
                                       |       (G=LS_G via R12 1k from 5V_EN, S=GND); C12 10uF on +5V
-                                      +--> U7.5 (boost input)
 
- +3V3 rail loads (all decoupled):
-   U1 STM32L476RGT6 (VDD x4, VDDUSB, VBAT; VDDA via FB1 + C26/C27)
-   U301 E22-900M22S (pin 9; C301 100nF, C302 10uF, C303 100uF 10V local)
-   U501 BME280 (VDD, VDDIO)
-   U502 ICM-42670-P (VDD, VDDIO)
-   U401 W25Q128JVS (pin 8; C401/C402 100nF, C403 22uF)
-   J401 microSD (pin 4)
-   J4.1, J5.1, J7.2, J8.1 headers; R21/R22/R23/R401/R402/R501/R502/R28 pull-ups; TP4
- +5V rail loads: J7.1 (expansion), TP5, C12 (nothing else on the base board)
++3V3 rail loads (all decoupled):
+  U1 STM32L476RGT6 (VDD x4, VDDUSB, VBAT; VDDA via FB1 + C26/C27)
+  U301 E22-900M22S (pin 9; C301 100nF, C302 10uF, C303 100uF 10V local)
+  U501 BME280 (VDD, VDDIO)
+  U502 ICM-42670-P (VDD, VDDIO)
+  U401 W25Q128JVS (pin 8; C401/C402 100nF, C403 22uF)
+  J401 microSD (pin 4)
+  J4.1, J5.1, J7.2, J8.1 headers; R21/R22/R23/R401/R402/R501/R502 pull-ups; TP4
++5V rail loads: J7.1 (expansion), TP5, C12 (nothing else on the base board)
 
- MCU peripheral buses:
-   SPI1: PA5/PA6/PA7 SCK/MISO/MOSI, PA4 CS_LORA  --> U301 E22-900M22S
-   SPI2: PB13/PB14/PB15 SCK/MISO/MOSI, PB12 CS_SD --> J401 microSD (DAT0/CMD/DAT3)
-   SPI3: PC10/PC11/PC12 SCK/MISO/MOSI, PC9 CS_FLASH --> U401 W25Q128JVS
-   I2C1: PB6 SCL / PB7 SDA (R501/R502 4.7k) --> U501 BME280 0x76, U502 ICM-42670-P 0x68, J8, TP7/TP8
-   USART1: PA9 TX / PA10 RX --> J5 (DBG_TX/DBG_RX, TP9/TP10)
-   USART3: PB10 TX / PB11 RX --> J7.3/J7.4 (EXP_TX/EXP_RX)
-   SWD: PA13 SWDIO, PA14 SWCLK, NRST --> J4
-   LoRa control: PA1 RXEN, DIO2->TXEN (U301.7-U301.8), PA2 NRST, PA3 DIO1, PB0 BUSY
-   LED_ACT PC8->R24->LED3, LED_FLT PD2->R25->LED4, BUZZER PB4->R26->Q4->BZ1 (+R27, R28)
-   SD_DETECT PB1 (R406 47k pull-up); IMU_INT PB3; 5V_EN PB8
+MCU peripheral buses:
+  SPI1: PA5/PA6/PA7 SCK/MISO/MOSI, PA4 CS_LORA  --> U301 E22-900M22S
+  SPI2: PB13/PB14/PB15 SCK/MISO/MOSI, PB12 CS_SD --> J401 microSD (DAT0/CMD/DAT3)
+  SPI3: PC10/PC11/PC12 SCK/MISO/MOSI, PC9 CS_FLASH --> U401 W25Q128JVS
+  I2C1: PB6 SCL / PB7 SDA (R501/R502 4.7k) --> U501 BME280 0x76, U502 ICM-42670-P 0x68, J8, TP7/TP8
+  USART1: PA9 TX / PA10 RX --> J5 (DBG_TX/DBG_RX, TP9/TP10)
+  USART3: PB10 TX / PB11 RX --> J7.3/J7.4 (EXP_TX/EXP_RX)
+  SWD: PA13 SWDIO, PA14 SWCLK, NRST --> J4
+  LoRa control: PA1 RXEN, DIO2->TXEN (U301.7-U301.8), PA2 NRST, PA3 DIO1, PB0 BUSY
+  LED_ACT PC8->R24->LED3, LED_FLT PD2->R25->LED4, BUZZER PB4->R26->Q4->BZ1 (+R27, R28)
+  SD_DETECT PB1 (R406 47k pull-up); IMU_INT PB3; 5V_EN PB8
 
- LoRa antenna path: U301.21 (ANT) -- LORA_ANT_MOD --> R302 0R --> LORA_ANT --> J301 U.FL
-                    C304 / C305 DNP shunt caps to GND
+LoRa antenna path: U301.21 (ANT) -- LORA_ANT_MOD --> R302 0R --> LORA_ANT --> J301 U.FL
+                   C304 / C305 DNP shunt caps to GND
 ```
 
 ---
@@ -120,22 +122,22 @@ approved plan [plan]; items the plan marked [U] remain unverified.
 
 | Ref | Part | Footprint (as assigned) | Role | Reason / notes |
 |-----|------|--------------------------|------|----------------|
-| U1 | STM32L476RGT6 | `Package_QFP:LQFP-64_10x10mm_P0.5mm` | MCU | 80 MHz Cortex-M4F, 1 MB flash / 128 KB SRAM, 3×SPI + QSPI, 3×I²C, USART/UART, 12-bit ADC, RTC w/ calendar (VBAT ~300 nA), hand-solderable LQFP-64, pin headroom, Cube/HAL ecosystem [plan]. Chosen over ESP32-S3, RP2040, STM32L432KCU6, STM32WLE5JC, nRF52840 (reasons in plan) |
-| U301 | E22-900M22S (Ebyte, SX1262) | `CanSat:E22-900M22S` (project-local footprint) | LoRa 850–930 MHz | Indian band 865–867 MHz, SPI ≤10 MHz, on-board 32 MHz crystal, 22 dBm TX, low sleep; never 5 V on VCC (abs max 3.7 V). CE/FCC/RoHS only claimed — no Indian compliance claim [plan]. Symbol/footprint are project-local because the stock library has none [docs/stage2_decisions.md]; pad size assumed (see Limitations) |
+| U1 | STM32L476RGT6 | `Package_QFP:LQFP-64_10x10mm_P0.5mm` | MCU | 80 MHz Cortex-M4F, 1 MB flash / 128 KB SRAM, 3×SPI + QSPI, 3×I²C, USART/UART, 12-bit ADC, RTC w/ calendar (VBAT ~300 nA), hand-solderable LQFP-64, pin headroom, Cube/HAL ecosystem [plan] |
+| U301 | E22-900M22S (Ebyte, SX1262) | `CanSat:E22-900M22S` (project-local footprint) | LoRa 850–930 MHz | Indian band 865–867 MHz, SPI ≤10 MHz, on-board 32 MHz crystal, 22 dBm TX, low sleep; never 5 V on VCC (abs max 3.7 V). CE/FCC/RoHS only claimed — no Indian compliance claim [plan]. Symbol/footprint are project-local because the stock library has none; pad size assumed (see Limitations) |
 | U501 | BME280 | `Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering` | Temperature + pressure (+humidity) | One part for T+P, I²C, 1.71–3.6 V, low current (3.6 µA forced 1 Hz) [plan]; lifecycle/sourcing [plan: U] |
-| U502 | ICM-42670-P (TDK InvenSense) | `Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y` | 6-axis IMU | Replacement for MPU6050, which is obsolete (TDK PCN-000614). I²C address 0x68/0x69; LGA-14 with pins 2/3/10/11 reserved [docs/stage2_decisions.md]. Footprint choice recorded as user-inspected, not independently re-verified (`docs/stage2_decisions.md`) |
+| U502 | ICM-42670-P (TDK InvenSense) | `Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y` | 6-axis IMU | Replacement for MPU6050, which is obsolete (TDK PCN-000614). I²C address 0x68/0x69; LGA-14 with pins 2/3/10/11 reserved. Footprint choice recorded as user-inspected, not independently re-verified |
 | U401 | W25Q128JVS | `Package_SO:SOIC-8_5.3x5.3mm_P1.27mm` | 16 MB SPI flash | Hand-solderable SOIC-8, own SPI3 bus and CS so SD-card loss does not affect flash [plan]; current draw [plan: U] |
 | U6 | AP2112K-3.3 | `Package_TO_SOT_SMD:SOT-23-5` | 3.3 V LDO | 600 mA min, low dropout, 55 µA typ Iq, EN pin; ~4.7× headroom over the estimated 126.6 mA peak [plan] |
-| U7 | MT3608 | `Package_TO_SOT_SMD:SOT-23-6` | 5 V boost | 1.2 MHz, 4 A switch limit, EN pin, SOT-23-6 hand-solderable [plan]; needs external isolation switch Q5 because it does not isolate when disabled (Stage 2 change 3) |
-| U8 | MCP73831-2-OT | `Package_TO_SOT_SMD:SOT-23-5` | Li-ion charger | Standard USB charge controller; 2k PROG → ~500 mA [plan]; VDD 3.75–6 V range suits VBUS; expect thermal foldback in SOT-23-5 [plan] |
+| U7 | MT3608 | `Package_TO_SOT_SMD:SOT-23-6` | 5 V boost | 1.2 MHz, 4 A switch limit, EN pin, SOT-23-6 hand-solderable [plan]; needs external isolation switch Q5 |
+| U8 | MCP73831-2-OT | `Package_TO_SOT_SMD:SOT-23-5` | Li-ion charger | Standard USB charge controller; 2k PROG → ~500 mA [plan]; expect thermal foldback in SOT-23-5 [plan] |
 | U9 | DW01A | `Package_TO_SOT_SMD:SOT-23-6` | Protection controller | Overcharge 4.30 V ±50 mV, overdischarge 2.40 V ±100 mV, overcurrent 150 mV typ, short-circuit 1.0 V, 3 µA Iq [plan] |
-| Q1 | FS8205A | `Package_SO:TSSOP-8_4.4x3mm_P0.65mm` | Dual N-FET for battery protection | Common-drain dual MOSFET (~25 mΩ each [plan: V]); TSSOP-8 package per Stage 2 finding |
-| Q3, Q5, Q7 | AO3401A | `Package_TO_SOT_SMD:SOT-23` | P-MOSFETs: reverse-polarity block (Q3), 5 V load switch (Q5), battery high-side switch (Q7) | −30 V P-FET, low Rds [plan: U for 50 mΩ]; SOT-23 |
-| Q6 | 2N7002 | `Package_TO_SOT_SMD:SOT-23` | N-FET level shifter for Q5 gate | Gates the 5 V load switch from 5V_EN (3.3 V logic); SOT-23 |
+| Q1 | FS8205A | `Package_SO:TSSOP-8_4.4x3mm_P0.65mm` | Dual N-FET for battery protection | Common-drain dual MOSFET (~25 mΩ each [plan: V]) |
+| Q3, Q5, Q7 | AO3401A | `Package_TO_SOT_SMD:SOT-23` | P-MOSFETs: reverse-polarity block (Q3), 5 V load switch (Q5), battery high-side switch (Q7) | −30 V P-FET, low Rds [plan: U for 50 mΩ] |
+| Q6 | 2N7002 | `Package_TO_SOT_SMD:SOT-23` | N-FET level shifter for Q5 gate | Gates the 5 V load switch from 5V_EN (3.3 V logic) |
 | Q4 | S8050 | `Package_TO_SOT_SMD:SOT-23` | NPN buzzer driver | Cheap buzzer / recovery beacon [plan]. Uses the stock `Transistor_BJT:MMBT3904` symbol because its SOT-23 pin order (1=B, 2=E, 3=C) matches; value is S8050 — see §9 warning 1 |
-| D1 | SS34 | `Diode_SMD:D_SMA` | Boost rectifier | 3 A / 40 V Schottky [plan: U]; SMA |
-| D2 | SMAJ5.0A | `Diode_SMD:D_SMA` | VBUS transient protection | Unidirectional TVS, 5.0 V standoff, 400 W, SMA(DO-214AC); stock symbol `Diode:SMAJ5.0A` |
-| L1 | 4.7uH | `Inductor_SMD:L_2512_6332Metric_Pad1.52x3.35mm_HandSolder` | Boost inductor | 4.7 µH selection from the 2.2–4.7 µH range in the plan; saturation current is not verified here |
+| D1 | SS34 (planned) | `Diode_SMD:D_SMA` | Boost rectifier | 3 A / 40 V Schottky [plan: U]; SMA. **UNRESOLVED: the D1 datasheet field says SS32 while Stage 1 planned SS34 — see §10** |
+| D2 | SMAJ5.0A | `Diode_SMD:D_SMA` | VBUS transient protection | Unidirectional TVS, 5.0 V standoff, 400 W, SMA(DO-214AC); stock symbol |
+| L1 | 4.7uH | `Inductor_SMD:L_2512_6332Metric_Pad1.52x3.35mm_HandSolder` | Boost inductor | 4.7 µH selection from the 2.2–4.7 µH range in the plan; saturation current not verified |
 | Y1 | 32.768kHz | `Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm` | RTC crystal (LSE) | RTC timebase; load caps C29/C30 10 pF |
 
 ### 3.2 Connectors, switches, indicators, test points
@@ -143,19 +145,21 @@ approved plan [plan]; items the plan marked [U] remain unverified.
 | Ref | Value | Footprint | Role |
 |-----|-------|-----------|------|
 | J1 | USB-C 16P | `Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal` | USB-C power input (charge-only; D+/D−/SBU unconnected) |
-| J4 | SWD | `Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical` | SWD programming header (Cortex 10-pin order) |
+| J4 | SWD | `Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical` | SWD programming header (Cortex 10-pin order); used with individual jumper sockets, not an IDC ribbon plug |
 | J5 | UART | `...:PinHeader_1x04_P2.54mm_Vertical` | Debug UART / ROM bootloader (with BOOT0 TP1) |
-| J6 | JST-PH 2P | `Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal` | Battery connector |
+| J6 | JST-PH 2P | `Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical` | Battery connector (top-entry; plug inserts from above) |
 | J7 | EXPANSION | `...:PinHeader_1x05_P2.54mm_Vertical` | +5 V, +3V3, EXP_TX/USART3 (PB10), EXP_RX (PB11), GND |
 | J8 | I2C | `...:PinHeader_1x04_P2.54mm_Vertical` | I2C header: +3V3, GND, SCL, SDA |
 | J301 | U.FL antenna | `Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical` | External antenna (antenna must exit the can) |
-| J401 | microSD | `Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5` | microSD socket with card-detect |
-| SW1 | JS202011CQN | `Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight` | ON/OFF control — now only switches Q7's gate (pins 3–6 no-connect) |
+| J401 | microSD | `Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5` | microSD socket with card-detect; card must be inserted before the board goes in the can |
+| SW1 | JS202011CQN | `Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight` | ON/OFF control — now only switches Q7's gate |
 | BZ1 | Passive piezo | `Buzzer_Beeper:Buzzer_12x9.5RM7.6` | Piezo buzzer |
 | LED1 | LED (power) | `LED_SMD:LED_0603_1608Metric` | PWR indicator from VBAT_SYS via R5 470 |
 | LED2 | LED (charge) | same | CHG indicator sunk by U8 STAT via R4 470 from VBUS |
 | LED3, LED4 | LED_ACT, LED_FLT | same | Activity / fault indicators driven by PC8 / PD2 via R24/R25 1k |
 | TP1–TP10 | BOOT0, BATT_P, VBAT_SYS, +3V3, +5V, GND, I2C1_SCL, I2C1_SDA, DBG_TX, DBG_RX | `TestPoint:TestPoint_Pad_D1.5mm` | Test points |
+
+Silkscreen reference designators are hidden (not shown) to clear silkscreen warnings.
 
 ### 3.3 Passives (selected by function; all values from [netlist])
 
@@ -164,7 +168,6 @@ approved plan [plan]; items the plan marked [U] remain unverified.
 | USB-C CC Rd | R1, R2 5.1k |
 | VBUS input / charger | C1 10 µF, C2 100 nF, R3 2k (PROG), R4 470 + LED2 |
 | Battery / protection | C14 10 µF (BATT_P), R6 470, C3 100 nF, R7 1k, R10 100k, R18 100k |
-| Reverse-polarity / high-side switch | R10 100k (Q3 gate to BATT_N), R18 100k (Q7 gate to BATT_P) |
 | Battery sense | R14 1M, R15 680k, C13 100 nF |
 | 3.3 V LDO | C4 10 µF, C5 100 nF, C8 10 µF, C9 100 nF |
 | 5 V boost | L1 4.7 µH, R16 73.2k, R17 10k, C6 10 µF, C7 100 nF, C10 22 µF, C11 100 nF, C12 10 µF |
@@ -184,7 +187,7 @@ approved plan [plan]; items the plan marked [U] remain unverified.
 
 | Pin | Port / function | Net | Use |
 |-----|-----------------|-----|-----|
-| 1 | VBAT | +3V3 | Backup/RTC supply from main 3V3 rail |
+| 1 | VBAT | +3V3 | Backup/RTC supply from main 3V3 rail (pin 1 tied to +3V3 — see Limitations) |
 | 2 | PC13 | (NC) | Unused, no-connect |
 | 3 | PC14 | OSC32_IN | LSE crystal Y1.1 |
 | 4 | PC15 | OSC32_OUT | LSE crystal Y1.2 |
@@ -284,7 +287,7 @@ approved plan [plan]; items the plan marked [U] remain unverified.
 | J8 I2C | 1 +3V3; 2 GND; 3 I2C1_SCL; 4 I2C1_SDA |
 | SW1 | 1 = GND; 2 = Q7_G; 3,4,5,6 = NC |
 | D2 SMAJ5.0A | 1 (cathode) = VBUS; 2 (anode) = GND |
-| SW1/J6/J301 | J6.1 = CELL_P, J6.2 = BATT_N; J301.1 = LORA_ANT, J301.2 = GND |
+| J6 / J301 | J6.1 = CELL_P, J6.2 = BATT_N; J301.1 = LORA_ANT, J301.2 = GND |
 
 ---
 
@@ -293,7 +296,7 @@ approved plan [plan]; items the plan marked [U] remain unverified.
 | Bus | MCU pins | Devices / pins | Pull-ups / notes |
 |-----|----------|----------------|------------------|
 | SPI1 (LoRa) | PA5 SCK (21), PA6 MISO (22), PA7 MOSI (23), PA4 NSS (20) | U301: 18 SCK, 16 MISO, 17 MOSI, 19 NSS | R21 10k on CS_LORA; module limited to ≤10 MHz [plan] |
-| SPI2 (microSD) | PB13 SCK (34), PB14 MISO (35), PB15 MOSI (36), PB12 NSS (33) | J401: 5 CLK, 7 DAT0 (MISO), 3 CMD (MOSI), 2 DAT3/CD (CS) | R22 10k on CS_SD; R405 47k on SD_MISO/DAT0; R403/R404 47k on DAT1/DAT2; R406 47k on SD_DETECT; card detect on PB1 (27) |
+| SPI2 (microSD) | PB13 SCK (34), PB14 MISO (35), PB15 MOSI (36), PB12 NSS (33) | J401: 5 CLK, 7 DAT0 (MISO), 3 CMD (MOSI), 2 DAT3/CD (CS) | R22 10k on CS_SD; R405 47k on SD_MISO/DAT0; R403/R404 47k on DAT1/DAT2; R406 47k on SD_DETECT |
 | SPI3 (flash) | PC10 SCK (51), PC11 MISO (52), PC12 MOSI (53), PC9 NSS (40) | U401: 6 CLK, 2 DO, 5 DI, 1 ~CS | R23 10k on CS_FLASH; R401/R402 10k pull-ups on ~WP / ~HOLD |
 | I²C1 | PB6 SCL (58), PB7 SDA (59) | U501 BME280; U502 ICM-42670-P; J8 header; TP7/TP8 | R501, R502 4.7k to +3V3. IMU INT1 on PB3 (55) |
 | USART1 | PA9 TX (42), PA10 RX (43) | J5.2 DBG_TX, J5.3 DBG_RX | TP9/TP10 test points; ROM bootloader via BOOT0 TP1 |
@@ -313,7 +316,7 @@ No address conflict on I²C1 (0x68 ≠ 0x76) [netlist].
 
 ---
 
-## 6. Power budget and battery life
+## 6. Power budget
 
 ### 6.1 LoRa airtime (recomputed for ~100 B, SF7, BW125 kHz)
 
@@ -327,7 +330,7 @@ T_air      = T_preamble + n_payload * T_sym
 ```
 
 Inputs: SF = 7, BW = 125000 Hz, CR = 1 (4/5), n_preamble = 8, PL = 100 bytes, CRC = 1 (on),
-IH = 0 (explicit header), DE = 0 (low-data-rate optimize off at SF7/BW125).
+IH = 0 (explicit header), DE = 0.
 
 ```
 T_sym      = 128 / 125000                 = 1.024 ms
@@ -337,10 +340,8 @@ T_payload  = 158 * 1.024 ms               = 161.792 ms
 T_air      = 12.544 + 161.792             = 174.336 ms
 ```
 
-So one 100 B packet at SF7/BW125/CR4/5 takes **about 174 ms** (0.1743 s). This is consistent with the
-"~170 ms" planning figure in `docs/stage1_plan.md` (that figure corresponds to roughly 97–99 B under the
-same assumptions). No CAD (channel activity detection) or listen-before-talk overhead is included; the
-transmit-only beacon model below does not schedule receive windows.
+One 100 B packet at SF7/BW125/CR4/5 takes **about 174 ms** (0.1743 s). No CAD or listen-before-talk
+overhead is included; the transmit-only beacon model does not schedule receive windows.
 
 ### 6.2 Budget model and assumptions
 
@@ -355,10 +356,10 @@ everything else is an explicit engineering assumption.
 | A4 | E22 RX current | 6.8 mA | Stage 2 budget basis (user-specified); used only in the RX sensitivity case |
 | A5 | LoRa airtime per packet | 174.336 ms | [calc], §6.1 |
 | A6 | MCU run current at 80 MHz | 84 µA/MHz × 80 MHz = 6.72 mA | L4 family figure [plan: V]; exact STM32L476 value [plan: U] |
-| A7 | MCU active time per cycle (measurement + SPI/I²C + TX handling) | 0.30 s | [assumption] |
+| A7 | MCU active time per cycle | 0.30 s | [assumption] |
 | A8 | MCU sleep (Stop + RTC) current | 2 µA | [assumption] |
 | A9 | BME280 in forced 1 Hz T+P+H mode | 3.6 µA | [plan: V] |
-| A10 | ICM-42670-P average current (low-power, periodic wake) | 0.2 mA | [assumption] — datasheet value not recorded/checked in this project |
+| A10 | ICM-42670-P average current | 0.2 mA | [assumption] — datasheet value not recorded/checked in this project |
 | A11 | AP2112K-3.3 quiescent current | 55 µA typ | [plan: V] |
 | A12 | DW01A quiescent current | 3 µA | [plan: V] |
 | A13 | Battery sense divider drain (1M + 680k at 3.7 V) | 2.20 µA | [calc] |
@@ -389,13 +390,14 @@ Average battery current = 63.407 mAs / 10 s = **6.34 mA**.
 Battery life = 2000 mAh / 6.341 mA = **315 h ≈ 13.1 days** (no aging/temperature derating applied).
 
 Notes and sensitivity (all [calc]):
-- The power LED alone is 36.17 mAs/cycle (57 % of the total). Without LED1/R5: 2.72 mA → **734 h ≈ 30.6 days**.
+- The power LED alone is 36.17 mAs/cycle (57 % of the total) — the always-on 470 Ω power LED
+  dominates the sleep current. Without LED1/R5: 2.72 mA → **734 h ≈ 30.6 days**.
 - Without the assumed ICM-42670-P term: 6.14 mA → 326 h (13.6 days).
 - Without both LED and ICM: 2.52 mA → 792 h (33.0 days).
 - If a 1 s receive window is added per 10 s cycle (E22 in RX, 6.8 mA instead of sleep): 7.00 mA → **286 h**.
 - Peak 3.3 V rail estimate: E22 TX 119 mA + MCU run 6.72 mA + BME280 burst 0.72 mA + ICM 0.2 mA
-  = **126.6 mA** → 4.7× headroom under the AP2112K-3.3 600 mA rating [plan]. LDO dropout headroom:
-  plan notes Vin ≥ ~3.55 V needed at peak and PVD stop ~3.4 V [plan: U].
+  = **126.6 mA** → 4.7× headroom under the AP2112K-3.3 600 mA rating [plan]. Net current through
+  VBAT_SYS at peak is **not yet estimated**; see §10.
 - Boost output: 0.6 V × (1 + 73.2k/10k) = 4.992 V [calc]; +5 V rail has no baseline load.
 - Charge path (separate from discharge budget): R3 = 2k on PROG sets ~500 mA charge current [plan].
 
@@ -403,21 +405,43 @@ The budget is an estimate, not a measurement. The earlier Stage 1 figure (~595 h
 transmit and an 0.89 LDO efficiency factor; its 23.5 mAs/cycle active charge is far too small to include
 an always-on 3.6 mA power LED. It is superseded by this recomputation.
 
+### 6.4 Simulation results (from `simulation/summary.md`)
+
+- Sim 1 (battery divider, R14 = 1M, R15 = 680k): 4.2 V → 1.700 V; 3.0 V → 1.214 V; divider drain
+  2.5 µA at 4.2 V (simulated).
+- Sim 2 (3.3 V rail load steps, C = 150.11 µF): 150 mA step → 3.2979 V before, 3.2375 V min,
+  60.4 mV droop; 313 mA step → 3.2979 V before, 3.1696 V min, 128.3 mV droop; model dropout knee
+  3.36 V (150 mA) / 3.43 V (313 mA) battery-side input. No droop or recovery limit is documented, so
+  there is no pass/fail result.
+- Sim 3 (5 V boost FB divider, R16 = 73.2k, R17 = 10k): output setpoint 4.992 V (−0.16 % from 5 V);
+  divider current 60 µA; 1 % resistors → 4.905–5.081 V; 5 % → 4.574–5.454 V. Recommend 1 % resistors.
+  Output tolerance requirement is not documented.
+- Sim 4 (I2C rise time, 4.7k pull-ups, 30–70 %): 25 pF → 99.6 ns; 50 pF → 199.1 ns; 75 pF → 298.7 ns;
+  100 pF → 398.2 ns; 200 pF → 796.5 ns; 300 pF → 1194.7 ns. Fast mode (400 kHz, 300 ns limit) passes up
+  to ~75 pF; standard mode (100 kHz, 1000 ns limit) passes up to ~251 pF (calculated). With an assumed
+  10 pF per node (6 nodes, 60 pF) rise time is ~239 ns. Real capacitance is unknown; a cable on J8
+  would add to it.
+
+Model limitations: AP2112 is an ideal 3.3 V source behind 0.4167 Ω (250 mV / 600 mA) — no vendor model,
+no loop response or capacitor ESR. MT3608: only the feedback divider simulated, not the switching
+converter — no ripple, efficiency or current-limit results. I2C: resistor + lumped-capacitor model,
+capacitance swept because it is unknown. Bench-test of the 313 mA peak remains an open item.
+
 ---
 
 ## 7. Protection features
 
 | Feature | Parts / nets [netlist] | Behaviour |
 |---------|------------------------|-----------|
-| VBUS transient clamping | D2 SMAJ5.0A between VBUS and GND; C1 10 µF, C2 100 nF | Unidirectional TVS with 5.0 V standoff; clamps VBUS transients (e.g. hot-plug) to GND |
+| VBUS transient clamping | D2 SMAJ5.0A between VBUS and GND; C1 10 µF, C2 100 nF | Unidirectional TVS with 5.0 V standoff; clamps VBUS transients to GND |
 | USB-C sink signalling | R1, R2 5.1k on CC1/CC2 | Advertises a 5 V power sink; no data lines connected |
 | Charger | U8 MCP73831, R3 2k PROG, LED2 + R4 470, C14 10 µF | Constant-current/constant-voltage Li-ion charge from VBUS; ~500 mA set by 2k; status LED |
-| Overcharge / over-discharge / overcurrent / short circuit | U9 DW01A + Q1 FS8205A, R6 470, C3 100 nF, R7 1k | DW01A senses cell voltage via VCC_DW and current via CS_DW and drives the two back-to-back N-FET gates (G1_DRV, G2_DRV) |
+| Overcharge / over-discharge / overcurrent / short circuit | U9 DW01A + Q1 FS8205A, R6 470, C3 100 nF, R7 1k | DW01A senses cell voltage via VCC_DW and current via CS_DW and drives the two back-to-back N-FET gates |
 | Reverse battery polarity | Q3 AO3401A, R10 100k | P-FET in the positive path (S = BATT_P, D = CELL_P); R10 references the gate to BATT_N |
 | High-side battery switch (no battery current in SW1) | Q7 AO3401A, R18 100k, SW1 | R18 holds Q7 gate at source (off) with SW1 open; SW1 closed pulls Q7_G to GND, turning Q7 on. SW1 carries only gate current |
 | 5 V rail isolation when boost disabled | Q5 AO3401A, R13 100k, Q6 2N7002, R12 1k, R11 10k | Default off: R11 holds 5V_EN low, Q6 off, R13 pulls Q5 gate to its source (B5_OUT). 5V_EN high turns Q6 on and pulls LS_GATE low → Q5 on |
 | Boost enable default-off | R11 10k pulldown on 5V_EN | U7 EN is low unless the MCU drives PB8 high |
-| SPI chip-select pull-ups | R21, R22, R23 10k on CS_LORA, CS_SD, CS_FLASH | Keep LoRa, microSD and flash deselected while MCU pins are high-impedance (reset/boot) |
+| SPI chip-select pull-ups | R21, R22, R23 10k on CS_LORA, CS_SD, CS_FLASH | Keep LoRa, microSD and flash deselected while MCU pins are high-impedance |
 | Flash WP/HOLD pull-ups | R401, R402 10k | Flash write-protect and HOLD inactive by default |
 | microSD line pull-ups | R403–R406 47k on DAT1, DAT2, DAT0, DET_A | Defined levels on unused/undriven SD lines |
 | I²C pull-ups | R501, R502 4.7k on SCL/SDA | Required for open-drain I²C1 |
@@ -432,13 +456,11 @@ an always-on 3.6 mA power LED. It is superseded by this recomputation.
 
 - Five hierarchical sheets: `power`, `mcu`, `lora`, `storage`, `sensors` under `full/cansat.kicad_sch`.
 - Power and MCU sheets are drawn label-style: every connected pin has a 2.54 mm stub wire ending in a
-  global net label (power: 129 stubs/labels, 10 no-connect markers; MCU: 125 stubs/labels, 21 no-connect
-  markers; 0 local labels on both). No long wires.
+  global net label (power: 129 stubs/labels; MCU: 125 stubs/labels; 0 local labels on both).
 - `VBAT_ADC` and `5V_EN` are global labels on both power and MCU sheets and connect across sheets [netlist].
-- PWR_FLAG on VDDA (`#FLG22`, MCU sheet, VDDA supplied through FB1). Power sheet flags: `#FLG01` GND,
-  `#FLG02` VBUS, `#FLG03` VCC_DW, `#FLG04` BATT_N, `#FLG05` VBAT_SYS, `#FLG06` +5V.
-- Exported netlist: 116 components (excluding PWR_FLAG markers), 73 connected nets, 39 unconnected pins
-  (explicit no-connect markers or NC-type pins).
+- PWR_FLAG on VDDA (`#FLG22`, MCU sheet). Power-sheet flags: `#FLG01` GND, `#FLG02` VBUS,
+  `#FLG03` VCC_DW, `#FLG04` BATT_N, `#FLG05` VBAT_SYS, `#FLG06` +5V.
+- Exported netlist: 116 components (excluding PWR_FLAG markers), 73 connected nets, 39 unconnected pins.
 - `docs/netlist_review.md` re-exported from this netlist (net → pins with pin functions).
 
 ---
@@ -446,6 +468,7 @@ an always-on 3.6 mA power LED. It is superseded by this recomputation.
 ## 9. ERC result and warning explanations
 
 Report: `erc_full.rpt` (kicad-cli 10.0.9, `kicad-cli sch erc -o erc_full.rpt full/cansat.kicad_sch`).
+Cited as recorded by the project record; not re-opened.
 
 ```
 ** ERC messages: 3  Errors 0  Warnings 3
@@ -455,12 +478,12 @@ Per sheet: `/Power/`, `/Mcu/`, `/Lora/`, `/Storage/`: no messages. `/Sensors/`: 
 
 | # | Rule | Message (verbatim summary) | Explanation |
 |---|------|----------------------------|-------------|
-| 1 | lib_symbol_mismatch | Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT' (Q4 @ 66.04, 176.53 mm) | Q4 is an S8050 NPN in SOT-23 and uses the stock MMBT3904 symbol because its pin order (1=B, 2=E, 3=C) matches the SOT-23 S8050. The embedded library copy differs from the installed Transistor_BJT library copy. Value/footprint are correct for S8050; the warning is about the symbol-library copy, not a connectivity error |
+| 1 | lib_symbol_mismatch | Symbol 'MMBT3904' doesn't match copy in library 'Transistor_BJT' (Q4) | Q4 is an S8050 NPN in SOT-23 and uses the stock MMBT3904 symbol because its pin order (1=B, 2=E, 3=C) matches the SOT-23 S8050. The embedded library copy differs from the installed library copy. Value/footprint are correct for S8050; the warning is about the symbol-library copy, not a connectivity error |
 | 2 | pin_to_pin | Pins of type Bidirectional and Power output are connected: U501 pin 5 [SDO] and #FLG01 pin 1 [Power output] | BME280 SDO is tied to GND to set I²C address 0x76. GND also carries the power-sheet PWR_FLAG #FLG01 (power_out), required so ERC sees GND as a driven rail. Bidirectional pin meets power_out pin on the same net → warning |
 | 3 | pin_to_pin | Pins of type Bidirectional and Power output are connected: U502 pin 1 [AP_SDO/AD0] and #FLG01 pin 1 [Power output] | Same as #2: ICM-42670-P AP_SDO/AD0 is tied to GND to set address 0x68, and GND carries PWR_FLAG #FLG01 |
 
 Both pin_to_pin warnings are side effects of using PWR_FLAG on GND that also has address-strap pins
-tied to it; no unintended connection exists (the netlist has U501.5 and U502.1 in GND only).
+tied to it; no unintended connection exists.
 
 ERC report "Ignored checks" (rules disabled by defaults/config, so the 0-error result does not cover them):
 - Global label only appears once in the schematic
@@ -473,41 +496,109 @@ Standalone-sheet ERC (context): `erc_power.rpt` 0 violations; `erc_mcu.rpt` 0 er
 
 ---
 
-## 10. Limitations and unverified items
+## 10. PCB — 4-layer board, final DRC, limitations and unverified items
 
-1. **E22 pad size assumed.** The `CanSat:E22-900M22S` footprint pad size of 1.0 × 1.8 mm is an
+### 10.1 Board definition
+
+- 4 layers: F.Cu (signal), In1.Cu (solid GND plane), In2.Cu (solid +3V3 plane), B.Cu (signal).
+  No tracks on the inner layers. 58 mm across-flats octagon, 4 x M2.5 mounting holes
+  (2.7 mm NPTH) at (10.5, 10.5), (47.5, 10.5), (10.5, 47.5), (47.5, 47.5) mm with 2.6 mm
+  screw-head keepout rule areas.
+- Stackup is **assumed** from a JLCPCB-style 4-layer stackup (0.2104 mm dielectric under the top
+  layer), **not confirmed by a fabricator**. Layer dielectric thicknesses, copper weights and plane
+  assignments are unverified until the fabricator produces a stackup report.
+- Board outline and placement: 71 components on the top, 45 on the bottom (all bottom-side parts are
+  R/C only). Geometry checks recorded in `docs/pcb_notes.md` (no courtyard overlaps, pads inside the
+  outline, mounting-hole keepouts respected). Gerbers, a drill file, a schematic PDF and board PDFs were exported to submission/ on 26 Dec 2026; they have not been checked by a fabricator.
+
+### 10.2 Routing and design rules
+
+- Routed partly by the agent's own router and partly by Freerouting. Layout, placement and nets were
+  not edited after routing.
+- Design rules were relaxed: **0.15 mm tracks** and **0.4 mm pad / 0.2 mm drill vias** (min via
+  diameter 0.4, min drill 0.2, min annular 0.1 — the 0.2 mm drill requires an HDI-capable fabricator).
+  **A fabricator capability check is required before ordering.** Copper clearances were not relaxed.
+- `VBAT_SYS` is routed at **0.3 mm**, narrower than the 0.5 mm target. The peak current through
+  VBAT_SYS is **not yet estimated**; track sizing must be confirmed against the fabricator's capability
+  and a real peak-current estimate before the board is relied on.
+- LoRa antenna track: **about 0.40 mm for 50 ohm, calculated, unverified** — no field solver, no
+  stack-up measurement, no measured impedance. The RF line is not confirmed.
+- Part reference text is hidden on the silkscreen to clear silkscreen warnings.
+- Final DRC: **0 violations, 0 unconnected**; **184 schematic parity notices reviewed as harmless**
+  (library prefixes, unused pins, datasheet fields, 4 mounting holes). The earlier Section 9 of
+  `docs/pcb_notes.md` (95 unconnected items) describes an old intermediate state and is superseded.
+  `docs/pcb_notes.md` §9 and its later sections should not be read as the final state.
+
+### 10.3 Placement and mechanical assumptions
+
+- LoRa module placed with the RF chain along the right edge; crystal and RF matching parts kept
+  on the top side; BME280 placed away from the LDO/LoRa and buzzer; J401 microSD inserted before
+  the board goes in the can (it cannot be inserted after closure — the 66 mm can wall does not
+  clear the card outline).
+- J6 changed to the top-entry (vertical) JST PH so the plug inserts from above (user-approved
+  2026-12-25). **25 mm clear height above the board inside the can is an ASSUMPTION** — not checked
+  against a real can. If not available, the fallback is a recessed horizontal J6 (not done).
+- J4 SWD header is used with individual 2.54 mm jumper sockets, not an IDC ribbon plug (ribbon
+  does not fit in the can).
+- microSD card protrudes ~4.9 mm beyond the bottom edge; the card must be inserted before the board
+  goes into the can.
+- Mounting-hole positions (10.5 / 47.5 mm) and the 2.6 mm screw-head keepout radius are assumptions
+  allowed in the placement notes, not checked against a mechanical drawing.
+
+### 10.4 Limitations and unverified items
+
+1. **No hardware test or build.** No board was built, no bench measurements exist; all currents,
+   voltages and battery life are calculated estimates with explicitly stated assumptions (§6.2),
+   not measured values.
+2. **No full-circuit simulation.** No thermal, EMC or signal-integrity simulation was run; only the
+   three/four analytical/model results in §6.4 (Sim 1–4). The AP2112 model is ideal (no loop response,
+   no capacitor ESR); the MT3608 switching stage and all switching losses/efficiency are not simulated.
+3. **Stackup and fabrication unverified.** The 4-layer stackup (F.Cu / 0.2104 mm dielectric / In1.Cu
+   GND / In2.Cu +3V3 / B.Cu) is an assumption, not confirmed by a fabricator. Design rules are relaxed
+   (0.15 mm tracks, 0.4/0.2 mm vias) — a fabricator capability check is required before ordering.
+   Gerbers and a drill file were exported to submission/gerbers; they have not been checked by a fabricator.
+4. **LoRa antenna track not verified.** ~0.40 mm for 50 Ω is calculated, not measured; the RF line
+   and its shunt caps have not been validated against a field solver or a real antenna.
+5. **VBAT_SYS routed at 0.3 mm, below the 0.5 mm target; peak current not estimated.** Track sizing
+   and any thermal/voltage-drop concerns are unresolved.
+6. **E22 pad size assumed.** The `CanSat:E22-900M22S` footprint pad size of 1.0 × 1.8 mm is an
    assumption; it has not been confirmed against the module mechanical drawing. Pad positions come from
-   the earlier datasheet reading (`lib/README.txt`, `docs/stage2_decisions.md`).
-2. **No simulation.** Nothing was SPICE-simulated, thermally simulated, or timing-analyzed. ERC checks
-   schematic rules only.
-3. **No hardware test.** No board was built, no bench measurements exist; all currents, voltages and
-   battery life are calculated estimates with explicitly stated assumptions (§6.2), not measured values.
-4. **No PCB layout.** Placement, routing, DRC, copper, EMC, thermal placement (e.g. keeping the BME280
-   away from LDO/LoRa) and the 58 mm octagonal outline are not done. Footprints are assigned in the
-   schematic only and were not verified against physical parts, except as recorded in the project notes.
-5. **ERC ignored rules.** The four default-disabled checks listed in §9 were not evaluated.
-6. **ERC warnings remain.** Three warnings (§9) are open, not tool errors in connectivity.
-7. **ICM-42670-P footprint/pinout evidence.** `Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y` with
-   pin 1 top-left / counter-clockwise is recorded as user-inspected (`docs/stage2_decisions.md`); it was
-   not independently re-verified here. Reserved pins 2/3/10/11 are left unconnected; the datasheet
-   tie-off rule for these pins has not been confirmed.
-8. **E22 TXEN-DIO2 strap.** Pins 7 (TXEN) and 8 (DIO2) of U301 are tied together on LORA_TXEN; this
+   the earlier datasheet reading, not a re-measured module.
+7. **E22 TXEN-DIO2 strap.** Pins 7 (TXEN) and 8 (DIO2) of U301 are tied together on LORA_TXEN; this
    assumes firmware configures DIO2 as the TXEN output. Not simulated or tested.
-9. **Power budget assumptions.** The 10 s reporting period, 0.30 s MCU active time, 2 µA MCU sleep,
-   0.2 mA ICM-42670-P average, LED Vf = 2.0 V, zero storage-write energy and negligible boost shutdown
-   current are assumptions; the 2000 mAh capacity is nominal with no ageing or temperature derating.
-   Battery life (≈315 h ≈ 13 days with the power LED; ≈734 h without) is an estimate only.
-10. **Datasheet figures.** Specs quoted from `docs/stage1_plan.md` keep the plan's original [V]/[U] tags;
-    they were not re-checked against datasheets while writing this document. BME280 lifecycle/sourcing
-    and MPU6050 replacement details are as recorded in the project notes.
-11. **Regulatory / RF compliance.** Operation in the Indian 865–867 MHz band is not verified or claimed;
-    the module's CE/FCC/RoHS claims do not establish Indian compliance [plan].
-12. **Unused / optional items.** USB-C D+/D−/SBU pins are unconnected (charge-only, by design);
+8. **D1 part unresolved.** The D1 datasheet field says SS32, while Stage 1 planned SS34. The symbol
+   and footprint are recorded as `SS34`/`Diode_SMD:D_SMA`; this is an unresolved inconsistency and
+   must be settled before fabrication.
+9. **ICM-42670-P footprint/pinout evidence.** `Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y`
+   with pin 1 top-left / counter-clockwise is recorded as user-inspected; it was not independently
+   re-verified. Reserved pins 2/3/10/11 are left unconnected; the datasheet tie-off rule for these
+   pins has not been confirmed.
+10. **MCU pin 1 (VBAT) tied to +3V3.** This means the RTC/backup supply is not a dedicated battery
+    supply and will not hold RTC state over a power-down event; the netlist records pin 1 as +3V3.
+    Whether this is intended is unresolved.
+11. **ERC ignored rules.** The four default-disabled checks (global label only appears once, four
+    connection points joined, SPICE model issue, footprint filter match) were not evaluated.
+12. **ERC warnings remain.** Three warnings (§9) are open, not tool errors in connectivity.
+13. **Power budget assumptions.** The 10 s reporting period, 0.30 s MCU active time, 2 µA MCU sleep,
+    0.2 mA ICM-42670-P average, LED Vf = 2.0 V, zero storage-write energy and negligible boost shutdown
+    current are assumptions; the 2000 mAh capacity is nominal with no ageing or temperature derating.
+    Battery life (≈315 h ≈ 13 days with the power LED; ≈734 h without) is an estimate only.
+    The always-on 470 Ω power LED dominates sleep current (~3.6 mA, 57 % of the total).
+14. **Datasheet figures.** Specs quoted from `docs/stage1_plan.md` keep the plan's original [V]/[U]
+    tags; they were not re-checked against datasheets while writing this document. BME280
+    lifecycle/sourcing and MPU6050 replacement details are as recorded in the project notes.
+15. **Regulatory / RF compliance.** Operation in the Indian 865–867 MHz band is not verified or
+    claimed; the module's CE/FCC/RoHS claims do not establish Indian compliance [plan].
+16. **Mechanical / can fit.** J6 vertical plug + wire bend depends on the 25 mm clear-height
+    assumption; the J4 jumper-socket block, microSD insertion and screw-head keepouts are 2D checks
+    only, not a 3D mechanical review. The 66 mm can inner diameter is taken from the project plan; the
+    board fits with 1.62 mm at the vertices and 4.0 mm at the flats.
+17. **Unused / optional items.** USB-C D+/D−/SBU pins are unconnected (charge-only, by design);
     C304/C305 are DNP tuning pads; the optional CH340N (U10, DNP in the plan) is not present in the
     schematic; no USB data or USB-PD.
-13. **Documentation scope.** This document describes the current schematic and recomputes the budget
-    from recorded figures; `docs/stage2_decisions.md` is a running decision log from earlier steps and
-    may lag the current schematic.
+18. **Documentation scope.** This document describes the current final state; `docs/stage2_decisions.md`
+    is a running decision log from earlier steps and may lag the current design. The final DRC result
+    supersedes `docs/pcb_notes.md` §9 (95 unconnected), which describes an old intermediate state.
 
 ---
 
@@ -522,3 +613,10 @@ Standalone-sheet ERC (context): `erc_power.rpt` 0 violations; `erc_mcu.rpt` 0 er
 - No storage-write energy in baseline; 5 V boost disabled/unloaded; charge LED off while discharging.
 - LDO battery current = load current (no efficiency factor).
 - Battery: 2000 mAh, 3.7 V nominal, no derating.
+- Stackup: 4-layer F/GND/+3V3/B with 0.2104 mm dielectric under the top layer — assumed, not confirmed.
+- Antenna: ~0.40 mm track for 50 Ω — calculated, not verified.
+- VBAT_SYS: 0.3 mm routed vs 0.5 mm target — unverified (peak current not estimated).
+- Design rules: 0.15 mm tracks, 0.4/0.2 mm vias — fabricator capability check required.
+- J6 vertical-plug clear height: 25 mm assumed; mounting-hole positions and keepout radius assumed;
+  J4 jumper-socket fit (not IDC) approved but not 3D-verified.
+- E22 pad size 1.0 × 1.8 mm assumed; D1 part (SS32 vs SS34) unresolved; MCU pin 1 VBAT→+3V3 unverified.
