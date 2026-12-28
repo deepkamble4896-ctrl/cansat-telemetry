@@ -595,3 +595,6 @@ fabricator â€” flagged for a fabricator capability check.**
   4â€“5). 70 unconnected *items* (pair-reporting artifact). **0 shorts, 0 parity issues.**
 - Pre-existing violations unchanged: 13 clearance (U502 QFP pad-to-pad) + 4
   hole_clearance (J1 shield vs NPTH) + 175 silkscreen. None introduced by step 3.
+
+## Correction (28 Dec 2026)
+Earlier routing sections mention 1.0 mm power tracks. They do not describe the current board. Measured on full/cansat.kicad_pcb: VBAT_SYS tracks are 0.3 mm; other checked power tracks are mainly 0.3 to 0.5 mm, with short narrower pieces. Current capacity and voltage drop are not verified by simulation or test.
