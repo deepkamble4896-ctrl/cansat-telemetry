@@ -2,7 +2,7 @@
 
 A compact CanSat telemetry board with LoRa radio, environmental and motion sensing, and two independent storage devices, powered by a single Li-ion cell.
 
-Designed for the **BoltzEDA OpenEDA Challenge**, Space Electronics theme.
+Designed for the **OpenEDA Challenge by BoltzPCB and Boltzmann Labs**, Space Electronics theme.
 
 > **Status: design only.** The board has not been manufactured, assembled or tested, and no firmware is included.
 
